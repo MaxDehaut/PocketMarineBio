@@ -9,7 +9,7 @@ struct PocketMarineBioApp: App {
         WindowGroup {
             switch catalogue {
             case let .success(catalogue):
-                RegionMapView(catalogue: catalogue)
+                RootView(catalogue: catalogue)
             case let .failure(error):
                 ContentUnavailableView(
                     "Species unavailable",

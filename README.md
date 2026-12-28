@@ -1,6 +1,6 @@
 # Pocket Marine Bio
 
-An iPhone app for scuba divers interested in marine biology. Choose a dive region on a world map, pick a species found there, and swipe through short pages on its biology, behaviour, habitat and more. All regions and species work offline; only the map background needs a connection.
+An iPhone app for scuba divers interested in marine biology. Choose a dive region on a map to see the species found there, or pick from all species, then swipe through short pages on its biology, behaviour, habitat and more. All regions and species work offline; only the map background needs a connection.
 
 **Status:** early prototype, with two regions and one draft species (common octopus). It runs in the iPhone simulator and has not been tried on a device.
 
@@ -29,7 +29,7 @@ Checks the content loader and every species file. It needs only the Xcode comman
 
 | Path | Contents |
 |---|---|
-| `App/` | SwiftUI app: region map, species list, topic pages, sources page |
+| `App/` | SwiftUI app: welcome screen, region map, species list, topic pages, sources page |
 | `Packages/SpeciesKit/` | Content model, loader, region and species JSON files, tests |
 | `docs/` | Scope, architecture, content guide, roadmap, decisions |
 | `project.yml` | Xcode project definition |

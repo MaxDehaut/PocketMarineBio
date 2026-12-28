@@ -1,0 +1,34 @@
+import SpeciesKit
+import SwiftUI
+
+/// Owns the navigation. The welcome screen is the start, with one route by region and one by species.
+struct RootView: View {
+    private enum Route: Hashable {
+        case regions
+        case allSpecies
+    }
+
+    let catalogue: SpeciesCatalogue
+    @State private var path = NavigationPath()
+
+    var body: some View {
+        NavigationStack(path: $path) {
+            WelcomeView(
+                onChooseRegion: { path.append(Route.regions) },
+                onChooseSpecies: { path.append(Route.allSpecies) }
+            )
+            .navigationDestination(for: Route.self) { route in
+                switch route {
+                case .regions:
+                    RegionMapView(regions: catalogue.regions) { path.append($0) }
+                case .allSpecies:
+                    SpeciesListView(title: "Choose a species", species: catalogue.species)
+                }
+            }
+            .navigationDestination(for: Region.self) { region in
+                SpeciesListView(title: region.name, species: catalogue.species(in: region))
+            }
+            .navigationDestination(for: Species.self) { SpeciesPagerView(species: $0) }
+        }
+    }
+}

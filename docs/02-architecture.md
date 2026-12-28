@@ -15,8 +15,11 @@ A local Swift package with no UI code.
 
 ## App
 
-- `RegionMapView`: the welcome screen, with a map and a list of the same regions.
-- `SpeciesListView`: the species tagged for one region.
+- `RootView`: owns the navigation, which starts at the welcome screen.
+- `WelcomeView`: the app name, a short introduction, and buttons to the region map and the list of all species.
+- `UnderwaterScene`: the animated background of the welcome screen. It holds still when Reduce Motion is on.
+- `RegionMapView`: a map and a list of the same regions.
+- `SpeciesListView`: the species of one region, or all species.
 - `SpeciesPagerView`: the swipeable pages for one species.
 - `TopicPageView`: renders any topic, so a new species needs no new view.
 - `SourcesPageView`: sources and review status.

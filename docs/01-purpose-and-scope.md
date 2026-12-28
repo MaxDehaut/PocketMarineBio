@@ -2,12 +2,14 @@
 
 ## Purpose
 
-Help scuba divers understand the animals they meet, one species at a time, in pages short enough to read between dives.
+Help scuba divers understand the species they meet, one species at a time, in pages short enough to read between dives.
 
 ## First version
 
-- A welcome screen with a world map of dive regions.
+- A welcome screen.
+- A world map of dive regions.
 - A list of the species found in the chosen region.
+- A list of all species.
 - A set of swipeable pages per species, one per topic.
 - A sources page for each species, which also shows whether the content has been reviewed.
 - Offline use: dive sites often have no signal. Only the map background needs a connection.

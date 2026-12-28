@@ -1,9 +1,9 @@
 import SpeciesKit
 import SwiftUI
 
-/// The species tagged for one region.
+/// A list of species: those of one region, or all of them.
 struct SpeciesListView: View {
-    let region: Region
+    let title: String
     let species: [Species]
 
     var body: some View {
@@ -21,10 +21,11 @@ struct SpeciesListView: View {
                 ContentUnavailableView(
                     "No species yet",
                     systemImage: "fish",
-                    description: Text("Species for \(region.name) have not been added.")
+                    description: Text("Species for \(title) have not been added.")
                 )
             }
         }
-        .navigationTitle(region.name)
+        .navigationTitle(title)
+        .navigationBarTitleDisplayMode(.inline)
     }
 }

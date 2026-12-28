@@ -37,3 +37,8 @@ Entries date from 2026-12-28 and are open to change. Max asked for the region ma
 
 **Why:** a species and its regions are written and reviewed together, and tests reject unknown regions.
 **Trade-off:** seeing every species in a region means searching the files, or using the app.
+
+## 8. Welcome screen drawn in code, shown at each launch
+
+**Why:** it works offline, fits any screen size, and needs no image licences.
+**Trade-off:** a photo or illustration would look richer, and regular users need one extra tap. It is also the way to switch between browsing by region and by species, so skipping it would need another way to switch.
