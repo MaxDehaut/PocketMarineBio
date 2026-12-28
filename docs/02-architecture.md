@@ -1,7 +1,7 @@
 # Architecture
 
 ```
-Regions.json + Species/*.json ──▶ SpeciesKit (model, loader, tests) ──▶ App (SwiftUI views)
+Regions.json + Taxa.json + Species/*.json ──▶ SpeciesKit (model, loader, tests) ──▶ App (SwiftUI views)
 ```
 
 ## SpeciesKit
@@ -10,7 +10,8 @@ A local Swift package with no UI code.
 
 - `Species.swift`: the content model. A species has region ids and pages, and each page has a topic, paragraphs and facts.
 - `Region.swift`: a dive region, with a name and map position.
-- `SpeciesCatalogue.swift`: loads and sorts the regions and species, and filters species by region.
+- `Taxon.swift`: a group in the tree of life, and the link from a species to its genus.
+- `SpeciesCatalogue.swift`: loads the content, filters species by region, and works out the lineage of a species.
 - Tests apply the content rules to every bundled file, so new species are covered automatically.
 
 ## App
@@ -22,7 +23,9 @@ A local Swift package with no UI code.
 - `SpeciesListView`: the species of one region, or all species.
 - `SpeciesPagerView`: the swipeable pages for one species.
 - `TopicPageView`: renders any topic, so a new species needs no new view.
-- `SourcesPageView`: sources and review status.
+- `ClassificationPageView`: the path from kingdom to species, built from the lineage.
+- `TaxonView`: one group, such as the cephalopods.
+- `ContentPage`, `FactList`, `SourceList`: the shared building blocks of these pages. Change the layout here, once.
 
 ## Error handling
 

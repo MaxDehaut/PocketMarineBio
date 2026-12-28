@@ -1,20 +1,17 @@
-import SpeciesKit
 import SwiftUI
 
-struct SourcesPageView: View {
-    let species: Species
+/// The shared layout of every reading page: a title above scrolling content.
+struct ContentPage<Content: View>: View {
+    let title: String
+    @ViewBuilder let content: Content
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
-                Text("Sources")
+                Text(title)
                     .font(.largeTitle.bold())
                     .accessibilityAddTraits(.isHeader)
-                if species.reviewStatus == .draft {
-                    Label("Draft content, not yet reviewed", systemImage: "pencil")
-                        .foregroundStyle(.secondary)
-                }
-                ForEach(species.sources, id: \.self) { Link($0.title, destination: $0.url) }
+                content
             }
             .frame(maxWidth: .infinity, alignment: .leading)
             .padding()

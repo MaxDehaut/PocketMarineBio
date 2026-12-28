@@ -1,0 +1,142 @@
+[
+  {
+    "id": "animalia",
+    "rank": "kingdom",
+    "name": "Animalia",
+    "summary": "Multicellular organisms that feed on other organisms.",
+    "reviewStatus": "draft",
+    "paragraphs": [],
+    "facts": [],
+    "sources": [
+      { "title": "WoRMS: classification of Octopus vulgaris", "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=140605" }
+    ]
+  },
+  {
+    "id": "mollusca",
+    "rank": "phylum",
+    "name": "Mollusca",
+    "parent": "animalia",
+    "summary": "Soft-bodied, unsegmented invertebrates with a mantle.",
+    "reviewStatus": "draft",
+    "paragraphs": [
+      "About 90,000 living species are recognised, including snails, clams and chitons.",
+      "An octopus looks nothing like a snail, yet both are built from the same basic parts."
+    ],
+    "facts": [
+      { "label": "Mantle", "value": "A fold of body wall around a cavity used for breathing. In octopuses it is muscular and also powers jet propulsion." },
+      { "label": "Foot", "value": "A muscular foot for crawling in snails. In cephalopods it has become the arms and the siphon." },
+      { "label": "Radula", "value": "A rasping, tongue-like ribbon used for feeding. Octopuses have one as well as a beak." },
+      { "label": "Shell", "value": "External in most molluscs. In cephalopods it ranges from a full outer shell to a small remnant." }
+    ],
+    "sources": [
+      { "title": "WoRMS: classification of Octopus vulgaris", "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=140605" },
+      { "title": "Wikipedia: Mollusca", "url": "https://en.wikipedia.org/wiki/Mollusca" }
+    ]
+  },
+  {
+    "id": "cephalopoda",
+    "rank": "class",
+    "name": "Cephalopoda",
+    "parent": "mollusca",
+    "summary": "'Head-footed' marine molluscs with arms or tentacles and a siphon.",
+    "reviewStatus": "draft",
+    "paragraphs": [
+      "About 800 living species are known. Most have left the slow, seabed life of other molluscs to become active predators."
+    ],
+    "facts": [
+      { "label": "Arms and tentacles", "value": "Limbs around the mouth, derived from the molluscan foot." },
+      { "label": "Siphon", "value": "A tube that expels water for jet propulsion." },
+      { "label": "Brain", "value": "Large, and protected by a case of cartilage." },
+      { "label": "Eyes", "value": "Camera-like in octopuses, squid and cuttlefish, with a retina that is not inverted as ours is. The nautilus has a simpler pinhole eye." },
+      { "label": "Circulation", "value": "Closed, with blood kept in vessels, unlike other molluscs. Octopuses, squid and cuttlefish have three hearts." },
+      { "label": "Skin and ink", "value": "Most can change colour with nerve-controlled pigment cells, and release ink in defence." },
+      { "label": "Octopuses", "value": "Eight arms and no tentacles." },
+      { "label": "Squid and cuttlefish", "value": "Eight arms and two feeding tentacles." },
+      { "label": "Nautiluses", "value": "About 90 tentacles without suckers, and a coiled outer shell." }
+    ],
+    "sources": [
+      { "title": "WoRMS: classification of Octopus vulgaris", "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=140605" },
+      { "title": "Wikipedia: Cephalopod", "url": "https://en.wikipedia.org/wiki/Cephalopod" }
+    ]
+  },
+  {
+    "id": "coleoidea",
+    "rank": "subclass",
+    "name": "Coleoidea",
+    "parent": "cephalopoda",
+    "summary": "Octopuses, squid and cuttlefish. Their shell is internal, reduced or absent.",
+    "reviewStatus": "draft",
+    "paragraphs": [],
+    "facts": [],
+    "sources": [
+      { "title": "WoRMS: classification of Octopus vulgaris", "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=140605" },
+      { "title": "Wikipedia: Cephalopod", "url": "https://en.wikipedia.org/wiki/Cephalopod" }
+    ]
+  },
+  {
+    "id": "octopodiformes",
+    "rank": "superorder",
+    "name": "Octopodiformes",
+    "parent": "coleoidea",
+    "summary": "Octopuses and the vampire squid. All have eight arms.",
+    "reviewStatus": "draft",
+    "paragraphs": [],
+    "facts": [],
+    "sources": [
+      { "title": "WoRMS: classification of Octopus vulgaris", "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=140605" },
+      { "title": "Wikipedia: Octopodiformes", "url": "https://en.wikipedia.org/wiki/Octopodiformes" }
+    ]
+  },
+  {
+    "id": "octopoda",
+    "rank": "order",
+    "name": "Octopoda",
+    "parent": "octopodiformes",
+    "summary": "Octopuses: soft-bodied, with eight suckered arms and no feeding tentacles.",
+    "reviewStatus": "draft",
+    "paragraphs": [
+      "Octopuses show how far the mollusc body plan can stretch: from slow, shelled ancestors to agile predators that learn, solve problems and hide in plain sight."
+    ],
+    "facts": [
+      { "label": "Body", "value": "Almost entirely soft, so it can squeeze through small gaps." },
+      { "label": "Arms", "value": "Eight, arranged around the mouth and lined with suckers." },
+      { "label": "Plural", "value": "Octopuses in standard English. Octopodes follows the Greek, and Octopoda is the scientific name of the order." }
+    ],
+    "sources": [
+      { "title": "WoRMS: classification of Octopus vulgaris", "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=140605" },
+      { "title": "Wikipedia: Octopus", "url": "https://en.wikipedia.org/wiki/Octopus" },
+      { "title": "Wikipedia: Octopodiformes", "url": "https://en.wikipedia.org/wiki/Octopodiformes" }
+    ]
+  },
+  {
+    "id": "octopodidae",
+    "rank": "family",
+    "name": "Octopodidae",
+    "parent": "octopoda",
+    "summary": "The family with most known octopuses, about 175 species.",
+    "reviewStatus": "draft",
+    "paragraphs": [],
+    "facts": [],
+    "sources": [
+      { "title": "WoRMS: classification of Octopus vulgaris", "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=140605" },
+      { "title": "Wikipedia: Octopodidae", "url": "https://en.wikipedia.org/wiki/Octopodidae" }
+    ]
+  },
+  {
+    "id": "octopus",
+    "rank": "genus",
+    "name": "Octopus",
+    "parent": "octopodidae",
+    "summary": "Eight-armed, muscular octopuses that live on the seabed.",
+    "reviewStatus": "draft",
+    "paragraphs": [],
+    "facts": [
+      { "label": "Name", "value": "From the Ancient Greek okto, eight, and pous, foot." },
+      { "label": "Described by", "value": "Georges Cuvier, 1797" }
+    ],
+    "sources": [
+      { "title": "WoRMS: classification of Octopus vulgaris", "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=140605" },
+      { "title": "Wikipedia: Octopus", "url": "https://en.wikipedia.org/wiki/Octopus" }
+    ]
+  }
+]

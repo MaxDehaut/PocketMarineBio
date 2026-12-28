@@ -28,7 +28,10 @@ struct RootView: View {
             .navigationDestination(for: Region.self) { region in
                 SpeciesListView(title: region.name, species: catalogue.species(in: region))
             }
-            .navigationDestination(for: Species.self) { SpeciesPagerView(species: $0) }
+            .navigationDestination(for: Species.self) { species in
+                SpeciesPagerView(species: species, lineage: catalogue.lineage(of: species))
+            }
+            .navigationDestination(for: Taxon.self) { TaxonView(taxon: $0) }
         }
     }
 }

@@ -9,6 +9,7 @@ public struct Species: Codable, Identifiable, Hashable, Sendable {
     public let reviewStatus: ReviewStatus
     /// Ids of the regions where the species is found. Each must exist in Regions.json.
     public let regions: [String]
+    public let classification: Classification
     public let pages: [SpeciesPage]
     public let sources: [Source]
 }

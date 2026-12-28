@@ -3,14 +3,14 @@
 ## Next
 
 1. Add the first species for North Sulawesi, which has none.
-2. Review the common octopus, using its [review sheet](reviews/octopus-vulgaris.md).
+2. Review the common octopus, using its [review sheet](reviews/octopus-vulgaris.md), and the [shared taxa](reviews/taxa.md).
 3. Try the app on an iPhone, including without a connection.
 
 ## Later
 
 - Images, with credit and licence recorded for each.
 - Search and grouping, once the list is long enough to need them.
-- App icon and visual design.
+- Visual design beyond the welcome screen and icon.
 
 ## Open questions
 

@@ -29,8 +29,9 @@ Checks the content loader and every species file. It needs only the Xcode comman
 
 | Path | Contents |
 |---|---|
-| `App/` | SwiftUI app: welcome screen, region map, species list, topic pages, sources page |
-| `Packages/SpeciesKit/` | Content model, loader, region and species JSON files, tests |
+| `App/` | SwiftUI app: welcome screen, region map, species list, species and classification pages |
+| `Packages/SpeciesKit/` | Content model, loader, JSON files for regions, taxa and species, tests |
+| `scripts/make-icon.swift` | Draws the app icon. After editing, run `swift scripts/make-icon.swift` |
 | `docs/` | Scope, architecture, content guide, roadmap, decisions |
 | `project.yml` | Xcode project definition |
 

@@ -42,3 +42,14 @@ Entries date from 2026-12-28 and are open to change. Max asked for the region ma
 
 **Why:** it works offline, fits any screen size, and needs no image licences.
 **Trade-off:** a photo or illustration would look richer, and regular users need one extra tap. It is also the way to switch between browsing by region and by species, so skipping it would need another way to switch.
+
+## 9. Taxonomy stored once and shared by all species
+
+**Why:** most classification content applies to whole groups. Each group is written and corrected in one place, and a new species gets its classification page by naming its genus.
+**Trade-off:** adding a species from a new group means adding its missing taxa first, and an error in a shared group shows up in every species below it.
+**Alternative:** a classification topic written in each species file. Simpler for one species, but the text would be copied into every cephalopod.
+
+## 10. App icon drawn by a script
+
+**Why:** the icon can be changed and regenerated without a design tool, and there is no artwork licence to manage. It uses the welcome screen's colours.
+**Trade-off:** fine for a simple shape, but slower than a design tool for detailed artwork. There are no custom dark or tinted versions yet.

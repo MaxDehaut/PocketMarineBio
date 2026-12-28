@@ -5,9 +5,18 @@
 1. Create `Packages/SpeciesKit/Sources/SpeciesKit/Resources/Species/<id>.json`. The id is the scientific name in lowercase with hyphens, such as `octopus-vulgaris`.
 2. Copy the structure of [`octopus-vulgaris.json`](../Packages/SpeciesKit/Sources/SpeciesKit/Resources/Species/octopus-vulgaris.json).
 3. List in `regions` the id of every region where a source places the species.
-4. Run `./start.sh --test`.
+4. Set `classification.genus` to the id of its genus in `Taxa.json`. If the genus is missing, see "Add a taxon".
+5. Run `./start.sh --test`.
 
 No Swift changes are needed.
+
+## Add a taxon
+
+`Packages/SpeciesKit/Sources/SpeciesKit/Resources/Taxa.json` holds every group once, from kingdom to genus. Each entry names its `parent`, so a new species only needs the groups that are not there yet. For a cuttlefish, that means everything below `coleoidea`.
+
+- Put a fact at the highest group it is true for. "Three hearts" belongs to the cephalopods, not to each species.
+- Leave `paragraphs` and `facts` empty if the summary says enough. The app then shows no separate page.
+- Facts about the species itself, such as the meaning of its name, go in `classification.facts` in the species file.
 
 ## Add a region
 
@@ -39,4 +48,4 @@ To add a topic, add a case and title to `Topic` in `Species.swift`.
 
 ## Reviews
 
-Each species has a sheet in `docs/reviews/` that links every claim to its source and lists points to settle. See the [common octopus sheet](reviews/octopus-vulgaris.md).
+Each species, and the shared taxa, has a sheet in `docs/reviews/` that links every claim to its source and lists points to settle. See the [common octopus](reviews/octopus-vulgaris.md) and [taxa](reviews/taxa.md) sheets.

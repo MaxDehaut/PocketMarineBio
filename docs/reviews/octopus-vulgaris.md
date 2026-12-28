@@ -6,7 +6,10 @@ Checked by Claude on 2026-12-28 against the cited pages. The content stays `draf
 
 | Page | Claim | Source |
 |---|---|---|
-| Overview | Eight arms, no internal shell; abundant in Mediterranean and eastern Atlantic | ADW |
+| Overview | Shell reduced to a pair of stylets | Lourenço et al. 2015 (search summary only) |
+| Classification | Lineage, Cuvier 1797, type species | WoRMS |
+| Classification | Latin *vulgaris* means common | Infographic supplied by Max; not checked |
+| Overview | Eight arms; abundant in Mediterranean and eastern Atlantic | ADW |
 | Overview | Lifespan 1 to 2 years | ADW, CF, WP |
 | Overview | Maximum length 1.8 m; usual depth 0 to 100 m | SLB |
 | Region tag | Mediterranean | ADW |
@@ -35,6 +38,8 @@ Checked by Claude on 2026-12-28 against the cited pages. The content stays `draf
 
 ## Points for the reviewer
 
+- **Shell:** ADW says there is no internal shell. The app follows the stylet research instead.
+- **Authority:** WoRMS marks Cuvier, 1797 as unreviewed, and notes that some authors credit Lamarck, 1798.
 - **Skin:** ADW calls it smooth. MarLIN and MMO call it warty, and the app follows them.
 - **Length:** ADW gives 1 to 3 feet, MarLIN up to 1.3 m, SLB up to 1.8 m. The app shows the maximum.
 - **Depth:** upper limits range from 150 m (ADW) to 347 m (SLB).
