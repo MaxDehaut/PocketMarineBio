@@ -9,6 +9,7 @@ Checked by Claude on 2026-12-28 against the cited pages. The content stays `draf
 | Overview | Eight arms, no internal shell; abundant in Mediterranean and eastern Atlantic | ADW |
 | Overview | Lifespan 1 to 2 years | ADW, CF, WP |
 | Overview | Maximum length 1.8 m; usual depth 0 to 100 m | SLB |
+| Region tag | Mediterranean | ADW |
 | Identification | Warty; two rows of suckers | MarLIN, MMO |
 | Identification | Stout arms of similar length; variable colour | MarLIN |
 | Identification | Curled octopus: one row of suckers | MMO, WP |

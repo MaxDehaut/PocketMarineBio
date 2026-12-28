@@ -6,15 +6,16 @@ Help scuba divers understand the animals they meet, one species at a time, in pa
 
 ## First version
 
-- A list of species.
+- A welcome screen with a world map of dive regions.
+- A list of the species found in the chosen region.
 - A set of swipeable pages per species, one per topic.
 - A sources page for each species, which also shows whether the content has been reviewed.
-- Offline use: dive sites often have no signal.
+- Offline use: dive sites often have no signal. Only the map background needs a connection.
 
 ## Out of scope for now
 
 - Accounts, sync or a backend.
-- Dive logging.
+- Dive logging, including species tagged by the diver.
 - Identifying species from photos.
 - iPad layout, and languages other than UK English.
 

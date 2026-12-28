@@ -1,6 +1,6 @@
 # Decision log
 
-All entries were proposed with the initial structure on 2026-12-28 and are open to change.
+Entries date from 2026-12-28 and are open to change. Max asked for the region map; the other choices are proposals.
 
 ## 1. Native SwiftUI, iOS 17 or later
 
@@ -26,3 +26,14 @@ All entries were proposed with the initial structure on 2026-12-28 and are open 
 
 **Why:** `project.yml` is short and readable, and avoids merge conflicts in the project file.
 **Trade-off:** contributors must install XcodeGen, and settings changed in Xcode are lost when the project is regenerated.
+
+## 6. Region map with MapKit, plus a list
+
+**Why:** MapKit needs no artwork or dependency. The list keeps regions reachable offline.
+**Trade-off:** the map background needs a connection, and MapKit does not zoom out to the whole world at iPhone width. A globe style did not appear in the simulator, so it could not be checked.
+**Alternative:** bundle our own world map. It would show the whole world and work offline, but needs map data and more code.
+
+## 7. Region tags stored in each species file
+
+**Why:** a species and its regions are written and reviewed together, and tests reject unknown regions.
+**Trade-off:** seeing every species in a region means searching the files, or using the app.

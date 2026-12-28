@@ -8,8 +8,8 @@ struct PocketMarineBioApp: App {
     var body: some Scene {
         WindowGroup {
             switch catalogue {
-            case let .success(species):
-                SpeciesListView(species: species)
+            case let .success(catalogue):
+                RegionMapView(catalogue: catalogue)
             case let .failure(error):
                 ContentUnavailableView(
                     "Species unavailable",

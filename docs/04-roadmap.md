@@ -2,9 +2,9 @@
 
 ## Next
 
-1. Build and run the app in Xcode, and fix what that finds.
+1. Add the first species for North Sulawesi, which has none.
 2. Review the common octopus, using its [review sheet](reviews/octopus-vulgaris.md).
-3. Add a second, very different species, such as a fish, to test the model.
+3. Try the app on an iPhone, including without a connection.
 
 ## Later
 
@@ -16,5 +16,6 @@
 
 - Who reviews content before it is marked `reviewed`?
 - Where will images come from, and under which licences?
-- Which region or dive sites should guide the choice of species?
+- Which regions come next, and how large should a region be?
+- Is a map showing half the world enough, or should the app bundle its own world map?
 - Will the app be published on the App Store? If so, is `com.maxdehaut` the right bundle prefix?

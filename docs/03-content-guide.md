@@ -4,9 +4,16 @@
 
 1. Create `Packages/SpeciesKit/Sources/SpeciesKit/Resources/Species/<id>.json`. The id is the scientific name in lowercase with hyphens, such as `octopus-vulgaris`.
 2. Copy the structure of [`octopus-vulgaris.json`](../Packages/SpeciesKit/Sources/SpeciesKit/Resources/Species/octopus-vulgaris.json).
-3. Run `./start.sh --test`.
+3. List in `regions` the id of every region where a source places the species.
+4. Run `./start.sh --test`.
 
 No Swift changes are needed.
+
+## Add a region
+
+Add an entry to `Packages/SpeciesKit/Sources/SpeciesKit/Resources/Regions.json`, with a unique id, a name, and the latitude and longitude of its pin. A region with no species shows "No species yet".
+
+Tag a species only where a source supports it. Close relatives are often confused between regions: the common octopus is not tagged in North Sulawesi, because no source we checked places it there.
 
 ## Topics
 

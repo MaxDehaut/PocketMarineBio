@@ -4,6 +4,7 @@
   "scientificName": "Octopus vulgaris",
   "summary": "A solitary, short-lived cephalopod that changes colour and texture to blend into its surroundings.",
   "reviewStatus": "draft",
+  "regions": ["mediterranean"],
   "pages": [
     {
       "topic": "overview",

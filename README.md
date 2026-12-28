@@ -1,8 +1,8 @@
 # Pocket Marine Bio
 
-An iPhone app for scuba divers interested in marine biology. Pick a species and swipe through short pages on its biology, behaviour, habitat and more. All content is bundled, so it works offline.
+An iPhone app for scuba divers interested in marine biology. Choose a dive region on a world map, pick a species found there, and swipe through short pages on its biology, behaviour, habitat and more. All regions and species work offline; only the map background needs a connection.
 
-**Status:** initial structure, with one draft species (common octopus). The app has not yet been built in Xcode or run on a simulator.
+**Status:** early prototype, with two regions and one draft species (common octopus). It runs in the iPhone simulator and has not been tried on a device.
 
 ## Prerequisites
 
@@ -29,8 +29,8 @@ Checks the content loader and every species file. It needs only the Xcode comman
 
 | Path | Contents |
 |---|---|
-| `App/` | SwiftUI app: species list, topic pages, sources page |
-| `Packages/SpeciesKit/` | Content model, loader, species JSON files and tests |
+| `App/` | SwiftUI app: region map, species list, topic pages, sources page |
+| `Packages/SpeciesKit/` | Content model, loader, region and species JSON files, tests |
 | `docs/` | Scope, architecture, content guide, roadmap, decisions |
 | `project.yml` | Xcode project definition |
 
@@ -38,7 +38,7 @@ Checks the content loader and every species file. It needs only the Xcode comman
 
 - [Purpose and scope](docs/01-purpose-and-scope.md)
 - [Architecture](docs/02-architecture.md)
-- [Content guide](docs/03-content-guide.md): how to add a species
+- [Content guide](docs/03-content-guide.md): how to add a species or region
 - [Roadmap and open questions](docs/04-roadmap.md)
 - [Decision log](docs/DECISIONS.md)
 
