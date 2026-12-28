@@ -1,0 +1,44 @@
+# Review sheet: common octopus
+
+Checked by Claude on 2026-12-28 against the cited pages. The content stays `draft` until a person signs it off.
+
+**Sources:** ADW = Animal Diversity Web, SLB = SeaLifeBase, MMO = Marine Management Organisation, NHM = Natural History Museum, CF = Countryfile, GTS = Girls that Scuba, WP = Wikipedia.
+
+| Page | Claim | Source |
+|---|---|---|
+| Overview | Eight arms, no internal shell; abundant in Mediterranean and eastern Atlantic | ADW |
+| Overview | Lifespan 1 to 2 years | ADW, CF, WP |
+| Overview | Maximum length 1.8 m; usual depth 0 to 100 m | SLB |
+| Identification | Warty; two rows of suckers | MarLIN, MMO |
+| Identification | Stout arms of similar length; variable colour | MarLIN |
+| Identification | Curled octopus: one row of suckers | MMO, WP |
+| Identification | Curled octopus: up to 50 cm, arms often curled, range | WP |
+| Biology | Three hearts, blue blood, haemocyanin | NHM |
+| Biology | 500 million neurons, two thirds in arms; arm autonomy | NHM |
+| Biology | Arm regrowth; breeds once | CF |
+| Biology | Males die after breeding | SLB |
+| Biology | Egg numbers; female fasting and death | ADW |
+| Behaviour | Solitary, territorial, active dusk to dawn | ADW |
+| Behaviour | Diet | ADW, WP |
+| Behaviour | Beak and venom | WP |
+| Behaviour | Chromatophores | NHM, CF |
+| Behaviour | Changes texture and posture | ADW |
+| Habitat | Bottom types, shelf edge, 347 m | SLB |
+| Habitat | North-eastern limit | MarLIN |
+| Encounter | Midden, stacked shells or stones, bite risk | CF |
+| Encounter | Keep distance, do not touch or chase | GTS |
+| Encounter | Brooding female rarely leaves her eggs | ADW |
+| Conservation | Least Concern, assessed 2016; fishery off north-west Africa | SLB |
+| Conservation | Overfishing a potential threat | ADW |
+| Conservation | Species complex | WP |
+
+## Points for the reviewer
+
+- **Skin:** ADW calls it smooth. MarLIN and MMO call it warty, and the app follows them.
+- **Length:** ADW gives 1 to 3 feet, MarLIN up to 1.3 m, SLB up to 1.8 m. The app shows the maximum.
+- **Depth:** upper limits range from 150 m (ADW) to 347 m (SLB).
+- **IUCN:** SLB gives an assessment date of April 2016, WP cites 2018, and ADW (1999) says "Not Evaluated". The Red List itself was not checked.
+- **Inferred advice:** "dusk and night dives give the best chance" follows from its activity pattern, and "leave the den as you found it" from its nesting habits. No source states either directly.
+- **Conduct source:** GTS is an advice article, not an official code. The PADI and WWF pages refused automated access, and the Green Fins code was not found.
+- **Partial reads:** the end of the Wikipedia common octopus page was seen only as a summary, which may affect the species complex claim.
+- **Removed source:** the Marine Conservation Society page refused automated access, so it is no longer cited.
