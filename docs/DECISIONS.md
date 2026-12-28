@@ -53,3 +53,8 @@ Entries date from 2026-12-28 and are open to change. Max asked for the region ma
 
 **Why:** the icon can be changed and regenerated without a design tool, and there is no artwork licence to manage. It uses the welcome screen's colours.
 **Trade-off:** fine for a simple shape, but slower than a design tool for detailed artwork. There are no custom dark or tinted versions yet.
+
+## 11. Pictures bundled with the content, one per taxon
+
+**Why:** the picture, its description and its credit sit next to the text they illustrate, and tests catch a missing file. Every species in a group shares the picture.
+**Trade-off:** each image makes the app slightly larger, and images are not resized for each screen density as they would be in an asset catalogue.

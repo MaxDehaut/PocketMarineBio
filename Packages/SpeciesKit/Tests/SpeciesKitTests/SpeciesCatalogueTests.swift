@@ -48,6 +48,10 @@ import Testing
         #expect(Set(taxa.map(\.id)).count == taxa.count, "ids must be unique")
         for taxon in taxa {
             #expect(!taxon.sources.isEmpty, "\(taxon.id) needs at least one source")
+            if let illustration = taxon.illustration {
+                #expect(illustration.url != nil, "\(illustration.file) is missing from Resources/Images")
+                #expect(!illustration.description.isEmpty && !illustration.credit.isEmpty)
+            }
             guard let parentID = taxon.parent else {
                 #expect(taxon.rank == .kingdom, "\(taxon.id) needs a parent")
                 continue

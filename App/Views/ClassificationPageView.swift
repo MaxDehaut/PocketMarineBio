@@ -30,12 +30,17 @@ struct ClassificationPageView: View {
 
     private func row(for taxon: Taxon) -> some View {
         HStack {
-            step(
-                rank: taxon.rank.title,
-                name: taxon.name,
-                isItalic: taxon.rank == .genus,
-                summary: taxon.summary
-            )
+            VStack(alignment: .leading, spacing: 8) {
+                step(
+                    rank: taxon.rank.title,
+                    name: taxon.name,
+                    isItalic: taxon.rank == .genus,
+                    summary: taxon.summary
+                )
+                if let illustration = taxon.illustration {
+                    IllustrationView(illustration: illustration, maxHeight: 90)
+                }
+            }
             Spacer(minLength: 8)
             if taxon.hasDetails {
                 Image(systemName: "chevron.right")

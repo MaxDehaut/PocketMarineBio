@@ -9,6 +9,7 @@ public struct Taxon: Codable, Identifiable, Hashable, Sendable {
     public let parent: String?
     public let summary: String
     public let reviewStatus: ReviewStatus
+    public let illustration: Illustration?
     public let paragraphs: [String]
     public let facts: [Fact]
     public let sources: [Source]

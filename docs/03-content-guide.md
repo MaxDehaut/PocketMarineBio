@@ -16,6 +16,7 @@ No Swift changes are needed.
 
 - Put a fact at the highest group it is true for. "Three hearts" belongs to the cephalopods, not to each species.
 - Leave `paragraphs` and `facts` empty if the summary says enough. The app then shows no separate page.
+- To add a picture, put the file in `Resources/Images` and fill in `illustration` with the file name, a description for VoiceOver and a credit. Use at least 1,000 pixels on the long side, and only artwork whose licence is known.
 - Facts about the species itself, such as the meaning of its name, go in `classification.facts` in the species file.
 
 ## Add a region

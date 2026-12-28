@@ -25,4 +25,17 @@ The content comes from an infographic, "Biological Nomenclature & Classification
 
 - **Partial reads:** the Wikipedia Cephalopod, Mollusca and Octopus pages were too long to read in full. The details on ink, hearts, chromatophores, the radula, and squid and nautilus limbs come from automated summaries of the unread parts.
 - **Genus authority:** WoRMS gives Cuvier, 1797. Wikipedia gives 1798.
-- **Artwork:** the infographic's drawings are not used. Their origin and licence are unknown.
+- **Added in the second review:** bilateral symmetry, capillaries, chitin in the radula, the ink sac in the coleoids, the filaments of the vampire squid, and the seabed life of the Octopodidae. Of these, chitin, capillaries and the seabed life come from the infographic only.
+
+## Artwork
+
+Three drawings were cut from the infographic: the molluscs, the cephalopod trio, and the octopus, from which the label lines were removed. Max confirmed on 2026-12-28 having made them.
+
+Left out:
+
+| Drawing | Reason |
+|---|---|
+| Large squid | Three clubbed tentacles, instead of two |
+| Snail cross-section | Its anatomy could not be matched to its labels with confidence |
+| Large labelled octopus | The siphon is drawn between the arms, and its label lines cross the body |
+| Large nautilus | Already shown in the trio |

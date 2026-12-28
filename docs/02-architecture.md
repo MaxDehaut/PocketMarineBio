@@ -11,6 +11,7 @@ A local Swift package with no UI code.
 - `Species.swift`: the content model. A species has region ids and pages, and each page has a topic, paragraphs and facts.
 - `Region.swift`: a dive region, with a name and map position.
 - `Taxon.swift`: a group in the tree of life, and the link from a species to its genus.
+- `Illustration.swift`: a bundled picture, with its description and credit.
 - `SpeciesCatalogue.swift`: loads the content, filters species by region, and works out the lineage of a species.
 - Tests apply the content rules to every bundled file, so new species are covered automatically.
 
@@ -25,7 +26,7 @@ A local Swift package with no UI code.
 - `TopicPageView`: renders any topic, so a new species needs no new view.
 - `ClassificationPageView`: the path from kingdom to species, built from the lineage.
 - `TaxonView`: one group, such as the cephalopods.
-- `ContentPage`, `FactList`, `SourceList`: the shared building blocks of these pages. Change the layout here, once.
+- `ContentPage`, `FactList`, `SourceList`, `IllustrationView`: the shared building blocks of these pages. Change the layout here, once.
 
 ## Error handling
 
@@ -36,4 +37,4 @@ The loader stops at the first unreadable file and names it. The app then shows a
 - No UI tests.
 - The map shows about half the world at a time on an iPhone, which is as far as MapKit zooms out. See decision 6.
 - Region names at the edge of the map can be slightly cut off.
-- No image support in the model.
+- Images are supported for taxa, not yet for species or topics.

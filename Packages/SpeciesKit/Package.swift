@@ -7,7 +7,12 @@ let package = Package(
     platforms: [.iOS(.v17), .macOS(.v14)],
     products: [.library(name: "SpeciesKit", targets: ["SpeciesKit"])],
     targets: [
-        .target(name: "SpeciesKit", resources: [.copy("Resources/Species"), .copy("Resources/Regions.json"), .copy("Resources/Taxa.json")]),
+        .target(name: "SpeciesKit", resources: [
+            .copy("Resources/Species"),
+            .copy("Resources/Images"),
+            .copy("Resources/Regions.json"),
+            .copy("Resources/Taxa.json"),
+        ]),
         .testTarget(name: "SpeciesKitTests", dependencies: ["SpeciesKit"]),
     ]
 )
