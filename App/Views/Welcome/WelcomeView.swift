@@ -4,6 +4,7 @@ import SwiftUI
 struct WelcomeView: View {
     let onChooseRegion: () -> Void
     let onChooseSpecies: () -> Void
+    let onExploreTaxonomy: () -> Void
     @ScaledMetric(relativeTo: .largeTitle) private var titleSize = 46
 
     var body: some View {
@@ -35,28 +36,35 @@ struct WelcomeView: View {
                     .font(.headline)
                     .foregroundStyle(Color(red: 0.01, green: 0.16, blue: 0.27))
                     .frame(maxWidth: .infinity)
+                    .padding(.horizontal, 20)
                     .padding(.vertical, 18)
                     .background(.white, in: .capsule)
             }
             .buttonStyle(.plain)
-            Button(action: onChooseSpecies) {
-                Text("Choose a species")
-                    .font(.headline)
-                    .frame(maxWidth: .infinity)
-                    .padding(.vertical, 18)
-                    .background(.black.opacity(0.25), in: .capsule)
-                    .overlay { Capsule().strokeBorder(.white.opacity(0.8), lineWidth: 1.5) }
-                    .contentShape(.capsule)
-            }
-            .buttonStyle(.plain)
+            outlinedButton("Choose a species", action: onChooseSpecies)
+            outlinedButton("Explore the taxonomy", action: onExploreTaxonomy)
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(.horizontal, 28)
         .padding(.top, 40)
         .padding(.bottom, 16)
     }
+
+    private func outlinedButton(_ title: String, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            Text(title)
+                .font(.headline)
+                .frame(maxWidth: .infinity)
+                .padding(.horizontal, 20)
+                .padding(.vertical, 18)
+                .background(.black.opacity(0.25), in: .capsule)
+                .overlay { Capsule().strokeBorder(.white.opacity(0.8), lineWidth: 1.5) }
+                .contentShape(.capsule)
+        }
+        .buttonStyle(.plain)
+    }
 }
 
 #Preview {
-    WelcomeView(onChooseRegion: {}, onChooseSpecies: {})
+    WelcomeView(onChooseRegion: {}, onChooseSpecies: {}, onExploreTaxonomy: {})
 }

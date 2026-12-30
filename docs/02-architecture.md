@@ -27,6 +27,7 @@ A local Swift package with no UI code.
 - `Models/`: the content as the app sees it.
   - `Species.swift`: a species, its pages, and the link to its genus.
   - `Content.swift`: the blocks that make up a page, and facts and review status.
+  - `TaxonomyNode.swift`: the taxonomy tree, worked out from the taxa and species. Nothing about the tree is stored.
   - `Region.swift`, `Taxon.swift`, `Illustration.swift`: a dive region, a group in the tree of life, and a bundled picture.
 - `Loading/`: the only code that knows the file layout.
   - `SpeciesCatalogue.swift`: loads everything, filters species by region, and works out the lineage of a species.
@@ -40,7 +41,7 @@ A local Swift package with no UI code.
 - `Welcome/`: the welcome screen and its animated background, which holds still when Reduce Motion is on.
 - `Regions/`: a map and a list of the same regions.
 - `Species/`: the list of species, and the swipeable pages for one species.
-- `Taxonomy/`: the path from kingdom to species, and the page for one group.
+- `Taxonomy/`: the interactive tree of all groups, the path from kingdom to one species, and the page for one group, with links to its species.
 - `Shared/`: the building blocks of the reading pages. `ContentBlocks` renders any Markdown page, so new content needs no new view. Change the layout here, once.
 
 ## Error handling

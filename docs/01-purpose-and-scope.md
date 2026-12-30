@@ -10,6 +10,7 @@ Help scuba divers understand the species they meet, one species at a time, in pa
 - A world map of dive regions.
 - A list of the species found in the chosen region.
 - A list of all species.
+- An interactive taxonomy tree, from kingdom to species, that covers every species in the app.
 - A set of swipeable pages per species, one per topic.
 - A classification page for each species, from kingdom to species, with pages for the main groups.
 - Offline use: dive sites often have no signal. Only the map background needs a connection.

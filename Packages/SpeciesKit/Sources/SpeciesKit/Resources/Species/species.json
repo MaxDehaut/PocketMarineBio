@@ -19,5 +19,24 @@
     "images": [
       { "file": "images/octopus.png", "credit": "Illustration by Max Dehaut" }
     ]
+  },
+  {
+    "id": "octopus-cyanea",
+    "commonName": "Day octopus",
+    "scientificName": "Octopus cyanea",
+    "summary": "A large reef octopus that hunts by day and changes its appearance constantly.",
+    "reviewStatus": "draft",
+    "regions": ["north-sulawesi"],
+    "classification": { "genus": "octopus", "file": "classification.md" },
+    "pages": [
+      { "title": "Overview", "file": "overview.md" },
+      { "title": "Identification", "file": "identification.md" },
+      { "title": "Biology", "file": "biology.md" },
+      { "title": "Behaviour", "file": "behaviour.md" },
+      { "title": "Habitat", "file": "habitat.md" },
+      { "title": "Diver encounters", "file": "encounters.md" },
+      { "title": "Conservation", "file": "conservation.md" }
+    ],
+    "images": []
   }
 ]

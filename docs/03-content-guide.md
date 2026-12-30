@@ -8,7 +8,7 @@
 4. Set `classification.genus` to the id of its genus in `Taxa.json`. If the genus is missing, see "Add a taxon".
 5. Run `./start.sh --test`.
 
-No Swift changes are needed.
+No Swift changes are needed. The species also appears in the taxonomy tree, in its place, and on the page of every group it belongs to.
 
 ### species.json
 
@@ -53,7 +53,7 @@ Separate paragraphs with an empty line. Images should be at least 1,000 pixels o
 
 Add an entry to `Packages/SpeciesKit/Sources/SpeciesKit/Resources/Regions.json`, with a unique id, a name, and the latitude and longitude of its pin. A region with no species shows "No species yet".
 
-Tag a species only where a source supports it. Close relatives are often confused between regions: the common octopus is not tagged in North Sulawesi, because no source we checked places it there.
+Tag a species only where a source supports it. Close relatives are often confused between regions: the common octopus is not tagged in North Sulawesi, where the day octopus is the species divers report.
 
 ## Topics
 
@@ -79,4 +79,4 @@ A species can have an extra page: add the file and link it in `species.json`.
 
 ## Reviews
 
-Each species, and the shared taxa, has a sheet in `docs/reviews/` that links every claim to its source and lists points to settle. See the [common octopus](reviews/octopus-vulgaris.md) and [taxa](reviews/taxa.md) sheets.
+Each species, and the shared taxa, has a sheet in `docs/reviews/` that links every claim to its source and lists points to settle. See the [common octopus](reviews/octopus-vulgaris.md), [day octopus](reviews/octopus-cyanea.md) and [taxa](reviews/taxa.md) sheets.

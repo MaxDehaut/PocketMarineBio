@@ -1,8 +1,8 @@
 # Pocket Marine Bio
 
-An iPhone app for scuba divers interested in marine biology. Choose a dive region on a map to see the species found there, or pick from all species, then swipe through short pages on its biology, behaviour, habitat and more. All regions and species work offline; only the map background needs a connection.
+An iPhone app for scuba divers interested in marine biology. Choose a dive region on a map to see the species found there, pick from all species, or explore the taxonomy, then swipe through short pages on its biology, behaviour, habitat and more. All regions and species work offline; only the map background needs a connection.
 
-**Status:** early prototype, with two regions and one draft species (common octopus). It runs in the iPhone simulator and has not been tried on a device.
+**Status:** early prototype, with two regions and two draft species (common octopus and day octopus). It runs in the iPhone simulator and has not been tried on a device.
 
 ## Prerequisites
 
