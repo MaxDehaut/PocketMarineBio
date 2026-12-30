@@ -86,3 +86,8 @@ Entries date from 2026-12-28 and are open to change. Max asked for the region ma
 
 **Why:** Max removed them from `species.json` and `Taxa.json`. The app no longer shows them for species, and the review sheets already link each claim to its source.
 **Trade-off:** tests can no longer check that content has a source, so this now depends on the review. The group pages keep their draft notice and picture credit, without a list of sources.
+
+## 16. Day octopus, not common octopus, for North Sulawesi
+
+**Why:** recent genetic work limits *Octopus vulgaris* to the Mediterranean and north-east Atlantic, and no source checked records it in North Sulawesi. Dive operators there list *Octopus cyanea*. Max chose it over tagging the common octopus.
+**Trade-off:** divers who know every octopus as "common octopus" will not find that name in this region.
