@@ -8,7 +8,7 @@
 4. Set `classification.genus` to the id of its genus in `Taxa.json`. If the genus is missing, see "Add a taxon".
 5. Run `./start.sh --test`.
 
-No Swift changes are needed.
+No Swift changes are needed. The species also appears in the taxonomy tree, in its place, and on the page of every group it belongs to.
 
 ### species.json
 

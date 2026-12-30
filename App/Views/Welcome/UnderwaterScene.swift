@@ -62,7 +62,7 @@ struct UnderwaterScene: View {
 
     private func drawDepthScale(in context: GraphicsContext, size: CGSize) {
         let top = size.height * 0.1
-        let step = size.height * 0.033
+        let step = size.height * 0.028 // Ends above the buttons.
         for tick in 0...20 {
             let isLabelled = tick.isMultiple(of: 5)
             let y = top + Double(tick) * step

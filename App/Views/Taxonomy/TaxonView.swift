@@ -4,6 +4,8 @@ import SwiftUI
 /// One group in the classification, such as the cephalopods.
 struct TaxonView: View {
     let taxon: Taxon
+    /// The species in the app that belong to this group.
+    let species: [Species]
 
     var body: some View {
         ContentPage(title: taxon.name) {
@@ -13,6 +15,10 @@ struct TaxonView: View {
             Text(taxon.summary).font(.title3)
             ForEach(taxon.paragraphs, id: \.self) { Text($0) }
             FactList(facts: taxon.facts, style: .stacked)
+            Text("Species in this group").font(.title2.bold()).accessibilityAddTraits(.isHeader)
+            ForEach(species) { item in
+                NavigationLink(value: item) { SpeciesName(species: item) }
+            }
             if taxon.reviewStatus == .draft {
                 Label("Draft content, not yet reviewed", systemImage: "pencil").foregroundStyle(.secondary)
             }

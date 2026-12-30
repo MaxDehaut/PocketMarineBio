@@ -91,3 +91,9 @@ Entries date from 2026-12-28 and are open to change. Max asked for the region ma
 
 **Why:** recent genetic work limits *Octopus vulgaris* to the Mediterranean and north-east Atlantic, and no source checked records it in North Sulawesi. Dive operators there list *Octopus cyanea*. Max chose it over tagging the common octopus.
 **Trade-off:** divers who know every octopus as "common octopus" will not find that name in this region.
+
+## 17. Taxonomy tree worked out from the content
+
+**Why:** Max asked for an interactive taxonomy, opened from the welcome screen, that grows with each new species. The tree is built from `Taxa.json` and `species.json` each time it is shown, so there is no second list to maintain. A test checks that every species is in it once.
+**Behaviour:** opening a group also opens the groups below it until the tree branches, so steps with only one choice cost no extra taps. Groups without a species are hidden.
+**Trade-off:** a species from a new group still needs its missing groups in `Taxa.json` first. With only octopuses, the tree is a single line down to the genus; it starts to branch with the first species from another group.

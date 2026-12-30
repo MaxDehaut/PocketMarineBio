@@ -10,8 +10,7 @@ struct SpeciesListView: View {
         List(species) { item in
             NavigationLink(value: item) {
                 VStack(alignment: .leading, spacing: 4) {
-                    Text(item.commonName).font(.headline)
-                    Text(item.scientificName).font(.subheadline).italic()
+                    SpeciesName(species: item)
                     Text(item.summary).font(.footnote).foregroundStyle(.secondary)
                 }
             }
