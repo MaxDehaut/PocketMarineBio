@@ -1,0 +1,23 @@
+[
+  {
+    "id": "octopus-vulgaris",
+    "commonName": "Common octopus",
+    "scientificName": "Octopus vulgaris",
+    "summary": "A solitary, short-lived cephalopod that changes colour and texture to blend into its surroundings.",
+    "reviewStatus": "draft",
+    "regions": ["mediterranean"],
+    "classification": { "genus": "octopus", "file": "classification.md" },
+    "pages": [
+      { "title": "Overview", "file": "overview.md" },
+      { "title": "Identification", "file": "identification.md" },
+      { "title": "Biology", "file": "biology.md" },
+      { "title": "Behaviour", "file": "behaviour.md" },
+      { "title": "Habitat", "file": "habitat.md" },
+      { "title": "Diver encounters", "file": "encounters.md" },
+      { "title": "Conservation", "file": "conservation.md" }
+    ],
+    "images": [
+      { "file": "images/octopus.png", "credit": "Illustration by Max Dehaut" }
+    ]
+  }
+]

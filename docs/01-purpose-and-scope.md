@@ -1,0 +1,24 @@
+# Purpose and scope
+
+## Purpose
+
+Help scuba divers understand the species they meet, one species at a time, in pages short enough to read between dives.
+
+## First version
+
+- A welcome screen.
+- A world map of dive regions.
+- A list of the species found in the chosen region.
+- A list of all species.
+- A set of swipeable pages per species, one per topic.
+- A classification page for each species, from kingdom to species, with pages for the main groups.
+- Offline use: dive sites often have no signal. Only the map background needs a connection.
+
+## Out of scope for now
+
+- Accounts, sync or a backend.
+- Dive logging, including species tagged by the diver.
+- Identifying species from photos.
+- iPad layout, and languages other than UK English.
+
+These are starting assumptions, not permanent exclusions.

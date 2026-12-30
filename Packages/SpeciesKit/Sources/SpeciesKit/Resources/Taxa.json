@@ -1,0 +1,126 @@
+[
+  {
+    "id": "animalia",
+    "rank": "kingdom",
+    "name": "Animalia",
+    "summary": "Multicellular organisms that feed on other organisms.",
+    "reviewStatus": "draft",
+    "paragraphs": [],
+    "facts": []
+  },
+  {
+    "id": "mollusca",
+    "rank": "phylum",
+    "name": "Mollusca",
+    "parent": "animalia",
+    "summary": "Soft-bodied, unsegmented invertebrates with a mantle.",
+    "reviewStatus": "draft",
+    "illustration": {
+      "file": "Images/molluscs.png",
+      "description": "A snail, a scallop shell, a closed clam and an open clam",
+      "credit": "Illustration by Max Dehaut"
+    },
+    "paragraphs": [
+      "About 90,000 living species are recognised, including snails, clams and chitons.",
+      "An octopus looks nothing like a snail, yet both share the same basic body plan: unsegmented, with a mantle, a radula and a muscular foot."
+    ],
+    "facts": [
+      { "label": "Mantle", "value": "A fold of body wall around a cavity used for breathing. In octopuses it is muscular and also powers jet propulsion." },
+      { "label": "Foot", "value": "A muscular foot for crawling in snails. In cephalopods it has become the arms and the siphon." },
+      { "label": "Radula", "value": "A rasping, tongue-like ribbon of chitin used for feeding. Octopuses have one as well as a beak." },
+      { "label": "Shell", "value": "External in most molluscs. In cephalopods it ranges from the full outer shell of the nautilus, through the internal shell of cuttlefish, to a tiny remnant or nothing in octopuses." }
+    ]
+  },
+  {
+    "id": "cephalopoda",
+    "rank": "class",
+    "name": "Cephalopoda",
+    "parent": "mollusca",
+    "summary": "'Head-footed' marine molluscs with arms or tentacles and a siphon.",
+    "reviewStatus": "draft",
+    "illustration": {
+      "file": "Images/cephalopods.png",
+      "description": "A nautilus, a squid and an octopus",
+      "credit": "Illustration by Max Dehaut"
+    },
+    "paragraphs": [
+      "About 800 living species are known. Most have left the slow, seabed life of other molluscs to become active predators."
+    ],
+    "facts": [
+      { "label": "Body plan", "value": "The same on both sides, with a distinct head joined directly to the arms." },
+      { "label": "Arms and tentacles", "value": "Limbs around the mouth, derived from the molluscan foot." },
+      { "label": "Siphon", "value": "Also called the hyponome or funnel. It expels water for jet propulsion." },
+      { "label": "Brain", "value": "Large, and protected by a case of cartilage." },
+      { "label": "Eyes", "value": "Camera-like in octopuses, squid and cuttlefish, with a retina that is not inverted as ours is. The nautilus has a simpler pinhole eye." },
+      { "label": "Circulation", "value": "Closed, with blood kept in vessels and fine capillaries, unlike other molluscs. Octopuses, squid and cuttlefish have three hearts." },
+      { "label": "Skin and ink", "value": "Most can change colour with nerve-controlled pigment cells, and release ink in defence." },
+      { "label": "Octopuses", "value": "Eight arms and no tentacles." },
+      { "label": "Squid and cuttlefish", "value": "Eight arms and two feeding tentacles." },
+      { "label": "Nautiluses", "value": "About 90 tentacles without suckers, and a coiled outer shell." }
+    ]
+  },
+  {
+    "id": "coleoidea",
+    "rank": "subclass",
+    "name": "Coleoidea",
+    "parent": "cephalopoda",
+    "summary": "Octopuses, squid and cuttlefish. Their shell is internal, reduced or absent, and most have an ink sac.",
+    "reviewStatus": "draft",
+    "paragraphs": [],
+    "facts": []
+  },
+  {
+    "id": "octopodiformes",
+    "rank": "superorder",
+    "name": "Octopodiformes",
+    "parent": "coleoidea",
+    "summary": "Octopuses and the vampire squid. All have eight arms. The vampire squid also has two thin filaments.",
+    "reviewStatus": "draft",
+    "paragraphs": [],
+    "facts": []
+  },
+  {
+    "id": "octopoda",
+    "rank": "order",
+    "name": "Octopoda",
+    "parent": "octopodiformes",
+    "summary": "Octopuses: soft-bodied, with eight suckered arms and no feeding tentacles.",
+    "reviewStatus": "draft",
+    "illustration": {
+      "file": "Species/octopus-vulgaris/images/octopus.png",
+      "description": "An octopus with eight curling arms lined with suckers",
+      "credit": "Illustration by Max Dehaut"
+    },
+    "paragraphs": [
+      "Octopuses show how far the mollusc body plan can stretch: from slow, shelled ancestors to agile predators that learn, solve problems and hide in plain sight."
+    ],
+    "facts": [
+      { "label": "Body", "value": "Almost entirely soft, so it can squeeze through small gaps." },
+      { "label": "Arms", "value": "Eight, arranged around the mouth and lined with suckers." },
+      { "label": "Plural", "value": "Octopuses in standard English. Octopodes follows the Greek, and Octopoda is the scientific name of the order." }
+    ]
+  },
+  {
+    "id": "octopodidae",
+    "rank": "family",
+    "name": "Octopodidae",
+    "parent": "octopoda",
+    "summary": "The family with most known octopuses, about 175 species. They live mainly on the seabed.",
+    "reviewStatus": "draft",
+    "paragraphs": [],
+    "facts": []
+  },
+  {
+    "id": "octopus",
+    "rank": "genus",
+    "name": "Octopus",
+    "parent": "octopodidae",
+    "summary": "Eight-armed, muscular octopuses that live on the seabed.",
+    "reviewStatus": "draft",
+    "paragraphs": [],
+    "facts": [
+      { "label": "Name", "value": "From the Ancient Greek okto, eight, and pous, foot." },
+      { "label": "Described by", "value": "Georges Cuvier, 1797" }
+    ]
+  }
+]

@@ -1,0 +1,3 @@
+- **Name:** From the Latin *vulgaris*, meaning common
+- **Described by:** Georges Cuvier, 1797
+- **Type species:** The reference species for the genus *Octopus*

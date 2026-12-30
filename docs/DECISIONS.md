@@ -1,0 +1,88 @@
+# Decision log
+
+Entries date from 2026-12-28 and are open to change. Max asked for the region map and the species folders; the other choices are proposals.
+
+## 1. Native SwiftUI, iOS 17 or later
+
+**Why:** the app is iPhone only, and SwiftUI covers lists and paging without dependencies.
+**Trade-off:** no Android version without a rewrite, and older iPhones are excluded.
+
+## 2. Content as bundled JSON, one file per species
+
+**Replaced by decision 12**, except that content is still bundled with the app.
+
+**Why:** works offline, needs no backend, and a species can be added without touching Swift.
+**Trade-off:** new content needs an app update, and JSON is less pleasant than Markdown for long text.
+
+## 3. A fixed list of topics
+
+**Replaced by decision 12.** The topics are now a convention in the content guide.
+
+**Why:** species stay consistent and comparable, and one view renders every page.
+**Trade-off:** a new topic needs a small code change.
+
+## 4. Content and model in a separate Swift package
+
+**Why:** content can be tested from the command line, without Xcode or a simulator.
+**Trade-off:** one more module than a small app strictly needs.
+
+## 5. Xcode project generated with XcodeGen
+
+**Why:** `project.yml` is short and readable, and avoids merge conflicts in the project file.
+**Trade-off:** contributors must install XcodeGen, and settings changed in Xcode are lost when the project is regenerated.
+
+## 6. Region map with MapKit, plus a list
+
+**Why:** MapKit needs no artwork or dependency. The list keeps regions reachable offline.
+**Trade-off:** the map background needs a connection, and MapKit does not zoom out to the whole world at iPhone width. A globe style did not appear in the simulator, so it could not be checked.
+**Alternative:** bundle our own world map. It would show the whole world and work offline, but needs map data and more code.
+
+## 7. Region tags stored with each species
+
+**Why:** a species and its regions are written and reviewed together, and tests reject unknown regions.
+**Trade-off:** seeing every species in a region means searching the files, or using the app.
+
+## 8. Welcome screen drawn in code, shown at each launch
+
+**Why:** it works offline, fits any screen size, and needs no image licences.
+**Trade-off:** a photo or illustration would look richer, and regular users need one extra tap. It is also the way to switch between browsing by region and by species, so skipping it would need another way to switch.
+
+## 9. Taxonomy stored once and shared by all species
+
+**Why:** most classification content applies to whole groups. Each group is written and corrected in one place, and a new species gets its classification page by naming its genus.
+**Trade-off:** adding a species from a new group means adding its missing taxa first, and an error in a shared group shows up in every species below it.
+**Alternative:** a classification topic written in each species file. Simpler for one species, but the text would be copied into every cephalopod.
+
+## 10. App icon drawn by a script
+
+**Why:** the icon can be changed and regenerated without a design tool, and there is no artwork licence to manage. It uses the welcome screen's colours.
+**Trade-off:** fine for a simple shape, but slower than a design tool for detailed artwork. There are no custom dark or tinted versions yet.
+
+## 11. Pictures bundled with the content, one per taxon
+
+**Why:** the picture, its description and its credit sit next to the text they illustrate, and tests catch a missing file. Every species in a group shares the picture.
+**Trade-off:** each image makes the app slightly larger, and images are not resized for each screen density as they would be in an asset catalogue.
+
+## 12. One folder per species, with Markdown pages
+
+**Why:** long text is easier to write and review in Markdown than in JSON, and everything about a species sits in one place. `species.json` holds the details, page order and links, so a page can be added without touching Swift.
+**Trade-off:** more files per species, and page titles and order are no longer enforced by the code. Tests check that every file is linked and that the overview comes first.
+**Parser:** a small one of our own, for the few block types the app needs. It adds no dependency, but does not cover all of Markdown.
+**Taxa stay in JSON:** their texts are short and shared by many species. The Octopoda group borrows its picture from the common octopus folder, to avoid a second copy, so moving that file means updating `Taxa.json`.
+
+## 13. No sources page for species
+
+**Extended by decision 15**, which removes sources from the content files too.
+
+**Why:** Max asked to remove it. Sources stay in `species.json`, where the tests still require them, and in the review sheets.
+**Trade-off:** readers no longer see the sources, the draft notice or the picture credits of a species. The group pages, such as Cephalopoda, still show theirs. A picture whose licence requires a visible credit would need a new place for it.
+
+## 14. One species.json for all species
+
+**Why:** Max asked to move it from the species folder to `Resources/Species`. As a list, it covers every species, and the whole catalogue can be read in one place.
+**Trade-off:** a species is no longer self-contained: adding one means a folder and an entry in the shared file, which grows with each species and can cause merge conflicts. Tests catch a folder without an entry, and the reverse.
+
+## 15. Sources kept only in the review sheets
+
+**Why:** Max removed them from `species.json` and `Taxa.json`. The app no longer shows them for species, and the review sheets already link each claim to its source.
+**Trade-off:** tests can no longer check that content has a source, so this now depends on the review. The group pages keep their draft notice and picture credit, without a list of sources.

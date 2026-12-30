@@ -1,0 +1,22 @@
+# Roadmap and open questions
+
+## Next
+
+1. Add the first species for North Sulawesi, which has none.
+2. Review the common octopus, using its [review sheet](reviews/octopus-vulgaris.md), and the [shared taxa](reviews/taxa.md).
+3. Try the app on an iPhone, including without a connection.
+
+## Later
+
+- More images on the species pages, with credit and licence recorded for each.
+- Sharper versions of the three taxonomy images.
+- Search and grouping, once the list is long enough to need them.
+- Visual design beyond the welcome screen and icon.
+
+## Open questions
+
+- Who reviews content before it is marked `reviewed`?
+- Where will further images come from, and under which licences?
+- Which regions come next, and how large should a region be?
+- Is a map showing half the world enough, or should the app bundle its own world map?
+- Will the app be published on the App Store? If so, is `com.maxdehaut` the right bundle prefix?
