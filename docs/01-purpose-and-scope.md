@@ -12,7 +12,6 @@ Help scuba divers understand the species they meet, one species at a time, in pa
 - A list of all species.
 - A set of swipeable pages per species, one per topic.
 - A classification page for each species, from kingdom to species, with pages for the main groups.
-- A sources page for each species, which also shows whether the content has been reviewed.
 - Offline use: dive sites often have no signal. Only the map background needs a connection.
 
 ## Out of scope for now

@@ -15,12 +15,12 @@ No Swift changes are needed.
 | Field | Contents |
 |---|---|
 | `commonName`, `scientificName`, `summary` | Shown in the species list |
-| `reviewStatus` | `draft` or `reviewed` |
+| `reviewStatus` | `draft` or `reviewed`. Not shown in the app |
 | `regions` | Region ids from `Regions.json` |
 | `classification` | The genus id, and the Markdown file with facts about the species itself, such as the meaning of its name |
 | `pages` | The title and file of each page, in display order |
-| `images` | The file and credit of each image |
-| `sources` | The title and link of each source |
+| `images` | The file and credit of each image. The credit is not shown in the app |
+| `sources` | The title and link of each source. Kept for reviews, not shown in the app |
 
 File paths are relative to the species folder. Every file in the folder must be linked here.
 

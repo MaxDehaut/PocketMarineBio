@@ -69,3 +69,8 @@ Entries date from 2026-12-28 and are open to change. Max asked for the region ma
 **Trade-off:** more files per species, and page titles and order are no longer enforced by the code. Tests check that every file is linked and that the overview comes first.
 **Parser:** a small one of our own, for the few block types the app needs. It adds no dependency, but does not cover all of Markdown.
 **Taxa stay in JSON:** their texts are short and shared by many species. The Octopoda group borrows its picture from the common octopus folder, to avoid a second copy, so moving that file means updating `Taxa.json`.
+
+## 13. No sources page for species
+
+**Why:** Max asked to remove it. Sources stay in `species.json`, where the tests still require them, and in the review sheets.
+**Trade-off:** readers no longer see the sources, the draft notice or the picture credits of a species. The group pages, such as Cephalopoda, still show theirs. A picture whose licence requires a visible credit would need a new place for it.
