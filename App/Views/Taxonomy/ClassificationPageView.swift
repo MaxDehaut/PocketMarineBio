@@ -22,7 +22,7 @@ struct ClassificationPageView: View {
             }
             VStack(alignment: .leading, spacing: 12) {
                 step(rank: "Species", name: species.scientificName, isItalic: true, summary: species.commonName)
-                FactList(facts: species.classification.facts)
+                ContentBlocks(blocks: species.classification.blocks, factStyle: .stacked)
             }
             .padding(.leading, indent(at: lineage.count))
         }

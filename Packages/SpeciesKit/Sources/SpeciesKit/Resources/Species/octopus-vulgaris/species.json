@@ -1,0 +1,33 @@
+{
+  "commonName": "Common octopus",
+  "scientificName": "Octopus vulgaris",
+  "summary": "A solitary, short-lived cephalopod that changes colour and texture to blend into its surroundings.",
+  "reviewStatus": "draft",
+  "regions": ["mediterranean"],
+  "classification": { "genus": "octopus", "file": "classification.md" },
+  "pages": [
+    { "title": "Overview", "file": "overview.md" },
+    { "title": "Identification", "file": "identification.md" },
+    { "title": "Biology", "file": "biology.md" },
+    { "title": "Behaviour", "file": "behaviour.md" },
+    { "title": "Habitat", "file": "habitat.md" },
+    { "title": "Diver encounters", "file": "encounters.md" },
+    { "title": "Conservation", "file": "conservation.md" }
+  ],
+  "images": [
+    { "file": "images/octopus.png", "credit": "Illustration by Max Dehaut" }
+  ],
+  "sources": [
+    { "title": "WoRMS: Octopus vulgaris", "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=140605" },
+    { "title": "Lourenço et al. (2015): Stylets in Octopus vulgaris", "url": "https://agris.fao.org/search/en/records/65de759763b8185d9ca8af97" },
+    { "title": "Animal Diversity Web: Octopus vulgaris", "url": "https://animaldiversity.org/accounts/Octopus_vulgaris/" },
+    { "title": "MarLIN: Common octopus", "url": "https://www.marlin.ac.uk/species/detail/1117" },
+    { "title": "SeaLifeBase: Octopus vulgaris", "url": "https://www.sealifebase.se/summary/speciessummary.php?id=58190" },
+    { "title": "Marine Management Organisation: Octopus ID card (PDF)", "url": "https://assets.publishing.service.gov.uk/media/6a845f653d82f78d5c5144c1/MMO_species_ID_card_-_octopus.pdf" },
+    { "title": "Natural History Museum: Octopuses keep surprising us", "url": "https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html" },
+    { "title": "Countryfile: Common octopus", "url": "https://www.countryfile.com/wildlife/marine-life/common-octopus" },
+    { "title": "Girls that Scuba: Why not to touch marine life", "url": "https://www.girlsthatscuba.com/why-not-to-touch-marine-life/" },
+    { "title": "Wikipedia: Common octopus", "url": "https://en.wikipedia.org/wiki/Common_octopus" },
+    { "title": "Wikipedia: Curled octopus", "url": "https://en.wikipedia.org/wiki/Eledone_cirrhosa" }
+  ]
+}

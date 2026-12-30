@@ -2,13 +2,41 @@
 
 ## Add a species
 
-1. Create `Packages/SpeciesKit/Sources/SpeciesKit/Resources/Species/<id>.json`. The id is the scientific name in lowercase with hyphens, such as `octopus-vulgaris`.
-2. Copy the structure of [`octopus-vulgaris.json`](../Packages/SpeciesKit/Sources/SpeciesKit/Resources/Species/octopus-vulgaris.json).
-3. List in `regions` the id of every region where a source places the species.
+1. Create a folder in `Packages/SpeciesKit/Sources/SpeciesKit/Resources/Species/`. Name it after the scientific name, in lowercase with hyphens, such as `octopus-vulgaris`.
+2. Copy the structure of [`octopus-vulgaris/`](../Packages/SpeciesKit/Sources/SpeciesKit/Resources/Species/octopus-vulgaris): `species.json`, one Markdown file per page, and an `images` folder.
+3. In `species.json`, list in `regions` the id of every region where a source places the species.
 4. Set `classification.genus` to the id of its genus in `Taxa.json`. If the genus is missing, see "Add a taxon".
 5. Run `./start.sh --test`.
 
 No Swift changes are needed.
+
+### species.json
+
+| Field | Contents |
+|---|---|
+| `commonName`, `scientificName`, `summary` | Shown in the species list |
+| `reviewStatus` | `draft` or `reviewed` |
+| `regions` | Region ids from `Regions.json` |
+| `classification` | The genus id, and the Markdown file with facts about the species itself, such as the meaning of its name |
+| `pages` | The title and file of each page, in display order |
+| `images` | The file and credit of each image |
+| `sources` | The title and link of each source |
+
+File paths are relative to the species folder. Every file in the folder must be linked here.
+
+### Markdown
+
+Pages support this subset. The page title comes from `species.json`, so do not repeat it in the file.
+
+| Write | For |
+|---|---|
+| `- **Label:** value` | A fact. Every item in the list must follow this pattern |
+| `- item` | An ordinary list |
+| `## Heading` | A heading within the page |
+| `![Description](images/file.png)` | An image, on a line of its own. VoiceOver reads the description. List the image in `species.json` too |
+| `*italics*`, `**bold**`, `[text](url)` | Styles within the text. Put scientific names in italics |
+
+Separate paragraphs with an empty line. Images should be at least 1,000 pixels on the long side, with a known licence.
 
 ## Add a taxon
 
@@ -16,8 +44,8 @@ No Swift changes are needed.
 
 - Put a fact at the highest group it is true for. "Three hearts" belongs to the cephalopods, not to each species.
 - Leave `paragraphs` and `facts` empty if the summary says enough. The app then shows no separate page.
-- To add a picture, put the file in `Resources/Images` and fill in `illustration` with the file name, a description for VoiceOver and a credit. Use at least 1,000 pixels on the long side, and only artwork whose licence is known.
-- Facts about the species itself, such as the meaning of its name, go in `classification.facts` in the species file.
+- To add a picture, put the file in `Resources/Images` and fill in `illustration` with its path from `Resources`, a description for VoiceOver and a credit. Use at least 1,000 pixels on the long side, and only artwork whose licence is known.
+- Facts about the species itself, such as the meaning of its name, go in its `classification.md`.
 
 ## Add a region
 
@@ -27,19 +55,19 @@ Tag a species only where a source supports it. Close relatives are often confuse
 
 ## Topics
 
-Pages must follow this order. Only `overview` is required: leave out a topic rather than pad it.
+Use these pages, in this order, so that species stay comparable. Only `overview.md` is required, and it comes first: leave out a topic rather than pad it.
 
-| Topic | Covers |
-|---|---|
-| `overview` | What it is, with key figures |
-| `identification` | How to recognise it, and similar species |
-| `biology` | Anatomy, physiology, reproduction |
-| `behaviour` | Feeding, defence, social life |
-| `habitat` | Where it lives, range and depth |
-| `encounter` | Where to look, and how to observe it without disturbing it |
-| `conservation` | Status and threats |
+| File | Title | Covers |
+|---|---|---|
+| `overview.md` | Overview | What it is, with key figures |
+| `identification.md` | Identification | How to recognise it, and similar species |
+| `biology.md` | Biology | Anatomy, physiology, reproduction |
+| `behaviour.md` | Behaviour | Feeding, defence, social life |
+| `habitat.md` | Habitat | Where it lives, range and depth |
+| `encounters.md` | Diver encounters | Where to look, and how to observe it without disturbing it |
+| `conservation.md` | Conservation | Status and threats |
 
-To add a topic, add a case and title to `Topic` in `Species.swift`.
+A species can have an extra page: add the file and link it in `species.json`.
 
 ## Writing rules
 

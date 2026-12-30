@@ -1,6 +1,6 @@
 # Decision log
 
-Entries date from 2026-12-28 and are open to change. Max asked for the region map; the other choices are proposals.
+Entries date from 2026-12-28 and are open to change. Max asked for the region map and the species folders; the other choices are proposals.
 
 ## 1. Native SwiftUI, iOS 17 or later
 
@@ -9,10 +9,14 @@ Entries date from 2026-12-28 and are open to change. Max asked for the region ma
 
 ## 2. Content as bundled JSON, one file per species
 
+**Replaced by decision 12**, except that content is still bundled with the app.
+
 **Why:** works offline, needs no backend, and a species can be added without touching Swift.
 **Trade-off:** new content needs an app update, and JSON is less pleasant than Markdown for long text.
 
 ## 3. A fixed list of topics
+
+**Replaced by decision 12.** The topics are now a convention in the content guide.
 
 **Why:** species stay consistent and comparable, and one view renders every page.
 **Trade-off:** a new topic needs a small code change.
@@ -33,7 +37,7 @@ Entries date from 2026-12-28 and are open to change. Max asked for the region ma
 **Trade-off:** the map background needs a connection, and MapKit does not zoom out to the whole world at iPhone width. A globe style did not appear in the simulator, so it could not be checked.
 **Alternative:** bundle our own world map. It would show the whole world and work offline, but needs map data and more code.
 
-## 7. Region tags stored in each species file
+## 7. Region tags stored with each species
 
 **Why:** a species and its regions are written and reviewed together, and tests reject unknown regions.
 **Trade-off:** seeing every species in a region means searching the files, or using the app.
@@ -58,3 +62,10 @@ Entries date from 2026-12-28 and are open to change. Max asked for the region ma
 
 **Why:** the picture, its description and its credit sit next to the text they illustrate, and tests catch a missing file. Every species in a group shares the picture.
 **Trade-off:** each image makes the app slightly larger, and images are not resized for each screen density as they would be in an asset catalogue.
+
+## 12. One folder per species, with Markdown pages
+
+**Why:** long text is easier to write and review in Markdown than in JSON, and everything about a species sits in one place. `species.json` holds the details, page order and links, so a page can be added without touching Swift.
+**Trade-off:** more files per species, and page titles and order are no longer enforced by the code. Tests check that every file is linked and that the overview comes first.
+**Parser:** a small one of our own, for the few block types the app needs. It adds no dependency, but does not cover all of Markdown.
+**Taxa stay in JSON:** their texts are short and shared by many species. The Octopoda group borrows its picture from the common octopus folder, to avoid a second copy, so moving that file means updating `Taxa.json`.

@@ -1,32 +1,47 @@
 # Architecture
 
 ```
-Regions.json + Taxa.json + Species/*.json ──▶ SpeciesKit (model, loader, tests) ──▶ App (SwiftUI views)
+Regions.json + Taxa.json + Species/<id>/ ──▶ SpeciesKit (model, loader, tests) ──▶ App (SwiftUI views)
+```
+
+## Content
+
+```
+Resources/
+├── Regions.json
+├── Taxa.json
+├── Images/                  pictures of groups, used by Taxa.json
+└── Species/
+    └── octopus-vulgaris/
+        ├── species.json     details, page order, and links to the files below
+        ├── overview.md      one Markdown file per page
+        ├── …
+        ├── classification.md
+        └── images/
 ```
 
 ## SpeciesKit
 
 A local Swift package with no UI code.
 
-- `Species.swift`: the content model. A species has region ids and pages, and each page has a topic, paragraphs and facts.
-- `Region.swift`: a dive region, with a name and map position.
-- `Taxon.swift`: a group in the tree of life, and the link from a species to its genus.
-- `Illustration.swift`: a bundled picture, with its description and credit.
-- `SpeciesCatalogue.swift`: loads the content, filters species by region, and works out the lineage of a species.
-- Tests apply the content rules to every bundled file, so new species are covered automatically.
+- `Models/`: the content as the app sees it.
+  - `Species.swift`: a species, its pages, and the link to its genus.
+  - `Content.swift`: the blocks that make up a page, and facts, sources and review status.
+  - `Region.swift`, `Taxon.swift`, `Illustration.swift`: a dive region, a group in the tree of life, and a bundled picture.
+- `Loading/`: the only code that knows the file layout.
+  - `SpeciesCatalogue.swift`: loads everything, filters species by region, and works out the lineage of a species.
+  - `SpeciesFolder.swift`: reads `species.json` and the files it links to.
+  - `MarkdownParser.swift`: splits a page into blocks.
+- Tests apply the content rules to every species folder, so new species are covered automatically. They also fail if a file is linked but missing, or present but not linked.
 
 ## App
 
 - `RootView`: owns the navigation, which starts at the welcome screen.
-- `WelcomeView`: the app name, a short introduction, and buttons to the region map and the list of all species.
-- `UnderwaterScene`: the animated background of the welcome screen. It holds still when Reduce Motion is on.
-- `RegionMapView`: a map and a list of the same regions.
-- `SpeciesListView`: the species of one region, or all species.
-- `SpeciesPagerView`: the swipeable pages for one species.
-- `TopicPageView`: renders any topic, so a new species needs no new view.
-- `ClassificationPageView`: the path from kingdom to species, built from the lineage.
-- `TaxonView`: one group, such as the cephalopods.
-- `ContentPage`, `FactList`, `SourceList`, `IllustrationView`: the shared building blocks of these pages. Change the layout here, once.
+- `Welcome/`: the welcome screen and its animated background, which holds still when Reduce Motion is on.
+- `Regions/`: a map and a list of the same regions.
+- `Species/`: the list of species, and the swipeable pages for one species.
+- `Taxonomy/`: the path from kingdom to species, and the page for one group.
+- `Shared/`: the building blocks of the reading pages. `ContentBlocks` renders any Markdown page, so new content needs no new view. Change the layout here, once.
 
 ## Error handling
 
@@ -37,4 +52,4 @@ The loader stops at the first unreadable file and names it. The app then shows a
 - No UI tests.
 - The map shows about half the world at a time on an iPhone, which is as far as MapKit zooms out. See decision 6.
 - Region names at the edge of the map can be slightly cut off.
-- Images are supported for taxa, not yet for species or topics.
+- Only part of Markdown is supported. Anything else, such as a table, shows as plain text. See the [content guide](03-content-guide.md#markdown).

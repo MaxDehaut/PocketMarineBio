@@ -8,7 +8,7 @@
 
 ## Later
 
-- Images for species and topics, with credit and licence recorded for each.
+- More images on the species pages, with credit and licence recorded for each.
 - Sharper versions of the three taxonomy images.
 - Search and grouping, once the list is long enough to need them.
 - Visual design beyond the welcome screen and icon.

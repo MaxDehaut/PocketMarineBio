@@ -8,30 +8,42 @@ import Testing
         #expect(try SpeciesCatalogue.load().species.contains { $0.id == "octopus-vulgaris" })
     }
 
-    @Test(arguments: SpeciesCatalogue.contentFiles())
-    func contentFollowsTheRules(file: URL) throws {
-        let species = try SpeciesCatalogue.decode(Species.self, from: file)
-        let knownRegions = Set(try SpeciesCatalogue.load().regions.map(\.id))
+    @Test(arguments: SpeciesFolder.all().map(\.id))
+    func speciesFollowsTheRules(id: String) throws {
+        let catalogue = try SpeciesCatalogue.load()
+        let species = try #require(catalogue.species.first { $0.id == id })
 
-        #expect(species.id == file.deletingPathExtension().lastPathComponent, "id must match the file name")
-        #expect(species.id == species.scientificName.lowercased().replacingOccurrences(of: " ", with: "-"))
+        #expect(id == species.scientificName.lowercased().replacingOccurrences(of: " ", with: "-"), "the folder is named after the species")
         #expect(!species.sources.isEmpty, "at least one source is required")
-        #expect(species.pages.first?.topic == .overview, "the overview page is required and comes first")
 
-        #expect(!species.regions.isEmpty, "at least one region is required, or the species cannot be reached")
+        #expect(!species.regions.isEmpty, "at least one region is required")
         #expect(Set(species.regions).count == species.regions.count, "regions must be unique")
-        #expect(knownRegions.isSuperset(of: species.regions), "every region must exist in Regions.json")
+        #expect(Set(catalogue.regions.map(\.id)).isSuperset(of: species.regions), "every region must exist in Regions.json")
 
-        let lineage = try SpeciesCatalogue.load().lineage(of: species)
+        let lineage = catalogue.lineage(of: species)
         #expect(lineage.first?.rank == .kingdom, "the classification must lead up to a kingdom")
         #expect(lineage.last?.rank == .genus)
         #expect(lineage.last?.name == species.scientificName.split(separator: " ").first.map(String.init))
 
-        let topics = species.pages.map(\.topic)
-        #expect(topics == Topic.allCases.filter(topics.contains), "topics must be unique and in display order")
+        #expect(species.pages.first?.id == "overview.md", "the overview page is required and comes first")
+        #expect(Set(species.pages.map(\.id)).count == species.pages.count, "pages must be unique")
         for page in species.pages {
-            #expect(!page.paragraphs.isEmpty, "\(page.topic) has no text")
+            #expect(!page.title.isEmpty && !page.blocks.isEmpty, "\(page.id) needs a title and text")
         }
+        for illustration in species.illustrations {
+            #expect(illustration.url != nil, "\(illustration.file) is missing")
+            #expect(!illustration.description.isEmpty && !illustration.credit.isEmpty, "\(illustration.file) needs a description and credit")
+        }
+    }
+
+    /// Catches a file that was added but never linked, or linked but never added.
+    @Test(arguments: SpeciesFolder.all().map(\.id))
+    func manifestLinksEveryFile(id: String) throws {
+        let folder = try #require(SpeciesFolder.all().first { $0.id == id })
+        let paths = try FileManager.default.subpathsOfDirectory(atPath: folder.url.path)
+        let files = paths.filter { !$0.hasSuffix(".DS_Store") && $0.contains(".") && $0 != SpeciesFolder.manifestName }
+
+        #expect(try folder.manifest().linkedFiles.sorted() == files.sorted())
     }
 
     @Test func regionsAreValid() throws {
@@ -49,7 +61,7 @@ import Testing
         for taxon in taxa {
             #expect(!taxon.sources.isEmpty, "\(taxon.id) needs at least one source")
             if let illustration = taxon.illustration {
-                #expect(illustration.url != nil, "\(illustration.file) is missing from Resources/Images")
+                #expect(illustration.url != nil, "\(illustration.file) is missing from Resources")
                 #expect(!illustration.description.isEmpty && !illustration.credit.isEmpty)
             }
             guard let parentID = taxon.parent else {
@@ -78,8 +90,24 @@ import Testing
         defer { try? FileManager.default.removeItem(at: file) }
 
         let error = #expect(throws: SpeciesCatalogue.LoadError.self) {
-            try SpeciesCatalogue.decode(Species.self, from: file)
+            try SpeciesCatalogue.decode(SpeciesManifest.self, from: file)
         }
         #expect(error?.localizedDescription.contains(file.lastPathComponent) == true)
+    }
+
+    @Test func reportsAnImageMissingFromTheManifest() throws {
+        let folder = FileManager.default.temporaryDirectory.appending(path: UUID().uuidString)
+        try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+        defer { try? FileManager.default.removeItem(at: folder) }
+        let manifest = """
+        { "commonName": "A", "scientificName": "A b", "summary": "", "reviewStatus": "draft", "regions": [],
+          "classification": { "genus": "a", "file": "overview.md" },
+          "pages": [{ "title": "Overview", "file": "overview.md" }], "images": [], "sources": [] }
+        """
+        try Data(manifest.utf8).write(to: folder.appending(path: SpeciesFolder.manifestName))
+        try Data("![A](images/a.png)".utf8).write(to: folder.appending(path: "overview.md"))
+
+        let error = #expect(throws: SpeciesCatalogue.LoadError.self) { try SpeciesFolder(url: folder).load() }
+        #expect(error?.localizedDescription.contains("images/a.png") == true)
     }
 }

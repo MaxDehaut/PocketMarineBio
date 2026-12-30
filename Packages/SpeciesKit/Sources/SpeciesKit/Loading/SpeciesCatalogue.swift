@@ -1,6 +1,6 @@
 import Foundation
 
-/// The regions, taxa and species bundled with the app. Adding a species means adding a JSON file.
+/// The regions, taxa and species bundled with the app. Adding a species means adding a folder.
 public struct SpeciesCatalogue: Sendable {
     /// Sorted by name.
     public let regions: [Region]
@@ -21,14 +21,14 @@ public struct SpeciesCatalogue: Sendable {
     }
 
     public static func load() throws -> SpeciesCatalogue {
-        let files = contentFiles()
-        guard !files.isEmpty,
+        let folders = SpeciesFolder.all()
+        guard !folders.isEmpty,
               let regionsFile = Bundle.module.url(forResource: "Regions", withExtension: "json"),
               let taxaFile = Bundle.module.url(forResource: "Taxa", withExtension: "json")
         else { throw LoadError.noContent }
         return SpeciesCatalogue(
             regions: try decode([Region].self, from: regionsFile),
-            species: try files.map { try decode(Species.self, from: $0) },
+            species: try folders.map { try $0.load() },
             taxa: try decode([Taxon].self, from: taxaFile)
         )
     }
@@ -52,10 +52,6 @@ public struct SpeciesCatalogue: Sendable {
             nextID = taxon.parent
         }
         return lineage
-    }
-
-    static func contentFiles() -> [URL] {
-        Bundle.module.urls(forResourcesWithExtension: "json", subdirectory: "Species") ?? []
     }
 
     static func decode<Content: Decodable>(_ type: Content.Type, from file: URL) throws -> Content {

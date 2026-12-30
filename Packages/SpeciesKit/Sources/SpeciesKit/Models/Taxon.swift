@@ -24,10 +24,3 @@ public enum TaxonRank: String, Codable, CaseIterable, Sendable {
 
     public var title: String { rawValue.capitalized }
 }
-
-/// Places a species in the tree. Everything above the genus comes from Taxa.json.
-public struct Classification: Codable, Hashable, Sendable {
-    /// Id of the genus in Taxa.json.
-    public let genus: String
-    public let facts: [Fact]
-}
