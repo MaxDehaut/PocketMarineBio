@@ -14,11 +14,6 @@ public struct Fact: Codable, Hashable, Sendable {
     public let value: String
 }
 
-public struct Source: Codable, Hashable, Sendable {
-    public let title: String
-    public let url: URL
-}
-
 public enum ReviewStatus: String, Codable, Sendable {
     case draft
     case reviewed

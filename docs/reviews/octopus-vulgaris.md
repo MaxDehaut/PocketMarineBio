@@ -48,3 +48,17 @@ Checked by Claude on 2026-12-28 against the cited pages. The content stays `draf
 - **Conduct source:** GTS is an advice article, not an official code. The PADI and WWF pages refused automated access, and the Green Fins code was not found.
 - **Partial reads:** the end of the Wikipedia common octopus page was seen only as a summary, which may affect the species complex claim.
 - **Removed source:** the Marine Conservation Society page refused automated access, so it is no longer cited.
+
+## Sources
+
+- [WoRMS: Octopus vulgaris](https://www.marinespecies.org/aphia.php?p=taxdetails&id=140605)
+- [Lourenço et al. (2015): Stylets in Octopus vulgaris](https://agris.fao.org/search/en/records/65de759763b8185d9ca8af97)
+- [Animal Diversity Web: Octopus vulgaris](https://animaldiversity.org/accounts/Octopus_vulgaris/)
+- [MarLIN: Common octopus](https://www.marlin.ac.uk/species/detail/1117)
+- [SeaLifeBase: Octopus vulgaris](https://www.sealifebase.se/summary/speciessummary.php?id=58190)
+- [Marine Management Organisation: Octopus ID card (PDF)](https://assets.publishing.service.gov.uk/media/6a845f653d82f78d5c5144c1/MMO_species_ID_card_-_octopus.pdf)
+- [Natural History Museum: Octopuses keep surprising us](https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html)
+- [Countryfile: Common octopus](https://www.countryfile.com/wildlife/marine-life/common-octopus)
+- [Girls that Scuba: Why not to touch marine life](https://www.girlsthatscuba.com/why-not-to-touch-marine-life/)
+- [Wikipedia: Common octopus](https://en.wikipedia.org/wiki/Common_octopus)
+- [Wikipedia: Curled octopus](https://en.wikipedia.org/wiki/Eledone_cirrhosa)

@@ -1,7 +1,7 @@
 # Architecture
 
 ```
-Regions.json + Taxa.json + Species/<id>/ ──▶ SpeciesKit (model, loader, tests) ──▶ App (SwiftUI views)
+Regions.json + Taxa.json + Species/ ──▶ SpeciesKit (model, loader, tests) ──▶ App (SwiftUI views)
 ```
 
 ## Content
@@ -12,8 +12,8 @@ Resources/
 ├── Taxa.json
 ├── Images/                  pictures of groups, used by Taxa.json
 └── Species/
+    ├── species.json         every species: details, page order, and links to its files
     └── octopus-vulgaris/
-        ├── species.json     details, page order, and links to the files below
         ├── overview.md      one Markdown file per page
         ├── …
         ├── classification.md
@@ -26,13 +26,13 @@ A local Swift package with no UI code.
 
 - `Models/`: the content as the app sees it.
   - `Species.swift`: a species, its pages, and the link to its genus.
-  - `Content.swift`: the blocks that make up a page, and facts, sources and review status.
+  - `Content.swift`: the blocks that make up a page, and facts and review status.
   - `Region.swift`, `Taxon.swift`, `Illustration.swift`: a dive region, a group in the tree of life, and a bundled picture.
 - `Loading/`: the only code that knows the file layout.
   - `SpeciesCatalogue.swift`: loads everything, filters species by region, and works out the lineage of a species.
-  - `SpeciesFolder.swift`: reads `species.json` and the files it links to.
+  - `SpeciesFolder.swift`: reads `species.json` and the species folders it lists.
   - `MarkdownParser.swift`: splits a page into blocks.
-- Tests apply the content rules to every species folder, so new species are covered automatically. They also fail if a file is linked but missing, or present but not linked.
+- Tests apply the content rules to every species folder, so new species are covered automatically. They also fail if a file is linked but missing, or present but not linked, and if a species folder is not listed.
 
 ## App
 

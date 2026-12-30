@@ -12,7 +12,6 @@ public struct Taxon: Codable, Identifiable, Hashable, Sendable {
     public let illustration: Illustration?
     public let paragraphs: [String]
     public let facts: [Fact]
-    public let sources: [Source]
 
     /// Whether there is more to show than the summary.
     public var hasDetails: Bool { !paragraphs.isEmpty || !facts.isEmpty }

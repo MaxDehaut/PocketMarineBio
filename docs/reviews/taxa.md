@@ -39,3 +39,12 @@ Left out:
 | Snail cross-section | Its anatomy could not be matched to its labels with confidence |
 | Large labelled octopus | The siphon is drawn between the arms, and its label lines cross the body |
 | Large nautilus | Already shown in the trio |
+
+## Sources
+
+- [WoRMS: classification of Octopus vulgaris](https://www.marinespecies.org/aphia.php?p=taxdetails&id=140605)
+- [Wikipedia: Mollusca](https://en.wikipedia.org/wiki/Mollusca)
+- [Wikipedia: Cephalopod](https://en.wikipedia.org/wiki/Cephalopod)
+- [Wikipedia: Octopodiformes](https://en.wikipedia.org/wiki/Octopodiformes)
+- [Wikipedia: Octopus](https://en.wikipedia.org/wiki/Octopus)
+- [Wikipedia: Octopodidae](https://en.wikipedia.org/wiki/Octopodidae)

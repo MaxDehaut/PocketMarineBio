@@ -72,5 +72,17 @@ Entries date from 2026-12-28 and are open to change. Max asked for the region ma
 
 ## 13. No sources page for species
 
+**Extended by decision 15**, which removes sources from the content files too.
+
 **Why:** Max asked to remove it. Sources stay in `species.json`, where the tests still require them, and in the review sheets.
 **Trade-off:** readers no longer see the sources, the draft notice or the picture credits of a species. The group pages, such as Cephalopoda, still show theirs. A picture whose licence requires a visible credit would need a new place for it.
+
+## 14. One species.json for all species
+
+**Why:** Max asked to move it from the species folder to `Resources/Species`. As a list, it covers every species, and the whole catalogue can be read in one place.
+**Trade-off:** a species is no longer self-contained: adding one means a folder and an entry in the shared file, which grows with each species and can cause merge conflicts. Tests catch a folder without an entry, and the reverse.
+
+## 15. Sources kept only in the review sheets
+
+**Why:** Max removed them from `species.json` and `Taxa.json`. The app no longer shows them for species, and the review sheets already link each claim to its source.
+**Trade-off:** tests can no longer check that content has a source, so this now depends on the review. The group pages keep their draft notice and picture credit, without a list of sources.

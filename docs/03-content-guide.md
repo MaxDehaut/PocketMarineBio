@@ -3,8 +3,8 @@
 ## Add a species
 
 1. Create a folder in `Packages/SpeciesKit/Sources/SpeciesKit/Resources/Species/`. Name it after the scientific name, in lowercase with hyphens, such as `octopus-vulgaris`.
-2. Copy the structure of [`octopus-vulgaris/`](../Packages/SpeciesKit/Sources/SpeciesKit/Resources/Species/octopus-vulgaris): `species.json`, one Markdown file per page, and an `images` folder.
-3. In `species.json`, list in `regions` the id of every region where a source places the species.
+2. Copy the structure of [`octopus-vulgaris/`](../Packages/SpeciesKit/Sources/SpeciesKit/Resources/Species/octopus-vulgaris): one Markdown file per page, and an `images` folder.
+3. Add an entry to [`species.json`](../Packages/SpeciesKit/Sources/SpeciesKit/Resources/Species/species.json), which lists every species. List in `regions` the id of every region where a source places the species.
 4. Set `classification.genus` to the id of its genus in `Taxa.json`. If the genus is missing, see "Add a taxon".
 5. Run `./start.sh --test`.
 
@@ -12,17 +12,19 @@ No Swift changes are needed.
 
 ### species.json
 
+One file, next to the species folders, with one entry per species:
+
 | Field | Contents |
 |---|---|
+| `id` | The name of the species folder |
 | `commonName`, `scientificName`, `summary` | Shown in the species list |
 | `reviewStatus` | `draft` or `reviewed`. Not shown in the app |
 | `regions` | Region ids from `Regions.json` |
 | `classification` | The genus id, and the Markdown file with facts about the species itself, such as the meaning of its name |
 | `pages` | The title and file of each page, in display order |
 | `images` | The file and credit of each image. The credit is not shown in the app |
-| `sources` | The title and link of each source. Kept for reviews, not shown in the app |
 
-File paths are relative to the species folder. Every file in the folder must be linked here.
+File paths are relative to the species folder. Every file in the folder must be linked here, and every folder must have an entry.
 
 ### Markdown
 
@@ -72,7 +74,7 @@ A species can have an extra page: add the file and link it in `species.json`.
 ## Writing rules
 
 - UK English, metric units, short paragraphs.
-- Every claim must be supported by a listed source. If sources disagree, give a range or leave the figure out.
+- Every claim must be supported by a source listed in its review sheet, in `docs/reviews/`. If sources disagree, give a range or leave the figure out.
 - New content starts as `"reviewStatus": "draft"`. Change it to `reviewed` only after someone has checked each claim against the sources.
 
 ## Reviews

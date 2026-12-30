@@ -13,12 +13,12 @@ struct TaxonView: View {
             Text(taxon.summary).font(.title3)
             ForEach(taxon.paragraphs, id: \.self) { Text($0) }
             FactList(facts: taxon.facts, style: .stacked)
-            Text("Sources").font(.title2.bold()).accessibilityAddTraits(.isHeader)
-            SourceList(
-                sources: taxon.sources,
-                reviewStatus: taxon.reviewStatus,
-                illustrations: taxon.illustration.map { [$0] } ?? []
-            )
+            if taxon.reviewStatus == .draft {
+                Label("Draft content, not yet reviewed", systemImage: "pencil").foregroundStyle(.secondary)
+            }
+            if let illustration = taxon.illustration {
+                Text(illustration.credit).font(.footnote).foregroundStyle(.secondary)
+            }
         }
         .navigationTitle(taxon.rank.title)
         .navigationBarTitleDisplayMode(.inline)

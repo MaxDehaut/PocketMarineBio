@@ -6,10 +6,7 @@
     "summary": "Multicellular organisms that feed on other organisms.",
     "reviewStatus": "draft",
     "paragraphs": [],
-    "facts": [],
-    "sources": [
-      { "title": "WoRMS: classification of Octopus vulgaris", "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=140605" }
-    ]
+    "facts": []
   },
   {
     "id": "mollusca",
@@ -32,10 +29,6 @@
       { "label": "Foot", "value": "A muscular foot for crawling in snails. In cephalopods it has become the arms and the siphon." },
       { "label": "Radula", "value": "A rasping, tongue-like ribbon of chitin used for feeding. Octopuses have one as well as a beak." },
       { "label": "Shell", "value": "External in most molluscs. In cephalopods it ranges from the full outer shell of the nautilus, through the internal shell of cuttlefish, to a tiny remnant or nothing in octopuses." }
-    ],
-    "sources": [
-      { "title": "WoRMS: classification of Octopus vulgaris", "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=140605" },
-      { "title": "Wikipedia: Mollusca", "url": "https://en.wikipedia.org/wiki/Mollusca" }
     ]
   },
   {
@@ -64,10 +57,6 @@
       { "label": "Octopuses", "value": "Eight arms and no tentacles." },
       { "label": "Squid and cuttlefish", "value": "Eight arms and two feeding tentacles." },
       { "label": "Nautiluses", "value": "About 90 tentacles without suckers, and a coiled outer shell." }
-    ],
-    "sources": [
-      { "title": "WoRMS: classification of Octopus vulgaris", "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=140605" },
-      { "title": "Wikipedia: Cephalopod", "url": "https://en.wikipedia.org/wiki/Cephalopod" }
     ]
   },
   {
@@ -78,11 +67,7 @@
     "summary": "Octopuses, squid and cuttlefish. Their shell is internal, reduced or absent, and most have an ink sac.",
     "reviewStatus": "draft",
     "paragraphs": [],
-    "facts": [],
-    "sources": [
-      { "title": "WoRMS: classification of Octopus vulgaris", "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=140605" },
-      { "title": "Wikipedia: Cephalopod", "url": "https://en.wikipedia.org/wiki/Cephalopod" }
-    ]
+    "facts": []
   },
   {
     "id": "octopodiformes",
@@ -92,11 +77,7 @@
     "summary": "Octopuses and the vampire squid. All have eight arms. The vampire squid also has two thin filaments.",
     "reviewStatus": "draft",
     "paragraphs": [],
-    "facts": [],
-    "sources": [
-      { "title": "WoRMS: classification of Octopus vulgaris", "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=140605" },
-      { "title": "Wikipedia: Octopodiformes", "url": "https://en.wikipedia.org/wiki/Octopodiformes" }
-    ]
+    "facts": []
   },
   {
     "id": "octopoda",
@@ -117,11 +98,6 @@
       { "label": "Body", "value": "Almost entirely soft, so it can squeeze through small gaps." },
       { "label": "Arms", "value": "Eight, arranged around the mouth and lined with suckers." },
       { "label": "Plural", "value": "Octopuses in standard English. Octopodes follows the Greek, and Octopoda is the scientific name of the order." }
-    ],
-    "sources": [
-      { "title": "WoRMS: classification of Octopus vulgaris", "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=140605" },
-      { "title": "Wikipedia: Octopus", "url": "https://en.wikipedia.org/wiki/Octopus" },
-      { "title": "Wikipedia: Octopodiformes", "url": "https://en.wikipedia.org/wiki/Octopodiformes" }
     ]
   },
   {
@@ -132,11 +108,7 @@
     "summary": "The family with most known octopuses, about 175 species. They live mainly on the seabed.",
     "reviewStatus": "draft",
     "paragraphs": [],
-    "facts": [],
-    "sources": [
-      { "title": "WoRMS: classification of Octopus vulgaris", "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=140605" },
-      { "title": "Wikipedia: Octopodidae", "url": "https://en.wikipedia.org/wiki/Octopodidae" }
-    ]
+    "facts": []
   },
   {
     "id": "octopus",
@@ -149,10 +121,6 @@
     "facts": [
       { "label": "Name", "value": "From the Ancient Greek okto, eight, and pous, foot." },
       { "label": "Described by", "value": "Georges Cuvier, 1797" }
-    ],
-    "sources": [
-      { "title": "WoRMS: classification of Octopus vulgaris", "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=140605" },
-      { "title": "Wikipedia: Octopus", "url": "https://en.wikipedia.org/wiki/Octopus" }
     ]
   }
 ]

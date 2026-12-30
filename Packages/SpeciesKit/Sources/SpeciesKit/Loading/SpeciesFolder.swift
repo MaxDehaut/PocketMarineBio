@@ -1,7 +1,9 @@
 import Foundation
 
-/// The contents of species.json: the details of a species, and links to the files in its folder.
+/// One entry in species.json: the details of a species, and links to the files in its folder.
 struct SpeciesManifest: Decodable {
+    static let fileName = "species.json"
+
     struct ClassificationLink: Decodable {
         let genus: String
         let file: String
@@ -17,6 +19,8 @@ struct SpeciesManifest: Decodable {
         let credit: String
     }
 
+    /// The name of the species folder.
+    let id: String
     let commonName: String
     let scientificName: String
     let summary: String
@@ -25,7 +29,6 @@ struct SpeciesManifest: Decodable {
     let classification: ClassificationLink
     let pages: [PageLink]
     let images: [ImageLink]
-    let sources: [Source]
 
     /// Every file the manifest links to, relative to the species folder.
     var linkedFiles: [String] {
@@ -33,30 +36,22 @@ struct SpeciesManifest: Decodable {
     }
 }
 
-/// One folder in Resources/Species, holding species.json, Markdown pages and images.
+/// One folder in Resources/Species, holding the Markdown pages and images of a species.
 struct SpeciesFolder {
-    static let manifestName = "species.json"
+    /// The folder that holds species.json and the species folders.
+    let root: URL
+    let manifest: SpeciesManifest
 
-    let url: URL
-    var id: String { url.lastPathComponent }
+    var id: String { manifest.id }
+    var url: URL { root.appending(path: id) }
 
-    static func all() -> [SpeciesFolder] {
-        guard let root = Bundle.module.url(forResource: "Species", withExtension: nil),
-              let contents = try? FileManager.default.contentsOfDirectory(
-                  at: root, includingPropertiesForKeys: [.isDirectoryKey], options: .skipsHiddenFiles
-              )
-        else { return [] }
-        return contents
-            .filter { (try? $0.resourceValues(forKeys: [.isDirectoryKey]).isDirectory) == true }
-            .map(SpeciesFolder.init)
-    }
-
-    func manifest() throws -> SpeciesManifest {
-        try SpeciesCatalogue.decode(SpeciesManifest.self, from: url.appending(path: Self.manifestName))
+    /// The species listed in species.json, which sits next to their folders.
+    static func all(in root: URL) throws -> [SpeciesFolder] {
+        try SpeciesCatalogue.decode([SpeciesManifest].self, from: root.appending(path: SpeciesManifest.fileName))
+            .map { SpeciesFolder(root: root, manifest: $0) }
     }
 
     func load() throws -> Species {
-        let manifest = try manifest()
         let pages = try manifest.pages.map { link in
             Page(id: link.file, title: link.title, blocks: try blocks(in: link.file, images: manifest.images))
         }
@@ -75,8 +70,7 @@ struct SpeciesFolder {
             pages: pages,
             illustrations: (pages.flatMap(\.blocks) + classification.blocks).compactMap {
                 if case let .illustration(illustration) = $0 { illustration } else { nil }
-            },
-            sources: manifest.sources
+            }
         )
     }
 
@@ -100,7 +94,7 @@ struct SpeciesFolder {
             case let .list(items): return .list(items)
             case let .image(description, path):
                 guard let image = images.first(where: { $0.file == path }) else {
-                    throw failure("\(path) is not listed under images in \(Self.manifestName)")
+                    throw failure("\(path) is not listed under images in \(SpeciesManifest.fileName)")
                 }
                 return .illustration(Illustration(
                     file: "Species/\(id)/\(path)", description: description, credit: image.credit
