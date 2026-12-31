@@ -41,7 +41,7 @@ Written by Claude on 2026-12-31 from the cited sources, for the genus *Octopus*.
 - **Few species:** most findings come from the common octopus, and some from the California two-spot and ruby octopuses. The pages name the species each time.
 - **Whole order:** the main advice in Male or female? is limited to Octopodidae, and the page says so. Even there, no source read shows that the clues hold for every species. The arm position was measured in *O. rubescens*, and the enlarged suckers and size in *O. vulgaris*.
 - **Deep-sea finned octopuses (Cirrina):** not covered. No source read says how to tell their sexes apart.
-- **Status:** Octopoda is marked `reviewed` in `Taxonomy.json`, but these pages were added to it afterwards. Max chose on 2026-12-31 to keep `reviewed` when they were under Octopodidae. To confirm for Octopoda.
+- **Status:** Octopoda is marked `reviewed` in `Taxonomy.json`, but these pages were added to it afterwards. Max chose on 2026-12-31 to keep it as `reviewed`.
 - **Rewritten on 2026-12-31:** Max restructured the Intelligence page and added six drawings. Claude then corrected it against the sources. The section on meeting an octopus on a dive is no longer there.
 - **Counting arms from the front** is the usual convention. No source read states it.
 - **Dive advice** follows from the rest and from the common octopus page. No source states it as advice. How often a diver can see the arm tip is not known.
