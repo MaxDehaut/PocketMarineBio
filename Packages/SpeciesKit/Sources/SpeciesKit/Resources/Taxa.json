@@ -4,7 +4,7 @@
     "rank": "kingdom",
     "name": "Animalia",
     "summary": "Multicellular organisms that feed on other organisms.",
-    "reviewStatus": "draft",
+    "reviewStatus": "reviewed",
     "paragraphs": [],
     "facts": []
   },
@@ -13,7 +13,7 @@
     "rank": "kingdom",
     "name": "Plantae",
     "summary": "Plants. Most are multicellular and use sunlight to make sugars from carbon dioxide and water.",
-    "reviewStatus": "draft",
+    "reviewStatus": "reviewed",
     "paragraphs": [],
     "facts": []
   },
@@ -22,7 +22,7 @@
     "rank": "kingdom",
     "name": "Fungi",
     "summary": "Yeasts, moulds and mushrooms. They absorb food from their surroundings and have chitin in their cell walls.",
-    "reviewStatus": "draft",
+    "reviewStatus": "reviewed",
     "paragraphs": [],
     "facts": []
   },
@@ -31,7 +31,7 @@
     "rank": "kingdom",
     "name": "Protista",
     "summary": "Organisms with a cell nucleus that are not animals, land plants or fungi. Most are single-celled.",
-    "reviewStatus": "draft",
+    "reviewStatus": "reviewed",
     "paragraphs": [],
     "facts": []
   },
@@ -40,7 +40,7 @@
     "rank": "kingdom",
     "name": "Archaea",
     "summary": "Single-celled organisms without a nucleus. They resemble bacteria, but have distinct cell membranes.",
-    "reviewStatus": "draft",
+    "reviewStatus": "reviewed",
     "paragraphs": [],
     "facts": []
   },
@@ -49,7 +49,7 @@
     "rank": "kingdom",
     "name": "Bacteria",
     "summary": "Mostly single-celled organisms without a nucleus, found in most habitats on Earth.",
-    "reviewStatus": "draft",
+    "reviewStatus": "reviewed",
     "paragraphs": [],
     "facts": []
   },
@@ -59,7 +59,7 @@
     "name": "Mollusca",
     "parent": "animalia",
     "summary": "Soft-bodied, unsegmented invertebrates with a mantle.",
-    "reviewStatus": "draft",
+    "reviewStatus": "reviewed",
     "illustration": {
       "file": "Taxonomy/animalia/mollusca/images/molluscs.png",
       "description": "A snail, a scallop shell, a closed clam and an open clam",
@@ -94,7 +94,7 @@
     "name": "Cephalopoda",
     "parent": "mollusca",
     "summary": "'Head-footed' marine molluscs with arms or tentacles and a siphon.",
-    "reviewStatus": "draft",
+    "reviewStatus": "reviewed",
     "illustration": {
       "file": "Taxonomy/animalia/mollusca/cephalopoda/images/cephalopods.png",
       "description": "A nautilus, a squid and an octopus",
@@ -152,7 +152,7 @@
     "name": "Coleoidea",
     "parent": "cephalopoda",
     "summary": "Octopuses, squid and cuttlefish. Their shell is internal, reduced or absent, and most have an ink sac.",
-    "reviewStatus": "draft",
+    "reviewStatus": "reviewed",
     "paragraphs": [],
     "facts": []
   },
@@ -162,7 +162,7 @@
     "name": "Octopodiformes",
     "parent": "coleoidea",
     "summary": "Octopuses and the vampire squid. All have eight arms. The vampire squid also has two thin filaments.",
-    "reviewStatus": "draft",
+    "reviewStatus": "reviewed",
     "paragraphs": [],
     "facts": []
   },
@@ -172,7 +172,7 @@
     "name": "Octopoda",
     "parent": "octopodiformes",
     "summary": "Octopuses: soft-bodied, with eight suckered arms and no feeding tentacles.",
-    "reviewStatus": "draft",
+    "reviewStatus": "reviewed",
     "illustration": {
       "file": "Taxonomy/animalia/mollusca/cephalopoda/coleoidea/octopodiformes/octopoda/octopodidae/octopus/octopus-vulgaris/images/octopus.png",
       "description": "An octopus with eight curling arms lined with suckers",
@@ -202,7 +202,7 @@
     "name": "Octopodidae",
     "parent": "octopoda",
     "summary": "The family with most known octopuses, about 175 species. They live mainly on the seabed.",
-    "reviewStatus": "draft",
+    "reviewStatus": "reviewed",
     "paragraphs": [],
     "facts": []
   },
@@ -212,7 +212,7 @@
     "name": "Octopus",
     "parent": "octopodidae",
     "summary": "Eight-armed, muscular octopuses that live on the seabed.",
-    "reviewStatus": "draft",
+    "reviewStatus": "reviewed",
     "paragraphs": [],
     "facts": [
       {
@@ -233,6 +233,32 @@
         "title": "Male or female?",
         "file": "male-or-female.md"
       }
+    ],
+    "images": [
+      {
+        "file": "images/intelligence-problemsolving.png",
+        "credit": "Illustration by Max Dehaut"
+      },
+      {
+        "file": "images/intelligence-tools.png",
+        "credit": "Illustration by Max Dehaut"
+      },
+      {
+        "file": "images/intelligence-memory.png",
+        "credit": "Illustration by Max Dehaut"
+      },
+      {
+        "file": "images/intelligence-navigation.png",
+        "credit": "Illustration by Max Dehaut"
+      },
+      {
+        "file": "images/intelligence-observation.png",
+        "credit": "Illustration by Max Dehaut"
+      },
+      {
+        "file": "images/intelligence-interaction.png",
+        "credit": "Illustration by Max Dehaut"
+      }
     ]
   },
   {
@@ -241,7 +267,7 @@
     "name": "Hapalochlaena",
     "parent": "octopodidae",
     "summary": "Small, venomous octopuses native to the Indo-Pacific, known for their iridescent blue warning rings.",
-    "reviewStatus": "draft",
+    "reviewStatus": "reviewed",
     "illustration": {
       "file": "Taxonomy/animalia/mollusca/cephalopoda/coleoidea/octopodiformes/octopoda/octopodidae/hapalochlaena/hapalochlaena-lunulata/images/Blue-Ringed-Octopus.png",
       "description": "A pale octopus on a reef, covered in dark spots ringed with bright blue",
@@ -258,6 +284,148 @@
       {
         "label": "Defence",
         "value": "Displays 50–60 iridescent electric-blue rings when agitated (aposematism)."
+      }
+    ]
+  },
+  {
+    "id": "gastropoda",
+    "rank": "class",
+    "name": "Gastropoda",
+    "parent": "mollusca",
+    "summary": "Snails and slugs: the largest class of molluscs, found in the sea, in fresh water and on land.",
+    "reviewStatus": "draft",
+    "paragraphs": [
+      "More than 62,000 living species have been described, about 80% of living molluscs."
+    ],
+    "facts": [
+      {
+        "label": "Shell",
+        "value": "Usually a single, often coiled shell. Several groups of slugs have lost it."
+      },
+      {
+        "label": "Foot",
+        "value": "Usually large, and used for crawling."
+      },
+      {
+        "label": "Torsion",
+        "value": "During development, the internal organs rotate by up to 180°, which brings the anus above the head. Sea slugs later untwist to varying degrees."
+      }
+    ]
+  },
+  {
+    "id": "heterobranchia",
+    "rank": "subclass",
+    "name": "Heterobranchia",
+    "parent": "gastropoda",
+    "summary": "A varied group of snails and slugs from the sea, fresh water and land. It includes sea slugs and most land snails.",
+    "reviewStatus": "draft",
+    "paragraphs": [],
+    "facts": []
+  },
+  {
+    "id": "nudipleura",
+    "rank": "superorder",
+    "name": "Nudipleura",
+    "parent": "heterobranchia",
+    "summary": "Marine slugs in two groups: the nudibranchs and the side-gilled slugs.",
+    "reviewStatus": "draft",
+    "paragraphs": [],
+    "facts": []
+  },
+  {
+    "id": "nudibranchia",
+    "rank": "order",
+    "name": "Nudibranchia",
+    "parent": "nudipleura",
+    "summary": "Nudibranchs: soft-bodied sea slugs that shed their shell early in life, often with striking colours and shapes.",
+    "reviewStatus": "draft",
+    "paragraphs": [
+      "About 3,000 species are known, in seas from the Arctic to the Southern Ocean. They are most diverse on warm, shallow reefs.",
+      "Not every sea slug is a nudibranch. Several other groups look similar but are not closely related."
+    ],
+    "facts": [
+      {
+        "label": "Name",
+        "value": "From the Latin nudus, naked, and the Ancient Greek brankhia, gills."
+      },
+      {
+        "label": "Size",
+        "value": "From 4 to 600 mm long."
+      },
+      {
+        "label": "Rhinophores",
+        "value": "A pair of club-shaped organs on the head that detect scents."
+      },
+      {
+        "label": "Dorids",
+        "value": "Breathe through a rosette of feathery gills on the back."
+      },
+      {
+        "label": "Aeolids",
+        "value": "Carry rows or clusters of finger-like outgrowths, called cerata, on the back."
+      },
+      {
+        "label": "Diet",
+        "value": "Most are carnivores. Different species eat sponges, hydroids, bryozoans, anemones or other sea slugs."
+      },
+      {
+        "label": "Defence",
+        "value": "Some store stinging cells from the hydroids they eat. Others store distasteful chemicals from sponges."
+      },
+      {
+        "label": "Reproduction",
+        "value": "Each animal has both male and female organs, but cannot fertilise itself. Eggs are typically laid in a spiral ribbon."
+      }
+    ]
+  },
+  {
+    "id": "chromodorididae",
+    "rank": "family",
+    "name": "Chromodorididae",
+    "parent": "nudibranchia",
+    "summary": "Colourful dorid nudibranchs of warm seas, with more than 390 described species. All feed on sponges.",
+    "reviewStatus": "draft",
+    "paragraphs": [
+      "Most species live on coral reefs in the Indo-Pacific, close to the sponges they eat."
+    ],
+    "facts": [
+      {
+        "label": "Size",
+        "value": "Most are about 15 to 30 mm long, though a few exceed 30 cm."
+      },
+      {
+        "label": "Gills",
+        "value": "A feathery plume around the anus, towards the back of the body."
+      },
+      {
+        "label": "Mantle glands",
+        "value": "Many store distasteful chemicals from sponges in glands in the mantle."
+      }
+    ]
+  },
+  {
+    "id": "chromodoris",
+    "rank": "genus",
+    "name": "Chromodoris",
+    "parent": "chromodorididae",
+    "summary": "Brightly coloured nudibranchs of tropical reefs. Most have black lines running along the body.",
+    "reviewStatus": "draft",
+    "illustration": {
+      "file": "Taxonomy/animalia/mollusca/gastropoda/heterobranchia/nudipleura/nudibranchia/chromodorididae/chromodoris/images/chromodoris.jpg",
+      "description": "A blue sea slug with black lines, a wavy white and yellow border, and orange gills and rhinophores, seen close up",
+      "credit": "Photograph by Max Dehaut"
+    },
+    "paragraphs": [
+      "Several species look very alike, and may gather on the same sponge. Many species once placed here now belong to other genera, such as Goniobranchus."
+    ],
+    "facts": [
+      {
+        "label": "Toxin",
+        "value": "Every species tested so far stores latrunculin A, a poison that comes from sponges."
+      },
+      {
+        "label": "Described by",
+        "value": "Joshua Alder and Albany Hancock, 1855"
       }
     ]
   }

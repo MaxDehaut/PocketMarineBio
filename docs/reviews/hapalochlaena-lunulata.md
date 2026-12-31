@@ -56,7 +56,8 @@ Written by Claude on 2026-12-31 from an overview supplied by Max, and checked ag
 ## Points for the reviewer
 
 - **Picture:** Max confirmed on 2026-12-31 having taken this photograph.
-- **Picture size:** 500 by 334 pixels. The content guide asks for at least 1,000.
+- **Picture replaced:** Max swapped in another file later on 2026-12-31. The credit is unchanged: confirm that it still applies.
+- **Picture size:** 870 by 540 pixels. The content guide asks for at least 1,000.
 - **Place tags:** a photo guide names Lembeh Strait. No formal record was found. A DAN article reports undescribed blue-ringed octopuses there too, so sightings may not all be this species.
 - **Lifespan:** WP gives 2 years for this species, and 2 to 3 for the genus. ADW says the young can breed at about four months.
 - **First aid:** the Australian resuscitation guideline itself was not read. "Get out of the water" and "back away" are common sense, not from a source.

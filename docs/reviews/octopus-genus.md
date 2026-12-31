@@ -14,7 +14,14 @@ Written by Claude on 2026-12-31 from the cited sources. The content stays `draft
 | Intelligence | Individual differences | Dissegna et al. 2023 |
 | Intelligence | Learning by watching | Fiorito and Scotto 1992 |
 | Intelligence | Learning by watching is disputed | WP |
-| Intelligence | Reaches out an arm to investigate | WP |
+| Intelligence | Unscrewing lids, opening latches | WP: Cephalopod intelligence |
+| Intelligence | Coconut shells, in *Amphioctopus marginatus* | Finn et al. 2009 (title only); WP |
+| Intelligence | Few invertebrate tool users | Max's text. Not confirmed by a source read |
+| Intelligence | Separate short- and long-term memory; vertical lobe | Shomrat et al. 2008 |
+| Intelligence | Return to the den without retracing the route | WP |
+| Intelligence | Hunting trips of 55 minutes on average | Mather 1991 (search summary only) |
+| Intelligence | Eight giant Pacific octopuses told two people apart | Anderson et al. 2010 |
+| Intelligence | Complex learning evolved separately from vertebrates | Turchetti-Maia et al. 2026 |
 | Male or female? | Third right arm, spoon-shaped tip without suckers | WP; Weertman and Scheel 2024 |
 | Male or female? | Groove along the arm | Weertman and Scheel 2024 |
 | Male or female? | Female has suckers to the tip | Weertman and Scheel 2024, for *O. rubescens* |
@@ -26,11 +33,15 @@ Written by Claude on 2026-12-31 from the cited sources. The content stays `draft
 ## Points for the reviewer
 
 - **Few species:** most findings come from the common octopus, and some from the California two-spot and ruby octopuses. The pages name the species each time.
-- **Left out because they concern other genera:** carrying coconut shells (*Amphioctopus*), and studies of the giant Pacific octopus (*Enteroctopus*).
+- **Other genera:** carrying coconut shells (*Amphioctopus*) and recognising people (*Enteroctopus*) are on the Intelligence page at Max's choice. The text says that they concern other genera.
+- **Rewritten on 2026-12-31:** Max restructured the Intelligence page and added six drawings. Claude then corrected it against the sources. The section on meeting an octopus on a dive is no longer there.
 - **Counting arms from the front** is the usual convention. No source read states it.
 - **Dive advice** follows from the rest and from the common octopus page. No source states it as advice. How often a diver can see the arm tip is not known.
 - **Damaged or regrowing arms** as a source of error is an inference.
-- **Pictures:** none. A photo of the third right arm of a male and a female would help most.
+- **Drawings:** six, on the Intelligence page, confirmed by Max as their own on 2026-12-31. Claude corrected labels in four of them the same day, with Max's approval: the swapped routes (navigation), "shelter" instead of "armor" (tools), claims about faces, voices, scent and water jets (recognising people), and "centre" and "for months" (memory). Still to do:
+  - Memory: redraw the brain. It is drawn like a human one, and the "Vertical lobe" line points to a part that an octopus does not have.
+  - Problem-solving: 688 pixels wide. The content guide asks for at least 1,000.
+- **Pictures still needed:** a photo of the third right arm of a male and a female would help most.
 
 ## Sources
 
@@ -44,3 +55,9 @@ Written by Claude on 2026-12-31 from the cited sources. The content stays `draft
 - [Wail et al. (2026)](https://doi.org/10.5455/ovj.2026.v16.i1.40)
 - [Wikipedia: Octopus](https://en.wikipedia.org/wiki/Octopus)
 - [Wikipedia: Common octopus](https://en.wikipedia.org/wiki/Common_octopus)
+- [Mather (1991)](https://doi.org/10.1007/BF00199609)
+- [Shomrat et al. (2008)](https://doi.org/10.1016/j.cub.2008.01.056)
+- [Finn et al. (2009)](https://doi.org/10.1016/j.cub.2009.10.052)
+- [Anderson et al. (2010)](https://doi.org/10.1080/10888705.2010.483892)
+- [Turchetti-Maia et al. (2026)](https://doi.org/10.1523/JNEUROSCI.1676-25.2026)
+- [Wikipedia: Cephalopod intelligence](https://en.wikipedia.org/wiki/Cephalopod_intelligence)

@@ -67,5 +67,45 @@
         "credit": "Photograph by Max Dehaut"
       }
     ]
+  },
+  {
+    "id": "chromodoris-annae",
+    "commonName": "Anna's chromodoris",
+    "scientificName": "Chromodoris annae",
+    "summary": "A blue, black and orange nudibranch that takes its chemical defence from the sponges it eats.",
+    "reviewStatus": "draft",
+    "places": [
+      "north-sulawesi",
+      "bangka-island",
+      "lembeh-strait"
+    ],
+    "pages": [
+      {
+        "title": "Overview",
+        "file": "overview.md"
+      },
+      {
+        "title": "Identification",
+        "file": "identification.md"
+      },
+      {
+        "title": "Biology",
+        "file": "biology.md"
+      },
+      {
+        "title": "Behaviour",
+        "file": "behaviour.md"
+      },
+      {
+        "title": "Habitat",
+        "file": "habitat.md"
+      }
+    ],
+    "images": [
+      {
+        "file": "images/chromodoris-annae.jpg",
+        "credit": "Photograph by Max Dehaut"
+      }
+    ]
   }
 ]

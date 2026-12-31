@@ -1,6 +1,6 @@
 # Review sheet: shared taxa
 
-Except for the five kingdoms added later, the content comes from an infographic, "Biological Nomenclature & Classification", supplied by Max. Claude checked it on 2026-12-28 against WoRMS and Wikipedia. All entries stay `draft` until a person signs them off.
+Except for the five kingdoms and the nudibranch groups added later, the content comes from an infographic, "Biological Nomenclature & Classification", supplied by Max. Claude checked it on 2026-12-28 against WoRMS and Wikipedia. All entries stay `draft` until a person signs them off.
 
 ## Changed from the infographic
 
@@ -36,6 +36,24 @@ Plantae, Fungi, Protista, Archaea and Bacteria do not come from the infographic.
 - **Protista is not a natural group:** some protists are closer to animals or plants than to each other, and modern classifications split them up. Settle this before adding a species there, such as a seaweed.
 - **Archaea and Bacteria** are now usually ranked as domains, above kingdoms.
 
+## Nudibranchs added on 2026-12-31
+
+Gastropoda, Heterobranchia, Nudipleura and Nudibranchia do not come from the infographic. Claude wrote them from the sources below. All four are `draft`.
+
+| Group | Claims | Source |
+|---|---|---|
+| All four | Name, rank and parent | WoRMS |
+| Gastropoda | Species count, share of molluscs, shell, foot | UCMP |
+| Gastropoda | Habitats, torsion | Wikipedia: Gastropoda |
+| Heterobranchia | Members and habitats | Wikipedia: Heterobranchia |
+| Nudipleura | The two groups | Wikipedia: Nudipleura |
+| Nudibranchia | Everything else | Wikipedia: Nudibranch |
+
+- **Ranks left out:** WoRMS places the infraclass Euthyneura and the subterclass Ringipleura between Heterobranchia and Nudipleura. The app has neither rank.
+- **Dorids:** some authors place them in an order of their own, Doridida. The app follows WoRMS, which keeps them in Nudibranchia.
+- **Gastropod species count:** Wikipedia estimates 65,000 to 80,000 living species. The app uses the UCMP figure for described species.
+- **To confirm:** "side-gilled slugs" as the common name of Pleurobranchomorpha, that rhinophores come in pairs, and that aeolid cerata grow in rows, were not in the sources read.
+
 ## Artwork
 
 Three drawings were cut from the infographic: the molluscs, the cephalopod trio, and the octopus, from which the label lines were removed. Max confirmed on 2026-12-28 having made them.
@@ -63,3 +81,9 @@ Left out:
 - [Wikipedia: Protist](https://en.wikipedia.org/wiki/Protist)
 - [Wikipedia: Archaea](https://en.wikipedia.org/wiki/Archaea)
 - [Wikipedia: Bacteria](https://en.wikipedia.org/wiki/Bacteria)
+- [WoRMS: Nudibranchia](https://www.marinespecies.org/aphia.php?p=taxdetails&id=1762)
+- [UCMP: Gastropoda](https://ucmp.berkeley.edu/taxa/inverts/mollusca/gastropoda.php)
+- [Wikipedia: Gastropoda](https://en.wikipedia.org/wiki/Gastropoda)
+- [Wikipedia: Heterobranchia](https://en.wikipedia.org/wiki/Heterobranchia)
+- [Wikipedia: Nudipleura](https://en.wikipedia.org/wiki/Nudipleura)
+- [Wikipedia: Nudibranch](https://en.wikipedia.org/wiki/Nudibranch)

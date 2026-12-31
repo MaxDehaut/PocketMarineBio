@@ -1,6 +1,7 @@
 [
   { "id": "asia", "level": "continent", "name": "Asia", "latitude": 20, "longitude": 100, "span": 80 },
   { "id": "north-sulawesi", "level": "region", "name": "North Sulawesi", "parent": "asia", "latitude": 1.6, "longitude": 124.9, "span": 3 },
+  { "id": "bangka-island", "level": "site", "name": "Bangka Island", "parent": "north-sulawesi", "latitude": 1.79, "longitude": 125.15, "span": 0.3 },
   { "id": "lembeh-strait", "level": "site", "name": "Lembeh Strait", "parent": "north-sulawesi", "latitude": 1.45, "longitude": 125.23, "span": 0.3 },
 
   { "id": "europe", "level": "continent", "name": "Europe", "latitude": 50, "longitude": 15, "span": 45 },
