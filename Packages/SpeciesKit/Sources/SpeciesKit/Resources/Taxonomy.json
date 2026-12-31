@@ -262,6 +262,80 @@
     ]
   },
   {
+    "id": "decapodiformes",
+    "rank": "superorder",
+    "name": "Decapodiformes",
+    "parent": "coleoidea",
+    "summary": "Squid, cuttlefish and their relatives. They have ten limbs: eight arms and two longer feeding tentacles.",
+    "reviewStatus": "draft",
+    "paragraphs": [],
+    "facts": []
+  },
+  {
+    "id": "sepiida",
+    "rank": "order",
+    "name": "Sepiida",
+    "parent": "decapodiformes",
+    "summary": "The cuttlefish and their extinct relatives. All living species belong to one family, Sepiidae.",
+    "reviewStatus": "draft",
+    "paragraphs": [],
+    "facts": []
+  },
+  {
+    "id": "sepiidae",
+    "rank": "family",
+    "name": "Sepiidae",
+    "parent": "sepiida",
+    "summary": "Cuttlefish: ten-limbed cephalopods with an internal shell, the cuttlebone. More than 100 species are known.",
+    "reviewStatus": "draft",
+    "paragraphs": [
+      "Most are 15 to 25 cm long. The largest, the giant cuttlefish, reaches 50 cm without its arms and tentacles."
+    ],
+    "facts": [
+      {
+        "label": "Cuttlebone",
+        "value": "A porous, chambered shell inside the body. The animal changes the balance of gas and liquid in it to control its buoyancy."
+      },
+      {
+        "label": "Pupils",
+        "value": "Shaped like a W."
+      },
+      {
+        "label": "Colour",
+        "value": "They change colour in an instant to hide or to signal, although they are thought to be colour-blind."
+      },
+      {
+        "label": "Food",
+        "value": "Small molluscs, crabs, shrimps, fish, octopuses and other cuttlefish."
+      },
+      {
+        "label": "Lifespan",
+        "value": "About 1 to 2 years."
+      }
+    ]
+  },
+  {
+    "id": "ascarosepion",
+    "rank": "genus",
+    "name": "Ascarosepion",
+    "parent": "sepiidae",
+    "summary": "Cuttlefish of the Indian and Pacific Oceans, from the tiny flamboyant cuttlefish to the giant cuttlefish, the largest of all.",
+    "reviewStatus": "draft",
+    "paragraphs": [
+      "A study in 2023 split the large genus Sepia into several. It also moved the flamboyant and paintpot cuttlefish here from Metasepia, a name still found in many books and dive guides."
+    ],
+    "facts": [
+      {
+        "label": "Name",
+        "value": "From the Greek for slipper and cuttlefish. The cuttlebone was said to look like a sandal."
+      },
+      {
+        "label": "Described by",
+        "value": "Alphonse Trémeau de Rochebrune, 1884"
+      }
+    ]
+  },
+  {
     "id": "gastropoda",
     "rank": "class",
     "name": "Gastropoda",

@@ -89,5 +89,42 @@
         "file": "habitat.md"
       }
     ]
+  },
+  {
+    "id": "ascarosepion-pfefferi",
+    "commonName": "Flamboyant cuttlefish",
+    "scientificName": "Ascarosepion pfefferi",
+    "summary": "A small cuttlefish that walks on the seabed, usually camouflaged, and flashes vivid colours to court, compete or startle.",
+    "reviewStatus": "draft",
+    "places": [
+      "north-sulawesi",
+      "lembeh-strait"
+    ],
+    "pages": [
+      {
+        "title": "Overview",
+        "file": "overview.md"
+      },
+      {
+        "title": "Identification",
+        "file": "identification.md"
+      },
+      {
+        "title": "Biology",
+        "file": "biology.md"
+      },
+      {
+        "title": "Behaviour",
+        "file": "behaviour.md"
+      },
+      {
+        "title": "Habitat",
+        "file": "habitat.md"
+      },
+      {
+        "title": "Diver encounters",
+        "file": "encounters.md"
+      }
+    ]
   }
 ]

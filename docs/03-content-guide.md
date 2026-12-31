@@ -41,7 +41,7 @@ Separate paragraphs with an empty line. Images should be at least 1,000 pixels o
 
 ## Add a taxon
 
-`Packages/SpeciesKit/Sources/SpeciesKit/Resources/Taxonomy.json` holds every group once, from kingdom to genus. Each entry names its `parent`, so a new species only needs the groups that are not there yet. For a cuttlefish, that means everything below `coleoidea`.
+`Packages/SpeciesKit/Sources/SpeciesKit/Resources/Taxonomy.json` holds every group once, from kingdom to genus. Each entry names its `parent`, so a new species only needs the groups that are not there yet. For a squid, that means everything below `decapodiformes`.
 
 - Put a fact at the highest group it is true for. "Three hearts" belongs to the cephalopods, not to each species.
 - Leave `paragraphs` and `facts` empty if the summary says enough. The app then shows no separate page.
@@ -110,4 +110,4 @@ A species can have an extra page: add the file and link it in `species.json`.
 
 ## Reviews
 
-Each species, and the shared taxa, has a sheet in `docs/reviews/` that links every claim to its source and lists points to settle. See the [common octopus](reviews/octopus-vulgaris.md), [greater blue-ringed octopus](reviews/hapalochlaena-lunulata.md), [Anna's chromodoris](reviews/chromodoris-annae.md), [Octopodidae](reviews/octopodidae.md) and [taxa](reviews/taxa.md) sheets.
+Each species, and the shared taxa, has a sheet in `docs/reviews/` that links every claim to its source and lists points to settle. See the [common octopus](reviews/octopus-vulgaris.md), [greater blue-ringed octopus](reviews/hapalochlaena-lunulata.md), [Anna's chromodoris](reviews/chromodoris-annae.md), [flamboyant cuttlefish](reviews/ascarosepion-pfefferi.md), [Octopodidae](reviews/octopodidae.md) and [taxa](reviews/taxa.md) sheets.
