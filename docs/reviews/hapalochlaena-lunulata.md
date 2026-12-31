@@ -6,34 +6,32 @@ Written by Claude on 2026-12-31 from an overview supplied by Max, and checked ag
 
 **Sources:** ADW = Animal Diversity Web, DAN = Divers Alert Network, JEB = Mäthger et al. 2012 (abstract only), NSW = NSW Poisons Information Centre, PT = Physics Today, SLB = SeaLifeBase, WAM = Western Australian Museum, WP = Wikipedia, RG = Florent's Reef Guide.
 
-| Page | Claim | Source |
+| Section | Claim | Source |
 |---|---|---|
 | Place tags | North Sulawesi, Lembeh Strait | RG (search summary only) |
-| Overview | Lifespan about 2 years | WP |
-| Overview | Up to 12 cm | SLB, WAM |
-| Overview, Habitat | Depth 0 to 20 m | SLB |
-| Overview | "Greater" refers to the rings | ADW, WP |
-| Identification | About 60 rings | JEB, WP |
-| Identification | Rings may not show at rest; resting colours | DAN |
-| Identification | Larger rings than its relatives; *H. maculosa* further south | WAM, ADW |
-| Biology | Tetrodotoxin in salivary glands and other tissues | WP, Williams 2009 |
-| Biology | Resistant to its own toxin | WP |
-| Biology | Bacterial origin debated | Williams 2009, Chau et al. 2013 |
-| Biology | Reflectors, muscles, speed of the flash | JEB, PT |
-| Biology | 60 to 100 eggs, 50 days, female stops eating and dies, planktonic young | ADW |
-| Behaviour | Active at night | DAN, WAM |
-| Behaviour | Diet and hunting | WP, ADW, WAM |
-| Behaviour | Flees first, bites only if provoked | WP, ADW |
-| Habitat | Range | WP, ADW |
-| Habitat | Seabed types; shelters, bottles and cans | WAM, WP, ADW, DAN |
-| Encounters | Shells outside the den | ADW, WP |
-| Encounters | Do not handle, or pick up shells, bottles and cans | DAN |
-| Encounters | Painless bite, symptoms, no antivenom, do not wait | DAN |
-| Encounters | Pressure bandage on the whole limb; CPR | DAN, NSW |
-| Encounters | Conscious while paralysed; recovery with breathing support | WP |
-| Conservation | Least Concern, 2014 | SLB |
-| Conservation | Possible threats, for the whole genus | WP |
-| Conservation | Probably several species | WAM |
+| Key figures | Lifespan about 2 years | WP |
+| Key figures | Up to 12 cm | SLB, WAM |
+| Key figures | Depth 0 to 20 m | SLB |
+| Introduction | Indian and western Pacific Oceans | WP, ADW |
+| Introduction | "Greater" refers to the rings | ADW, WP |
+| Species and habitat | Reefs, rock pools and rubble; shelters, bottles and cans | WAM, WP, ADW, DAN |
+| Species and habitat | Larger rings than its relatives; *H. maculosa* further south | WAM, ADW |
+| Rings | About 60 rings | JEB, WP |
+| Rings | May not show at rest | DAN |
+| Rings | Muscles, reflectors, pigment cells, speed of the flash | JEB, PT |
+| Venom | Blocks sodium channels; octopus resistant; found in tissues and eggs | WP, Williams 2009 |
+| Venom | Bacterial origin debated | Williams 2009, Chau et al. 2013 |
+| Venom | Bite and saliva; used on prey and in defence | WP, ADW |
+| Diet and reproduction | Active at night | DAN, WAM |
+| Diet and reproduction | Diet and hunting | WP, ADW, WAM |
+| Diet and reproduction | 60 to 100 eggs, 50 days, female stops eating and dies | ADW |
+| Safety | Bites only if provoked | WP, ADW |
+| Safety | Do not handle, or pick up shells, bottles and cans | DAN |
+| Safety | Painless bite, symptoms, no antivenom, do not wait | DAN |
+| Safety | Pressure bandage on the whole limb; CPR | DAN, NSW |
+| Safety | Conscious while paralysed; recovery with breathing support | WP |
+| Why it matters | First reported use of tetrodotoxin as a venom | WP |
+| Why it matters | Interest to medical research | ADW |
 
 ## Doubtful claims in the original overview
 
@@ -44,13 +42,16 @@ Written by Claude on 2026-12-31 from an overview supplied by Max, and checked ag
 | 12 to 20 cm, "size of a human hand" | A figure for the genus. For this species: 7 cm (RG), 10 cm (WP), 12 cm (SLB, WAM), 20 cm at full spread (ADW) | About 12 cm |
 | 25 to 80 g | WP gives an average of 80 g. The lower figure was not found | Left out |
 | 50 to 100 eggs, carried for 1 to 2 months | ADW gives 60 to 100 and 50 days. WP contradicts itself: one month, and 50 days | ADW figures |
-| Muscle contraction reveals the rings | Half the story: the muscles above each ring relax while others contract | "Uncover" |
+| Relaxed muscles hide the rings, contraction reveals them | The muscles above each ring contract to hide it. They relax, while others contract, to show it | Corrected |
+| Rings lie beneath yellow and brown pigment | JEB found no pigment cells above the rings, only beneath and around them | Corrected |
 | Reflects about 480 nm; purine or guanine layers | PT calculates 499 nm. The material was not confirmed | "Blue-green light" |
 | Active at dawn and dusk | Sources say night | Night |
 | Eats worms | Not in the sources read | Left out |
 | Toxin clears in about 24 hours | Sources differ, from a few hours to 24 | "Wears off" |
 | "The heart remains active" | DAN lists abnormal heart rhythms and low blood pressure in serious cases | Left out |
-| Insights for neurobiology and evolution | No source read supports it | Left out |
+| Insights for neurobiology and evolution | ADW mentions only interest from medical research | "Of interest to medical research" |
+| Bite delivered by the radula | Sources mention only the beak | Beak |
+| Bites when stepped on | Not in the sources read | Left out |
 
 ## Points for the reviewer
 
@@ -59,7 +60,8 @@ Written by Claude on 2026-12-31 from an overview supplied by Max, and checked ag
 - **Place tags:** a photo guide names Lembeh Strait. No formal record was found. A DAN article reports undescribed blue-ringed octopuses there too, so sightings may not all be this species.
 - **Lifespan:** WP gives 2 years for this species, and 2 to 3 for the genus. ADW says the young can breed at about four months.
 - **First aid:** the Australian resuscitation guideline itself was not read. "Get out of the water" and "back away" are common sense, not from a source.
-- **IUCN:** the date comes from SLB. The Red List itself was not checked.
+- **Pictures:** the overview supplied by Max names five more, one per section, that are not in the project.
+- **Conservation:** not covered. SLB gives Least Concern, assessed in 2014.
 
 ## Sources
 

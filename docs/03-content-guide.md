@@ -68,7 +68,7 @@ Separate paragraphs with an empty line. Images should be at least 1,000 pixels o
 - List the regions where a source records the species, and any specific place a source names. Do not list continents. A species in a specific place also appears in its region and continent.
 - Set `endemicTo` only if a source says the species is found nowhere else. Being recorded in one place is not enough. It can name a specific place, a region or a continent, and every place in `places` must be inside it.
 - Add each tag, and any endemic claim, to the review sheet with its source.
-- Close relatives are often confused between regions: the common octopus is not tagged in North Sulawesi, where the day octopus is the species divers report.
+- Close relatives are often confused between regions: the common octopus is not tagged in North Sulawesi, because no source checked records it there.
 
 ## Topics
 
@@ -102,4 +102,4 @@ A species can have an extra page: add the file and link it in `species.json`.
 
 ## Reviews
 
-Each species, and the shared taxa, has a sheet in `docs/reviews/` that links every claim to its source and lists points to settle. See the [common octopus](reviews/octopus-vulgaris.md), [day octopus](reviews/octopus-cyanea.md), [greater blue-ringed octopus](reviews/hapalochlaena-lunulata.md) and [taxa](reviews/taxa.md) sheets.
+Each species, and the shared taxa, has a sheet in `docs/reviews/` that links every claim to its source and lists points to settle. See the [common octopus](reviews/octopus-vulgaris.md), [greater blue-ringed octopus](reviews/hapalochlaena-lunulata.md) and [taxa](reviews/taxa.md) sheets.

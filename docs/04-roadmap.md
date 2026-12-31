@@ -2,9 +2,8 @@
 
 ## Next
 
-1. Add a picture for the day octopus, which has none.
-2. Review the common octopus, using its [review sheet](reviews/octopus-vulgaris.md), the [day octopus](reviews/octopus-cyanea.md) and the [shared taxa](reviews/taxa.md).
-3. Try the app on an iPhone, including without a connection.
+1. Review the common octopus, using its [review sheet](reviews/octopus-vulgaris.md), the [greater blue-ringed octopus](reviews/hapalochlaena-lunulata.md) and the [shared taxa](reviews/taxa.md).
+2. Try the app on an iPhone, including without a connection.
 
 ## Later
 

@@ -1,2 +1,0 @@
-- **Name:** From *cyanea*, meaning dark blue
-- **Described by:** John Edward Gray, 1849
