@@ -39,7 +39,7 @@ Written by Claude on 2026-12-31 from the cited sources, for the genus *Octopus*.
 - **Few species:** most findings come from the common octopus, and some from the California two-spot and ruby octopuses. The pages name the species each time.
 - **Another family:** recognising people was tested in *Enteroctopus*, which is outside Octopodidae. It stays on the Intelligence page at Max's choice, and the text says so.
 - **Whole family:** no source read shows that the clues in Male or female? hold for every species. The arm position was measured in *O. rubescens*, and the enlarged suckers and size in *O. vulgaris*.
-- **Status:** the family is marked `reviewed` in `Taxa.json`, but these pages were added to it afterwards. Max chose on 2026-12-31 to keep it as `reviewed`.
+- **Status:** the family is marked `reviewed` in `Taxonomy.json`, but these pages were added to it afterwards. Max chose on 2026-12-31 to keep it as `reviewed`.
 - **Rewritten on 2026-12-31:** Max restructured the Intelligence page and added six drawings. Claude then corrected it against the sources. The section on meeting an octopus on a dive is no longer there.
 - **Counting arms from the front** is the usual convention. No source read states it.
 - **Dive advice** follows from the rest and from the common octopus page. No source states it as advice. How often a diver can see the arm tip is not known.

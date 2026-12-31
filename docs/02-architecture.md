@@ -1,7 +1,7 @@
 # Architecture
 
 ```
-Places.json + Taxa.json + species.json + Taxonomy/ ──▶ SpeciesKit (model, loader, tests) ──▶ App (SwiftUI views)
+Places.json + Taxonomy.json + species.json + Taxonomy/ ──▶ SpeciesKit (model, loader, tests) ──▶ App (SwiftUI views)
 ```
 
 ## Content
@@ -9,24 +9,24 @@ Places.json + Taxa.json + species.json + Taxonomy/ ──▶ SpeciesKit (model, 
 ```
 Resources/
 ├── Places.json              every continent, region and specific place, and its parent
-├── Taxa.json                every group: details, and its parent
+├── Taxonomy.json            every group: details, and its parent
 ├── species.json             every species: details, and links to its pages in order
 └── Taxonomy/                one folder per group, from kingdom to genus
     └── animalia/
         └── mollusca/
-            ├── images/      pictures of the group, used by Taxa.json
+            ├── images/      pictures of the group, used by Taxonomy.json
             └── cephalopoda/
                 ├── images/
-                └── …/octopus/
-                    ├── intelligence.md      a page about the genus, listed in Taxa.json
-                    └── octopus-vulgaris/
+                └── …/octopodidae/
+                    ├── intelligence.md      a page about the family, listed in Taxonomy.json
+                    └── octopus/octopus-vulgaris/
                         ├── overview.md      one Markdown file per page
                         ├── …
                         ├── classification.md
                         └── images/
 ```
 
-Folders are named after the ids in `Taxa.json` and `species.json`. The loader works out where a species is from the `parent` links, so the folders must match them. See decision 18.
+Folders are named after the ids in `Taxonomy.json` and `species.json`. The loader works out where a species is from the `parent` links, so the folders must match them. See decision 18.
 
 ## SpeciesKit
 

@@ -10,7 +10,7 @@ let package = Package(
         .target(name: "SpeciesKit", resources: [
             .copy("Resources/Taxonomy"),
             .copy("Resources/Places.json"),
-            .copy("Resources/Taxa.json"),
+            .copy("Resources/Taxonomy.json"),
             .copy("Resources/species.json"),
         ]),
         .testTarget(name: "SpeciesKitTests", dependencies: ["SpeciesKit"]),

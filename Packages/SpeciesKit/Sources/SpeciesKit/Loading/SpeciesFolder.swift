@@ -29,7 +29,7 @@ struct SpeciesFolder {
     let root: URL
     /// Path from the Resources folder.
     let path: String
-    /// Id of the genus in Taxa.json.
+    /// Id of the genus in Taxonomy.json.
     let genus: String
     let manifest: SpeciesManifest
 

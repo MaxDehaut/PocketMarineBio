@@ -1,6 +1,6 @@
 import Foundation
 
-/// A page listed in species.json or Taxa.json.
+/// A page listed in species.json or Taxonomy.json.
 struct PageLink: Codable, Hashable {
     let title: String
     let file: String
