@@ -18,9 +18,9 @@ public struct Species: Identifiable, Hashable, Sendable {
     public let illustrations: [Illustration]
 }
 
-/// Places a species in the tree. Everything above the genus comes from Taxa.json.
+/// Places a species in the tree. Everything above the genus comes from Taxonomy.json.
 public struct Classification: Hashable, Sendable {
-    /// Id of the genus in Taxa.json.
+    /// Id of the genus in Taxonomy.json.
     public let genus: String
     public let blocks: [ContentBlock]
 }

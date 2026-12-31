@@ -15,7 +15,7 @@ public struct Taxon: Decodable, Identifiable, Hashable, Sendable {
     /// Pages about the group as a whole, in display order. Read from the group's folder after decoding.
     public private(set) var pages: [Page] = []
 
-    /// The pages listed in Taxa.json, relative to the group's folder.
+    /// The pages listed in Taxonomy.json, relative to the group's folder.
     private(set) var pageLinks: [PageLink]?
 
     /// Whether there is more to show than the summary.

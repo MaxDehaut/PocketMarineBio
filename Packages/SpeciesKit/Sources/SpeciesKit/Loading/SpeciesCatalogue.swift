@@ -23,7 +23,7 @@ public struct SpeciesCatalogue: Sendable {
     public static func load() throws -> SpeciesCatalogue {
         guard let resources = Bundle.module.resourceURL,
               let placesFile = Bundle.module.url(forResource: "Places", withExtension: "json"),
-              let taxaFile = Bundle.module.url(forResource: "Taxa", withExtension: "json")
+              let taxaFile = Bundle.module.url(forResource: "Taxonomy", withExtension: "json")
         else { throw LoadError.noContent }
         let listed = try decode([Taxon].self, from: taxaFile)
         let taxa = try listed.map { try $0.loadingPages(from: resources, path: listed.folderPath(of: $0.id)) }

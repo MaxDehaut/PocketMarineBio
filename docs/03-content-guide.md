@@ -5,14 +5,14 @@
 1. In `Packages/SpeciesKit/Sources/SpeciesKit/Resources/Taxonomy/`, create a folder inside the folder of its genus. If the genus is missing, see "Add a taxon". Name the folder after the scientific name, in lowercase with hyphens, such as `octopus-vulgaris`.
 2. Copy the structure of [`octopus-vulgaris/`](../Packages/SpeciesKit/Sources/SpeciesKit/Resources/Taxonomy/animalia/mollusca/cephalopoda/coleoidea/octopodiformes/octopoda/octopodidae/octopus/octopus-vulgaris): one Markdown file per page, and an `images` folder.
 3. Add an entry to [`species.json`](../Packages/SpeciesKit/Sources/SpeciesKit/Resources/species.json), which lists every species. List in `places` where sources record the species. See "Tag a species with places".
-4. Check that its genus is in `Taxa.json`. The first word of `scientificName` places the species there, so it must match the `name` of the genus.
+4. Check that its genus is in `Taxonomy.json`. The first word of `scientificName` places the species there, so it must match the `name` of the genus.
 5. Run `./start.sh --test`.
 
 No Swift changes are needed. The species also appears in the taxonomy tree, in its place, and on the page of every group it belongs to.
 
 ### species.json
 
-One file, next to `Taxa.json`, with one entry per species:
+One file, next to `Taxonomy.json`, with one entry per species:
 
 | Field | Contents |
 |---|---|
@@ -41,11 +41,11 @@ Separate paragraphs with an empty line. Images should be at least 1,000 pixels o
 
 ## Add a taxon
 
-`Packages/SpeciesKit/Sources/SpeciesKit/Resources/Taxa.json` holds every group once, from kingdom to genus. Each entry names its `parent`, so a new species only needs the groups that are not there yet. For a cuttlefish, that means everything below `coleoidea`.
+`Packages/SpeciesKit/Sources/SpeciesKit/Resources/Taxonomy.json` holds every group once, from kingdom to genus. Each entry names its `parent`, so a new species only needs the groups that are not there yet. For a cuttlefish, that means everything below `coleoidea`.
 
 - Put a fact at the highest group it is true for. "Three hearts" belongs to the cephalopods, not to each species.
 - Leave `paragraphs` and `facts` empty if the summary says enough. The app then shows no separate page.
-- Folders follow the same path: one per group from the kingdom down, named after its `id`. If you change a `parent` or an `id`, move or rename the folder too, and update the picture paths in `Taxa.json`.
+- Folders follow the same path: one per group from the kingdom down, named after its `id`. If you change a `parent` or an `id`, move or rename the folder too, and update the picture paths in `Taxonomy.json`.
 - To add a picture, put the file in an `images` folder inside the group's folder and fill in `illustration` with its path from `Resources`, a description for VoiceOver and a credit. Use at least 1,000 pixels on the long side, and only artwork whose licence is known.
 - Facts about the species itself, such as the meaning of its name, go in its `classification.md`. The file is optional, and is not listed in `species.json`.
 
@@ -54,7 +54,7 @@ Separate paragraphs with an empty line. Images should be at least 1,000 pixels o
 A group can have its own pages, such as "Intelligence" for the family Octopodidae. They open from the group's screen (the info button in the taxonomy tree), and from the overview of every species in the group. The links appear by themselves.
 
 1. Put the Markdown file in the group's folder, such as `octopodidae/intelligence.md`. End it with a `## References` section.
-2. List it under `pages` in the group's entry in `Taxa.json`, with a `title` and `file`, in display order.
+2. List it under `pages` in the group's entry in `Taxonomy.json`, with a `title` and `file`, in display order.
 3. Put any picture it uses in an `images` folder next to it. The Markdown is the only place that names it, so record who made it in the review sheet.
 4. Name the species each finding comes from, if it was not tested across the group.
 

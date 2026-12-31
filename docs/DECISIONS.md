@@ -177,3 +177,8 @@ Entries date from 2026-12-28 and are open to change. Max asked for the region ma
 
 **Why:** Max moved Intelligence and Male or female? from the genus *Octopus* to the family Octopodidae. They now also open from the greater blue-ringed octopus.
 **Trade-off:** more species share the pages, but most findings come from a few *Octopus* species, so the text has to name them and be more cautious.
+
+## 31. Taxa.json renamed to Taxonomy.json
+
+**Why:** Max asked for it. The file now has the same name as the `Taxonomy` folder, whose structure it describes. Earlier decisions keep the old name.
+**Trade-off:** the file and the folder now differ only by the extension, so documents must say which one they mean.
