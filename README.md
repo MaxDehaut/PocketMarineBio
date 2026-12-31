@@ -1,4 +1,4 @@
-# Pocket Marine Bio
+# iScuba Species
 
 An iPhone app for scuba divers interested in marine biology. Choose a dive region on a map to see the species found there, pick from all species, or explore the taxonomy, then swipe through short pages on its biology, behaviour, habitat and more. All regions and species work offline; only the map background needs a connection.
 
@@ -30,7 +30,7 @@ Checks the content loader and every species folder. It needs only the Xcode comm
 | Path | Contents |
 |---|---|
 | `App/` | SwiftUI app: welcome screen, region map, species list, species and classification pages |
-| `Packages/SpeciesKit/` | Content model, loader and tests, with the content in `Sources/SpeciesKit/Resources`: a folder per species, plus shared regions and taxa |
+| `Packages/SpeciesKit/` | Content model, loader and tests, with the content in `Sources/SpeciesKit/Resources`: folders that follow the taxonomy down to each species, plus shared lists of regions, taxa and species |
 | `scripts/make-icon.swift` | Draws the app icon. After editing, run `swift scripts/make-icon.swift` |
 | `docs/` | Scope, architecture, content guide, roadmap, decisions |
 | `project.yml` | Xcode project definition |

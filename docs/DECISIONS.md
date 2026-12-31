@@ -79,6 +79,8 @@ Entries date from 2026-12-28 and are open to change. Max asked for the region ma
 
 ## 14. One species.json for all species
 
+**Moved by decision 18** to `Resources`, next to `Taxa.json`.
+
 **Why:** Max asked to move it from the species folder to `Resources/Species`. As a list, it covers every species, and the whole catalogue can be read in one place.
 **Trade-off:** a species is no longer self-contained: adding one means a folder and an entry in the shared file, which grows with each species and can cause merge conflicts. Tests catch a folder without an entry, and the reverse.
 
@@ -97,3 +99,15 @@ Entries date from 2026-12-28 and are open to change. Max asked for the region ma
 **Why:** Max asked for an interactive taxonomy, opened from the welcome screen, that grows with each new species. The tree is built from `Taxa.json` and `species.json` each time it is shown, so there is no second list to maintain. A test checks that every species is in it once.
 **Behaviour:** opening a group also opens the groups below it until the tree branches, so steps with only one choice cost no extra taps. Groups without a species are hidden.
 **Trade-off:** a species from a new group still needs its missing groups in `Taxa.json` first. With only octopuses, the tree is a single line down to the genus; it starts to branch with the first species from another group.
+
+## 18. Resource folders follow the taxonomy
+
+**Why:** Max asked for it. Related species sit together, and the picture of a group sits in that group's folder. `Taxa.json` and `species.json` stay as central lists, now next to each other.
+**Trade-off:** the hierarchy exists twice, in `Taxa.json` and in the folders. Reclassifying a group means moving its folder and updating picture paths as well as its `parent`. Tests fail if the two differ. Paths are also long.
+**Alternative:** a details file in every folder, with the hierarchy read from the folders. Nothing would be stored twice, but it would undo decision 14 and there would be no single list to read.
+**Shared picture:** the Octopoda group still borrows its picture from the common octopus folder (decision 12).
+
+## 19. Shown as iScuba Species, still PocketMarineBio in the code
+
+**Why:** Max renamed the app. Only the name people see changed: the welcome screen, the name under the icon and the README.
+**Trade-off:** the repository, Xcode project, target and bundle identifier keep the old name, so the two differ. Changing the bundle identifier is easiest before the first release, because the App Store treats a new one as a different app.

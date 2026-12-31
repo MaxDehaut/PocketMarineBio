@@ -2,17 +2,17 @@
 
 ## Add a species
 
-1. Create a folder in `Packages/SpeciesKit/Sources/SpeciesKit/Resources/Species/`. Name it after the scientific name, in lowercase with hyphens, such as `octopus-vulgaris`.
-2. Copy the structure of [`octopus-vulgaris/`](../Packages/SpeciesKit/Sources/SpeciesKit/Resources/Species/octopus-vulgaris): one Markdown file per page, and an `images` folder.
-3. Add an entry to [`species.json`](../Packages/SpeciesKit/Sources/SpeciesKit/Resources/Species/species.json), which lists every species. List in `regions` the id of every region where a source places the species.
-4. Set `classification.genus` to the id of its genus in `Taxa.json`. If the genus is missing, see "Add a taxon".
+1. In `Packages/SpeciesKit/Sources/SpeciesKit/Resources/Taxonomy/`, create a folder inside the folder of its genus. If the genus is missing, see "Add a taxon". Name the folder after the scientific name, in lowercase with hyphens, such as `octopus-vulgaris`.
+2. Copy the structure of [`octopus-vulgaris/`](../Packages/SpeciesKit/Sources/SpeciesKit/Resources/Taxonomy/animalia/mollusca/cephalopoda/coleoidea/octopodiformes/octopoda/octopodidae/octopus/octopus-vulgaris): one Markdown file per page, and an `images` folder.
+3. Add an entry to [`species.json`](../Packages/SpeciesKit/Sources/SpeciesKit/Resources/species.json), which lists every species. List in `regions` the id of every region where a source places the species.
+4. Set `classification.genus` to the id of its genus in `Taxa.json`.
 5. Run `./start.sh --test`.
 
 No Swift changes are needed. The species also appears in the taxonomy tree, in its place, and on the page of every group it belongs to.
 
 ### species.json
 
-One file, next to the species folders, with one entry per species:
+One file, next to `Taxa.json`, with one entry per species:
 
 | Field | Contents |
 |---|---|
@@ -46,7 +46,8 @@ Separate paragraphs with an empty line. Images should be at least 1,000 pixels o
 
 - Put a fact at the highest group it is true for. "Three hearts" belongs to the cephalopods, not to each species.
 - Leave `paragraphs` and `facts` empty if the summary says enough. The app then shows no separate page.
-- To add a picture, put the file in `Resources/Images` and fill in `illustration` with its path from `Resources`, a description for VoiceOver and a credit. Use at least 1,000 pixels on the long side, and only artwork whose licence is known.
+- Folders follow the same path: one per group from the kingdom down, named after its `id`. If you change a `parent` or an `id`, move or rename the folder too, and update the picture paths in `Taxa.json`.
+- To add a picture, put the file in an `images` folder inside the group's folder and fill in `illustration` with its path from `Resources`, a description for VoiceOver and a credit. Use at least 1,000 pixels on the long side, and only artwork whose licence is known.
 - Facts about the species itself, such as the meaning of its name, go in its `classification.md`.
 
 ## Add a region

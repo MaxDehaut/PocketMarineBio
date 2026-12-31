@@ -1,6 +1,6 @@
 import Foundation
 
-/// A species with its pages, ready to display. Built from species.json and a folder in Resources/Species.
+/// A species with its pages, ready to display. Built from species.json and its folder in Resources/Taxonomy.
 public struct Species: Identifiable, Hashable, Sendable {
     /// The folder name: the scientific name in lowercase, with hyphens.
     public let id: String

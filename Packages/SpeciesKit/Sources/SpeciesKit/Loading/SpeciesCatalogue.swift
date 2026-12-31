@@ -21,14 +21,15 @@ public struct SpeciesCatalogue: Sendable {
     }
 
     public static func load() throws -> SpeciesCatalogue {
-        guard let speciesRoot = Bundle.module.url(forResource: "Species", withExtension: nil),
+        guard let resources = Bundle.module.resourceURL,
               let regionsFile = Bundle.module.url(forResource: "Regions", withExtension: "json"),
               let taxaFile = Bundle.module.url(forResource: "Taxa", withExtension: "json")
         else { throw LoadError.noContent }
+        let taxa = try decode([Taxon].self, from: taxaFile)
         return SpeciesCatalogue(
             regions: try decode([Region].self, from: regionsFile),
-            species: try SpeciesFolder.all(in: speciesRoot).map { try $0.load() },
-            taxa: try decode([Taxon].self, from: taxaFile)
+            species: try SpeciesFolder.all(in: resources, taxa: taxa).map { try $0.load() },
+            taxa: taxa
         )
     }
 
@@ -44,13 +45,7 @@ public struct SpeciesCatalogue: Sendable {
 
     /// The groups a species belongs to, from kingdom to genus.
     public func lineage(of species: Species) -> [Taxon] {
-        var lineage: [Taxon] = []
-        var nextID: String? = species.classification.genus
-        while let taxon = taxa.first(where: { $0.id == nextID }), !lineage.contains(taxon) {
-            lineage.insert(taxon, at: 0)
-            nextID = taxon.parent
-        }
-        return lineage
+        taxa.lineage(to: species.classification.genus)
     }
 
     static func decode<Content: Decodable>(_ type: Content.Type, from file: URL) throws -> Content {
@@ -59,5 +54,23 @@ public struct SpeciesCatalogue: Sendable {
         } catch {
             throw LoadError.invalidFile(name: file.lastPathComponent, reason: String(describing: error))
         }
+    }
+}
+
+extension [Taxon] {
+    /// A group and every group above it, from the kingdom down. Empty if the id is unknown.
+    func lineage(to id: String) -> [Taxon] {
+        var lineage: [Taxon] = []
+        var nextID: String? = id
+        while let taxon = first(where: { $0.id == nextID }), !lineage.contains(taxon) {
+            lineage.insert(taxon, at: 0)
+            nextID = taxon.parent
+        }
+        return lineage
+    }
+
+    /// The folder of a group, from the Resources folder: "Taxonomy", then one folder per group from the kingdom down.
+    func folderPath(of id: String) -> String {
+        (["Taxonomy"] + lineage(to: id).map(\.id)).joined(separator: "/")
     }
 }

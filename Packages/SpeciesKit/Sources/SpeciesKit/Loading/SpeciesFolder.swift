@@ -36,19 +36,29 @@ struct SpeciesManifest: Decodable {
     }
 }
 
-/// One folder in Resources/Species, holding the Markdown pages and images of a species.
+/// The folder of a species, inside that of its genus. It holds the Markdown pages and images.
 struct SpeciesFolder {
-    /// The folder that holds species.json and the species folders.
+    /// The Resources folder.
     let root: URL
+    /// Path from the Resources folder.
+    let path: String
     let manifest: SpeciesManifest
 
     var id: String { manifest.id }
-    var url: URL { root.appending(path: id) }
+    var url: URL { root.appending(path: path) }
 
-    /// The species listed in species.json, which sits next to their folders.
-    static func all(in root: URL) throws -> [SpeciesFolder] {
+    /// The species listed in species.json. The taxa determine where their folders are.
+    static func all(in root: URL, taxa: [Taxon]) throws -> [SpeciesFolder] {
         try SpeciesCatalogue.decode([SpeciesManifest].self, from: root.appending(path: SpeciesManifest.fileName))
-            .map { SpeciesFolder(root: root, manifest: $0) }
+            .map { manifest in
+                let genus = manifest.classification.genus
+                guard taxa.contains(where: { $0.id == genus }) else {
+                    throw SpeciesCatalogue.LoadError.invalidFile(
+                        name: SpeciesManifest.fileName, reason: "\(manifest.id) has an unknown genus, \(genus)"
+                    )
+                }
+                return SpeciesFolder(root: root, path: "\(taxa.folderPath(of: genus))/\(manifest.id)", manifest: manifest)
+            }
     }
 
     func load() throws -> Species {
@@ -77,7 +87,7 @@ struct SpeciesFolder {
     /// Reads a Markdown file, matching each image to its credit in the manifest.
     private func blocks(in file: String, images: [SpeciesManifest.ImageLink]) throws -> [ContentBlock] {
         func failure(_ reason: String) -> SpeciesCatalogue.LoadError {
-            .invalidFile(name: "\(id)/\(file)", reason: reason)
+            .invalidFile(name: "\(self.path)/\(file)", reason: reason)
         }
 
         let text: String
@@ -97,7 +107,7 @@ struct SpeciesFolder {
                     throw failure("\(path) is not listed under images in \(SpeciesManifest.fileName)")
                 }
                 return .illustration(Illustration(
-                    file: "Species/\(id)/\(path)", description: description, credit: image.credit
+                    file: "\(self.path)/\(path)", description: description, credit: image.credit
                 ))
             }
         }

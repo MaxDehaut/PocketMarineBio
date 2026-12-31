@@ -8,10 +8,10 @@ let package = Package(
     products: [.library(name: "SpeciesKit", targets: ["SpeciesKit"])],
     targets: [
         .target(name: "SpeciesKit", resources: [
-            .copy("Resources/Species"),
-            .copy("Resources/Images"),
+            .copy("Resources/Taxonomy"),
             .copy("Resources/Regions.json"),
             .copy("Resources/Taxa.json"),
+            .copy("Resources/species.json"),
         ]),
         .testTarget(name: "SpeciesKitTests", dependencies: ["SpeciesKit"]),
     ]
