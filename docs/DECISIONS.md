@@ -157,3 +157,23 @@ Entries date from 2026-12-28 and are open to change. Max asked for the region ma
 
 **Why:** Max asked for pages about the genus *Octopus*, such as its intelligence and how to tell a male from a female. Any group can have them, so that a topic is written once, at the level it applies to.
 **Trade-off:** they open from the group's screen and from the end of each species' overview, so they are less visible than a species' own pages. The overview shows the pages of every group above the species, so it would become crowded if many groups had pages.
+
+## 27. No pictures in the taxonomy tree
+
+**Why:** Max asked to remove them. Only some groups have a picture, so the rows were uneven. The pictures stay on each group's own screen and on the classification page of each species.
+**Trade-off:** the tree is calmer and easier to scan, but gives no visual hint of what a group looks like.
+
+## 28. Pages of a group stay behind its info button
+
+**Why:** Max tried having them in the taxonomy tree, under their group, and preferred to open them from the info button. The tree then shows only groups and species.
+**Trade-off:** the pages take one more tap and are less visible, as noted in decision 26.
+
+## 29. Pictures of group pages named only in the Markdown
+
+**Why:** Max asked to remove the image list from `Taxa.json`. It repeated what the Markdown already says. A group's own `illustration` stays there, because no Markdown file names it.
+**Trade-off:** the credit of these pictures is no longer in the data, only in the review sheet. It was not shown in the app. Tests still fail if a picture is missing, unused or has no description. Species keep their list in `species.json`, so the two now differ.
+
+## 30. Octopus pages moved to the family
+
+**Why:** Max moved Intelligence and Male or female? from the genus *Octopus* to the family Octopodidae. They now also open from the greater blue-ringed octopus.
+**Trade-off:** more species share the pages, but most findings come from a few *Octopus* species, so the text has to name them and be more cautious.

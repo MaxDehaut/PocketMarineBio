@@ -46,7 +46,7 @@ import Testing
         }
         for illustration in species.illustrations {
             #expect(illustration.url != nil, "\(illustration.file) is missing")
-            #expect(!illustration.description.isEmpty && !illustration.credit.isEmpty, "\(illustration.file) needs a description and credit")
+            #expect(!illustration.description.isEmpty && illustration.credit?.isEmpty == false, "\(illustration.file) needs a description and credit")
         }
     }
 
@@ -59,7 +59,8 @@ import Testing
 
         let linked = folders.flatMap { folder in folder.manifest.linkedFiles.map { "\(folder.path)/\($0)" } }
             + taxa.compactMap(\.illustration?.file)
-            + taxa.flatMap { taxon in taxon.linkedFiles.map { "\(taxa.folderPath(of: taxon.id))/\($0)" } }
+            + taxa.flatMap { taxon in taxon.pages.map { "\(taxa.folderPath(of: taxon.id))/\($0.id)" } }
+            + taxa.flatMap(\.pages).flatMap(\.blocks.illustrations).map(\.file)
         let files = try FileManager.default.subpathsOfDirectory(atPath: resources.appending(path: "Taxonomy").path)
             .filter { !$0.hasSuffix(".DS_Store") && $0.contains(".") }
             .map { "Taxonomy/\($0)" }
@@ -76,12 +77,16 @@ import Testing
             if let illustration = taxon.illustration {
                 #expect(illustration.url != nil, "\(illustration.file) is missing from Resources")
                 #expect(illustration.file.hasPrefix(taxa.folderPath(of: taxon.id) + "/"), "\(illustration.file) must be in the folder of \(taxon.id), or below it")
-                #expect(!illustration.description.isEmpty && !illustration.credit.isEmpty)
+                #expect(!illustration.description.isEmpty && illustration.credit?.isEmpty == false)
             }
             #expect(Set(taxon.pages.map(\.id)).count == taxon.pages.count, "pages must be unique")
             for page in taxon.pages {
                 #expect(!page.title.isEmpty && !page.blocks.isEmpty, "\(page.id) needs a title and text")
                 #expect(page.blocks.contains(.heading("References")), "\(page.id) needs a References section")
+                for illustration in page.blocks.illustrations {
+                    #expect(illustration.url != nil, "\(illustration.file) is missing")
+                    #expect(!illustration.description.isEmpty, "\(illustration.file) needs a description")
+                }
             }
             guard let parentID = taxon.parent else {
                 #expect(taxon.rank == .kingdom, "\(taxon.id) needs a parent")

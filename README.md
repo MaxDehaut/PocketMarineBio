@@ -2,7 +2,7 @@
 
 An iPhone and iPad app for scuba divers interested in marine biology. Choose a continent, a region and a specific place on a map to see the species found there, pick from all species, or explore the taxonomy, then swipe through short pages on its biology, behaviour, habitat and more. All places and species work offline; only the map background needs a connection.
 
-**Status:** early prototype, with two regions, one specific place and two draft species (common octopus and greater blue-ringed octopus). It runs in the iPhone and iPad simulators, and opens on an iPhone 16 Pro Max and an iPad Air. It has not been tested offline on a device.
+**Status:** early prototype, with two regions, two specific places and three draft species (common octopus, greater blue-ringed octopus and Anna's chromodoris). It runs in the iPhone and iPad simulators, and opens on an iPhone 16 Pro Max and an iPad Air. It has not been tested offline on a device.
 
 ## Prerequisites
 

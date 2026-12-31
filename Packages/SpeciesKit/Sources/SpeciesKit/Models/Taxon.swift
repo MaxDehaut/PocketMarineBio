@@ -15,23 +15,19 @@ public struct Taxon: Decodable, Identifiable, Hashable, Sendable {
     /// Pages about the group as a whole, in display order. Read from the group's folder after decoding.
     public private(set) var pages: [Page] = []
 
-    /// The pages and images listed in Taxa.json, relative to the group's folder.
+    /// The pages listed in Taxa.json, relative to the group's folder.
     private(set) var pageLinks: [PageLink]?
-    private(set) var imageLinks: [ImageLink]?
 
     /// Whether there is more to show than the summary.
     public var hasDetails: Bool { !paragraphs.isEmpty || !facts.isEmpty || !pages.isEmpty }
 
-    /// Every file the group's pages need, relative to its folder.
-    var linkedFiles: [String] { (pageLinks ?? []).map(\.file) + (imageLinks ?? []).map(\.file) }
-
     private enum CodingKeys: String, CodingKey {
         case id, rank, name, parent, summary, reviewStatus, illustration, paragraphs, facts
-        case pageLinks = "pages", imageLinks = "images"
+        case pageLinks = "pages"
     }
 
     func loadingPages(from root: URL, path: String) throws -> Taxon {
-        let folder = PageFolder(root: root, path: path, images: imageLinks ?? [], manifestName: "Taxa.json")
+        let folder = PageFolder(root: root, path: path, images: nil)
         var taxon = self
         taxon.pages = try folder.pages(pageLinks ?? [])
         return taxon

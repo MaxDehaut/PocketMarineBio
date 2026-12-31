@@ -6,7 +6,7 @@ struct PageLink: Codable, Hashable {
     let file: String
 }
 
-/// An image used by a page, listed in the same file as the page.
+/// An image used by a page of a species, listed in species.json with its credit.
 struct ImageLink: Codable, Hashable {
     let file: String
     let credit: String
@@ -18,15 +18,14 @@ struct PageFolder {
     let root: URL
     /// Path from the Resources folder.
     let path: String
-    let images: [ImageLink]
-    /// The JSON file that lists the pages and images, named in error messages.
-    let manifestName: String
+    /// The images a page may use, with their credits. Nil for a group, whose images are named only in its Markdown.
+    let images: [ImageLink]?
 
     func pages(_ links: [PageLink]) throws -> [Page] {
         try links.map { Page(id: $0.file, title: $0.title, blocks: try blocks(in: $0.file)) }
     }
 
-    /// Reads a Markdown file, matching each image to its credit.
+    /// Reads a Markdown file, matching each image to its credit, if the folder lists them.
     func blocks(in file: String) throws -> [ContentBlock] {
         func failure(_ reason: String) -> SpeciesCatalogue.LoadError {
             .invalidFile(name: "\(self.path)/\(file)", reason: reason)
@@ -45,11 +44,12 @@ struct PageFolder {
             case let .facts(facts): return .facts(facts)
             case let .list(items): return .list(items)
             case let .image(description, path):
-                guard let image = images.first(where: { $0.file == path }) else {
-                    throw failure("\(path) is not listed under images in \(manifestName)")
+                let image = images?.first { $0.file == path }
+                if images != nil, image == nil {
+                    throw failure("\(path) is not listed under images in \(SpeciesManifest.fileName)")
                 }
                 return .illustration(Illustration(
-                    file: "\(self.path)/\(path)", description: description, credit: image.credit
+                    file: "\(self.path)/\(path)", description: description, credit: image?.credit
                 ))
             }
         }

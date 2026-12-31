@@ -88,11 +88,6 @@ struct TaxonomyTreeView: View {
                         Text("\(count) species").font(.caption).foregroundStyle(.secondary)
                     }
                     Spacer(minLength: 0)
-                    if let illustration = node.taxon.illustration, !dynamicTypeSize.isAccessibilitySize {
-                        IllustrationView(illustration: illustration, maxHeight: 44)
-                            .frame(maxWidth: 90, alignment: .trailing)
-                            .accessibilityHidden(true)
-                    }
                 }
                 .contentShape(Rectangle())
             }
