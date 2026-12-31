@@ -8,7 +8,8 @@ Drafted by Claude on 2026-12-30 from the cited pages. The content stays `draft` 
 |---|---|---|
 | Classification | Lineage; Gray, 1849 | WoRMS |
 | Classification | *cyanea* means dark blue | ADW |
-| Region tag | North Sulawesi | MR, LR |
+| Place tag | North Sulawesi | MR, LR |
+| Place tag | Lembeh Strait | LR |
 | Overview | Lifespan 12 to 15 months | WP, ADW |
 | Overview | Body up to 22 cm | SLB |
 | Overview | Arms 80 cm or more | WP, MR |

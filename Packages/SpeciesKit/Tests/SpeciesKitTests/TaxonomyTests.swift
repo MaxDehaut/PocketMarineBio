@@ -4,7 +4,7 @@ import Testing
 @Suite struct TaxonomyTests {
     /// Two genera in one family, and a second family with no species.
     private let catalogue = SpeciesCatalogue(
-        regions: [],
+        places: [],
         species: [species("b", genus: "g1"), species("a", genus: "g1"), species("c", genus: "g2")],
         taxa: [
             taxon("k", .kingdom, nil), taxon("f", .family, "k"), taxon("empty", .family, "k"),
@@ -44,7 +44,7 @@ private func taxon(_ id: String, _ rank: TaxonRank, _ parent: String?) -> Taxon 
 
 private func species(_ id: String, genus: String) -> Species {
     Species(
-        id: id, commonName: id, scientificName: id, summary: "", reviewStatus: .draft, regions: [],
+        id: id, commonName: id, scientificName: id, summary: "", reviewStatus: .draft, places: [], endemicTo: nil,
         classification: Classification(genus: genus, blocks: []), pages: [], illustrations: []
     )
 }

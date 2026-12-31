@@ -17,6 +17,6 @@
 
 - Who reviews content before it is marked `reviewed`?
 - Where will further images come from, and under which licences?
-- Which regions come next, and how large should a region be?
+- Which places come next, and which endemic species come first? None has been added yet.
 - Is a map showing half the world enough, or should the app bundle its own world map?
 - Will the app be published on the App Store? If so, is `com.maxdehaut` the right bundle prefix?

@@ -4,7 +4,7 @@
 
 1. In `Packages/SpeciesKit/Sources/SpeciesKit/Resources/Taxonomy/`, create a folder inside the folder of its genus. If the genus is missing, see "Add a taxon". Name the folder after the scientific name, in lowercase with hyphens, such as `octopus-vulgaris`.
 2. Copy the structure of [`octopus-vulgaris/`](../Packages/SpeciesKit/Sources/SpeciesKit/Resources/Taxonomy/animalia/mollusca/cephalopoda/coleoidea/octopodiformes/octopoda/octopodidae/octopus/octopus-vulgaris): one Markdown file per page, and an `images` folder.
-3. Add an entry to [`species.json`](../Packages/SpeciesKit/Sources/SpeciesKit/Resources/species.json), which lists every species. List in `regions` the id of every region where a source places the species.
+3. Add an entry to [`species.json`](../Packages/SpeciesKit/Sources/SpeciesKit/Resources/species.json), which lists every species. List in `places` where sources record the species. See "Tag a species with places".
 4. Set `classification.genus` to the id of its genus in `Taxa.json`.
 5. Run `./start.sh --test`.
 
@@ -19,7 +19,8 @@ One file, next to `Taxa.json`, with one entry per species:
 | `id` | The name of the species folder |
 | `commonName`, `scientificName`, `summary` | Shown in the species list |
 | `reviewStatus` | `draft` or `reviewed`. Not shown in the app |
-| `regions` | Region ids from `Regions.json` |
+| `places` | Ids of regions and specific places from `Places.json` |
+| `endemicTo` | Optional. The id of the only place where the species is found |
 | `classification` | The genus id, and the Markdown file with facts about the species itself, such as the meaning of its name |
 | `pages` | The title and file of each page, in display order |
 | `images` | The file and credit of each image. The credit is not shown in the app |
@@ -50,11 +51,25 @@ Separate paragraphs with an empty line. Images should be at least 1,000 pixels o
 - To add a picture, put the file in an `images` folder inside the group's folder and fill in `illustration` with its path from `Resources`, a description for VoiceOver and a credit. Use at least 1,000 pixels on the long side, and only artwork whose licence is known.
 - Facts about the species itself, such as the meaning of its name, go in its `classification.md`.
 
-## Add a region
+## Add a place
 
-Add an entry to `Packages/SpeciesKit/Sources/SpeciesKit/Resources/Regions.json`, with a unique id, a name, and the latitude and longitude of its pin. A region with no species shows "No species yet".
+`Packages/SpeciesKit/Sources/SpeciesKit/Resources/Places.json` holds every place once, on three levels:
 
-Tag a species only where a source supports it. Close relatives are often confused between regions: the common octopus is not tagged in North Sulawesi, where the day octopus is the species divers report.
+| `level` | Example | `parent` |
+|---|---|---|
+| `continent` | Asia | None |
+| `region` | North Sulawesi | A continent |
+| `site` | Lembeh Strait | A region |
+
+- `latitude` and `longitude` set the pin, and the centre of the place's own map. `span` is how many degrees that map shows. Every place must fall within the map of its parent.
+- A sea that touches several continents goes under one: the Mediterranean is under Europe.
+
+## Tag a species with places
+
+- List the regions where a source records the species, and any specific place a source names. Do not list continents. A species in a specific place also appears in its region and continent.
+- Set `endemicTo` only if a source says the species is found nowhere else. Being recorded in one place is not enough. It can name a specific place, a region or a continent, and every place in `places` must be inside it.
+- Add each tag, and any endemic claim, to the review sheet with its source.
+- Close relatives are often confused between regions: the common octopus is not tagged in North Sulawesi, where the day octopus is the species divers report.
 
 ## Topics
 

@@ -5,11 +5,15 @@ import SwiftUI
 struct SpeciesPagerView: View {
     let species: Species
     let lineage: [Taxon]
+    let endemicPlace: Place?
 
     var body: some View {
         TabView {
             ForEach(species.pages) { page in
-                ContentPage(title: page.title) { ContentBlocks(blocks: page.blocks) }
+                ContentPage(title: page.title) {
+                    if let endemicPlace, page == species.pages.first { EndemicLabel(place: endemicPlace) }
+                    ContentBlocks(blocks: page.blocks)
+                }
             }
             ClassificationPageView(species: species, lineage: lineage)
         }

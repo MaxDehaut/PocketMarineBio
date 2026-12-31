@@ -5,7 +5,7 @@
     "scientificName": "Octopus vulgaris",
     "summary": "A solitary, short-lived cephalopod that changes colour and texture to blend into its surroundings.",
     "reviewStatus": "draft",
-    "regions": ["mediterranean"],
+    "places": ["mediterranean"],
     "classification": { "genus": "octopus", "file": "classification.md" },
     "pages": [
       { "title": "Overview", "file": "overview.md" },
@@ -26,7 +26,7 @@
     "scientificName": "Octopus cyanea",
     "summary": "A large reef octopus that hunts by day and changes its appearance constantly.",
     "reviewStatus": "draft",
-    "regions": ["north-sulawesi"],
+    "places": ["north-sulawesi", "lembeh-strait"],
     "classification": { "genus": "octopus", "file": "classification.md" },
     "pages": [
       { "title": "Overview", "file": "overview.md" },

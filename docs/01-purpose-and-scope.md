@@ -7,8 +7,8 @@ Help scuba divers understand the species they meet, one species at a time, in pa
 ## First version
 
 - A welcome screen.
-- A world map of dive regions.
-- A list of the species found in the chosen region.
+- Maps to choose a place: a continent, then a region, then a specific place.
+- A list of the species found in the chosen place, with endemic species first.
 - A list of all species.
 - An interactive taxonomy tree, from kingdom to species, that covers every species in the app.
 - A set of swipeable pages per species, one per topic.

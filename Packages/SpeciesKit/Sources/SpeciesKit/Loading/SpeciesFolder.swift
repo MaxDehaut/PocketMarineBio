@@ -25,7 +25,8 @@ struct SpeciesManifest: Decodable {
     let scientificName: String
     let summary: String
     let reviewStatus: ReviewStatus
-    let regions: [String]
+    let places: [String]
+    let endemicTo: String?
     let classification: ClassificationLink
     let pages: [PageLink]
     let images: [ImageLink]
@@ -75,7 +76,8 @@ struct SpeciesFolder {
             scientificName: manifest.scientificName,
             summary: manifest.summary,
             reviewStatus: manifest.reviewStatus,
-            regions: manifest.regions,
+            places: manifest.places,
+            endemicTo: manifest.endemicTo,
             classification: classification,
             pages: pages,
             illustrations: (pages.flatMap(\.blocks) + classification.blocks).compactMap {

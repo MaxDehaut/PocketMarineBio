@@ -18,9 +18,18 @@ import Testing
 
         #expect(id == species.scientificName.lowercased().replacingOccurrences(of: " ", with: "-"), "the folder is named after the species")
 
-        #expect(!species.regions.isEmpty, "at least one region is required")
-        #expect(Set(species.regions).count == species.regions.count, "regions must be unique")
-        #expect(Set(catalogue.regions.map(\.id)).isSuperset(of: species.regions), "every region must exist in Regions.json")
+        #expect(!species.places.isEmpty, "at least one place is required")
+        #expect(Set(species.places).count == species.places.count, "places must be unique")
+        for placeID in species.places {
+            let place = try #require(catalogue.places.first { $0.id == placeID }, "\(placeID) must exist in Places.json")
+            #expect(place.level != .continent, "a continent is too broad: name a region or a specific place")
+        }
+        if let endemicTo = species.endemicTo {
+            #expect(catalogue.places.contains { $0.id == endemicTo }, "\(endemicTo) must exist in Places.json")
+            for placeID in species.places {
+                #expect(catalogue.places.lineage(to: placeID).contains { $0.id == endemicTo }, "\(placeID) is outside \(endemicTo), so the species is not endemic to it")
+            }
+        }
 
         let lineage = catalogue.lineage(of: species)
         #expect(lineage.first?.rank == .kingdom, "the classification must lead up to a kingdom")
@@ -55,15 +64,6 @@ import Testing
         #expect(Set(files).subtracting(linked).sorted() == [], "not linked, or in the wrong folder")
     }
 
-    @Test func regionsAreValid() throws {
-        let regions = try SpeciesCatalogue.load().regions
-        #expect(!regions.isEmpty)
-        #expect(Set(regions.map(\.id)).count == regions.count, "ids must be unique")
-        for region in regions {
-            #expect((-90...90).contains(region.latitude) && (-180...180).contains(region.longitude))
-        }
-    }
-
     @Test func taxaAreValid() throws {
         let taxa = try SpeciesCatalogue.load().taxa
         #expect(Set(taxa.map(\.id)).count == taxa.count, "ids must be unique")
@@ -83,16 +83,6 @@ import Testing
         }
     }
 
-    @Test func filtersSpeciesByRegion() throws {
-        let tagged = Region(id: "mediterranean", name: "Tagged", latitude: 0, longitude: 0)
-        let untagged = Region(id: "nowhere", name: "Untagged", latitude: 0, longitude: 0)
-        let octopus = try #require(try SpeciesCatalogue.load().species.first { $0.id == "octopus-vulgaris" })
-        let catalogue = SpeciesCatalogue(regions: [tagged, untagged], species: [octopus], taxa: [])
-
-        #expect(catalogue.species(in: tagged) == [octopus])
-        #expect(catalogue.species(in: untagged).isEmpty)
-    }
-
     @Test func reportsTheFileThatFailed() throws {
         let file = FileManager.default.temporaryDirectory.appending(path: "\(UUID().uuidString).json")
         try Data("{}".utf8).write(to: file)
@@ -109,7 +99,7 @@ import Testing
         try FileManager.default.createDirectory(at: root.appending(path: "Taxonomy/a/a-b"), withIntermediateDirectories: true)
         defer { try? FileManager.default.removeItem(at: root) }
         let manifest = """
-        [{ "id": "a-b", "commonName": "A", "scientificName": "A b", "summary": "", "reviewStatus": "draft", "regions": [],
+        [{ "id": "a-b", "commonName": "A", "scientificName": "A b", "summary": "", "reviewStatus": "draft", "places": [],
            "classification": { "genus": "a", "file": "overview.md" },
            "pages": [{ "title": "Overview", "file": "overview.md" }], "images": [] }]
         """

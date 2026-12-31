@@ -1,30 +1,13 @@
 import SpeciesKit
 import SwiftUI
 
-/// A list of species: those of one region, or all of them.
+/// A list of every species.
 struct SpeciesListView: View {
-    let title: String
-    let species: [Species]
+    let catalogue: SpeciesCatalogue
 
     var body: some View {
-        List(species) { item in
-            NavigationLink(value: item) {
-                VStack(alignment: .leading, spacing: 4) {
-                    SpeciesName(species: item)
-                    Text(item.summary).font(.footnote).foregroundStyle(.secondary)
-                }
-            }
-        }
-        .overlay {
-            if species.isEmpty {
-                ContentUnavailableView(
-                    "No species yet",
-                    systemImage: "fish",
-                    description: Text("Species for \(title) have not been added.")
-                )
-            }
-        }
-        .navigationTitle(title)
-        .navigationBarTitleDisplayMode(.inline)
+        List(catalogue.species) { SpeciesRow(species: $0, endemicPlace: catalogue.endemicPlace(of: $0)) }
+            .navigationTitle("Choose a species")
+            .navigationBarTitleDisplayMode(.inline)
     }
 }
