@@ -15,6 +15,7 @@ struct TaxonView: View {
             Text(taxon.summary).font(.title3)
             ForEach(taxon.paragraphs, id: \.self) { Text($0) }
             FactList(facts: taxon.facts, style: .stacked)
+            TaxonPageLinks(title: "Read more", taxon: taxon)
             Text("Species in this group").font(.title2.bold()).accessibilityAddTraits(.isHeader)
             ForEach(species) { item in
                 NavigationLink(value: item) { SpeciesName(species: item) }

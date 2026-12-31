@@ -223,6 +223,16 @@
         "label": "Described by",
         "value": "Georges Cuvier, 1797"
       }
+    ],
+    "pages": [
+      {
+        "title": "Intelligence",
+        "file": "intelligence.md"
+      },
+      {
+        "title": "Male or female?",
+        "file": "male-or-female.md"
+      }
     ]
   },
   {

@@ -50,6 +50,15 @@ Separate paragraphs with an empty line. Images should be at least 1,000 pixels o
 - To add a picture, put the file in an `images` folder inside the group's folder and fill in `illustration` with its path from `Resources`, a description for VoiceOver and a credit. Use at least 1,000 pixels on the long side, and only artwork whose licence is known.
 - Facts about the species itself, such as the meaning of its name, go in its `classification.md`. The file is optional, and is not listed in `species.json`.
 
+### Pages about a group
+
+A group can have its own pages, such as "Intelligence" for the genus *Octopus*. They open from the group's screen in the app, and from the overview of every species in the group. The links appear by themselves.
+
+1. Put the Markdown file in the group's folder, such as `octopus/intelligence.md`. End it with a `## References` section.
+2. List it under `pages` in the group's entry in `Taxa.json`, with a `title` and `file`, in display order.
+3. List any picture it uses under `images`, with a `file` and `credit`, as in `species.json`.
+4. Name the species each finding comes from, if it was not tested across the group.
+
 ## Add a place
 
 `Packages/SpeciesKit/Sources/SpeciesKit/Resources/Places.json` holds every place once, on three levels:
@@ -68,7 +77,7 @@ Separate paragraphs with an empty line. Images should be at least 1,000 pixels o
 - List the regions where a source records the species, and any specific place a source names. Do not list continents. A species in a specific place also appears in its region and continent.
 - Set `endemicTo` only if a source says the species is found nowhere else. Being recorded in one place is not enough. It can name a specific place, a region or a continent, and every place in `places` must be inside it.
 - Add each tag, and any endemic claim, to the review sheet with its source.
-- Close relatives are often confused between regions: the common octopus is not tagged in North Sulawesi, where the day octopus is the species divers report.
+- Close relatives are often confused between regions: the common octopus is not tagged in North Sulawesi, because no source checked records it there.
 
 ## Topics
 
@@ -102,4 +111,4 @@ A species can have an extra page: add the file and link it in `species.json`.
 
 ## Reviews
 
-Each species, and the shared taxa, has a sheet in `docs/reviews/` that links every claim to its source and lists points to settle. See the [common octopus](reviews/octopus-vulgaris.md), [day octopus](reviews/octopus-cyanea.md), [greater blue-ringed octopus](reviews/hapalochlaena-lunulata.md) and [taxa](reviews/taxa.md) sheets.
+Each species, and the shared taxa, has a sheet in `docs/reviews/` that links every claim to its source and lists points to settle. See the [common octopus](reviews/octopus-vulgaris.md), [greater blue-ringed octopus](reviews/hapalochlaena-lunulata.md), [genus Octopus](reviews/octopus-genus.md) and [taxa](reviews/taxa.md) sheets.

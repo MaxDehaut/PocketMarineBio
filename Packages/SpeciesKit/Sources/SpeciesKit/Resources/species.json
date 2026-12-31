@@ -46,48 +46,6 @@
     ]
   },
   {
-    "id": "octopus-cyanea",
-    "commonName": "Day octopus",
-    "scientificName": "Octopus cyanea",
-    "summary": "A large reef octopus that hunts by day and changes its appearance constantly.",
-    "reviewStatus": "draft",
-    "places": [
-      "north-sulawesi",
-      "lembeh-strait"
-    ],
-    "pages": [
-      {
-        "title": "Overview",
-        "file": "overview.md"
-      },
-      {
-        "title": "Identification",
-        "file": "identification.md"
-      },
-      {
-        "title": "Biology",
-        "file": "biology.md"
-      },
-      {
-        "title": "Behaviour",
-        "file": "behaviour.md"
-      },
-      {
-        "title": "Habitat",
-        "file": "habitat.md"
-      },
-      {
-        "title": "Diver encounters",
-        "file": "encounters.md"
-      },
-      {
-        "title": "Conservation",
-        "file": "conservation.md"
-      }
-    ],
-    "images": []
-  },
-  {
     "id": "hapalochlaena-lunulata",
     "commonName": "Greater blue-ringed octopus",
     "scientificName": "Hapalochlaena lunulata",
@@ -101,30 +59,6 @@
       {
         "title": "Overview",
         "file": "overview.md"
-      },
-      {
-        "title": "Identification",
-        "file": "identification.md"
-      },
-      {
-        "title": "Biology",
-        "file": "biology.md"
-      },
-      {
-        "title": "Behaviour",
-        "file": "behaviour.md"
-      },
-      {
-        "title": "Habitat",
-        "file": "habitat.md"
-      },
-      {
-        "title": "Diver encounters",
-        "file": "encounters.md"
-      },
-      {
-        "title": "Conservation",
-        "file": "conservation.md"
       }
     ],
     "images": [

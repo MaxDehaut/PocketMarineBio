@@ -142,3 +142,18 @@ Entries date from 2026-12-28 and are open to change. Max asked for the region ma
 
 **Why:** Max asked to remove `classification` from `species.json`. It repeated what is known elsewhere: the genus is the first word of the scientific name, and the file always had the same name.
 **Trade-off:** a species must use the genus name exactly as in `Taxa.json`. `classification.md` is now optional, so the tests no longer notice if it is missing.
+
+## 24. Day octopus removed
+
+**Why:** Max asked to remove *Octopus cyanea* from the app. This replaces decision 16. The greater blue-ringed octopus is now the only species tagged in North Sulawesi and Lembeh Strait.
+**Trade-off:** its pages and review sheet remain only in the git history, up to commit `46c3ef5`.
+
+## 25. One page for the greater blue-ringed octopus
+
+**Why:** Max chose one long overview with a heading per topic, instead of seven pages.
+**Trade-off:** everything is in one place, but it is harder to compare with the common octopus, which has a page per topic. First aid is further down a long page, so the risk is also stated at the top.
+
+## 26. Groups can have their own pages
+
+**Why:** Max asked for pages about the genus *Octopus*, such as its intelligence and how to tell a male from a female. Any group can have them, so that a topic is written once, at the level it applies to.
+**Trade-off:** they open from the group's screen and from the end of each species' overview, so they are less visible than a species' own pages. The overview shows the pages of every group above the species, so it would become crowded if many groups had pages.
