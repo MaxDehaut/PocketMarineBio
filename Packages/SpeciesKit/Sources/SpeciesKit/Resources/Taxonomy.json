@@ -197,6 +197,10 @@
     ],
     "pages": [
       {
+        "title": "Anatomy",
+        "file": "anatomy.md"
+      },
+      {
         "title": "Intelligence",
         "file": "intelligence.md"
       },

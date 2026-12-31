@@ -4,22 +4,50 @@
 
 In most octopuses that divers meet on the seabed, males and females look very similar. The most reliable difference is one arm, which the male uses for mating.
 
-This page is about these octopuses, of the family Octopodidae. Others can be very different, as the end of the page explains.
+## Hectocotylus & Specialized Arm
 
-## Find the third arm
+![Hectocotylus & Specialized Arm](images/male-female-arm.png)
 
 Count the arms on the octopus's own right side, starting from the front. The third one is usually the mating arm, called the hectocotylus. In some species it is the third left arm, and the shape and size of its tip vary.
 
 - **In a male**, a groove runs along the arm to a small tip without suckers, often spoon-shaped, called the ligula. He uses it to pass packets of sperm to the female.
 - **In a female**, both third arms are like the others, with suckers to the tip.
 
-## Other clues
+## Size Dimorphism & Body Proportions
 
-- **How the arm is held**: males tend to keep it curled and close to the body. This has been measured in the ruby octopus (*Octopus rubescens*).
-- **Large suckers**: a mature male common octopus (*Octopus vulgaris*) has a few enlarged suckers on its second and third pairs of arms.
-- **Eggs**: an octopus guarding eggs in its den is a female. So is a greater blue-ringed octopus (*Hapalochlaena lunulata*) carrying eggs under its arms.
+![Size Dimorphism & Body Proportions](images/male-female-proportions.png)
 
-Size did not help in the common octopus: a study of 390 common octopuses in Libya found no significant difference between males and females.
+Sexual size dimorphism ranges from subtle in benthic octopuses (where females may grow slightly larger for egg capacity) to extreme dwarfism in pelagic species like Argonauta.
+
+## Internal Reproductive Anatomy
+
+![Internal Reproductive Anatomy](images/male-female-reproduction.png)
+
+Internal systems reflect total investment: males possess complex spermatophore-producing glands, while females carry a large posterior ovary and oviducal glands to store sperm and package eggs.
+
+## Mating & Sperm Transfer
+
+![Mating & Sperm Transfer](images/male-female-mating.png)
+
+During mating, the male inserts his hectocotylus into the female's mantle cavity to deposit spermatophores. In many species, males stay at a careful distance to minimize risk of female cannibalism.
+
+## Maternal Brooding vs. Paternal Role
+
+![Maternal Brooding vs. Paternal Role](images/male-female-brooding.png)
+
+Females exhibit extreme maternal care, staying in the den for months to clean and aerate eggs without feeding until death. Males provide no parental care, dying shortly after reproduction.
+
+## External Cues & Life History
+
+![External Cues & Life History](images/male-female-cues.png)
+
+Enlarged suckers near arm bases aid in male display and grasping. Gravid females become visibly distended. Both sexes are strictly semelparous, dying after a single reproductive cycle.
+
+## Why It Matters
+
+**Evolutionary Trade-Offs of Semelparity**
+
+The stark differences between male and female octopuses—from the specialized hectocotylus to fatal maternal brooding—reflect the high costs of semelparity (single-lifetime reproduction). These life history strategies maximize offspring survival in unpredictable marine environments, defining octopus population dynamics, short life spans, and extreme physiological investment.
 
 ## On a dive
 
