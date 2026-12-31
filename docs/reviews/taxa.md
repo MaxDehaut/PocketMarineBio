@@ -1,6 +1,6 @@
 # Review sheet: shared taxa
 
-The content comes from an infographic, "Biological Nomenclature & Classification", supplied by Max. Claude checked it on 2026-12-28 against WoRMS and Wikipedia. All entries stay `draft` until a person signs them off.
+Except for the five kingdoms added later, the content comes from an infographic, "Biological Nomenclature & Classification", supplied by Max. Claude checked it on 2026-12-28 against WoRMS and Wikipedia. All entries stay `draft` until a person signs them off.
 
 ## Changed from the infographic
 
@@ -27,6 +27,15 @@ The content comes from an infographic, "Biological Nomenclature & Classification
 - **Genus authority:** WoRMS gives Cuvier, 1797. Wikipedia gives 1798.
 - **Added in the second review:** bilateral symmetry, capillaries, chitin in the radula, the ink sac in the coleoids, the filaments of the vampire squid, and the seabed life of the Octopodidae. Of these, chitin, capillaries and the seabed life come from the infographic only.
 
+## Kingdoms added on 2026-12-31
+
+Plantae, Fungi, Protista, Archaea and Bacteria do not come from the infographic. Claude wrote their summaries from the introductions of the Wikipedia pages listed under Sources.
+
+- **Six kingdoms:** with Animalia, they form the system traditional in United States textbooks. United Kingdom textbooks have used five, with Archaea and Bacteria together as Monera.
+- **Names:** Archaea and Bacteria, rather than the older Archaebacteria and Eubacteria.
+- **Protista is not a natural group:** some protists are closer to animals or plants than to each other, and modern classifications split them up. Settle this before adding a species there, such as a seaweed.
+- **Archaea and Bacteria** are now usually ranked as domains, above kingdoms.
+
 ## Artwork
 
 Three drawings were cut from the infographic: the molluscs, the cephalopod trio, and the octopus, from which the label lines were removed. Max confirmed on 2026-12-28 having made them.
@@ -48,3 +57,9 @@ Left out:
 - [Wikipedia: Octopodiformes](https://en.wikipedia.org/wiki/Octopodiformes)
 - [Wikipedia: Octopus](https://en.wikipedia.org/wiki/Octopus)
 - [Wikipedia: Octopodidae](https://en.wikipedia.org/wiki/Octopodidae)
+- [Wikipedia: Kingdom](https://en.wikipedia.org/wiki/Kingdom_(biology))
+- [Wikipedia: Plant](https://en.wikipedia.org/wiki/Plant)
+- [Wikipedia: Fungus](https://en.wikipedia.org/wiki/Fungus)
+- [Wikipedia: Protist](https://en.wikipedia.org/wiki/Protist)
+- [Wikipedia: Archaea](https://en.wikipedia.org/wiki/Archaea)
+- [Wikipedia: Bacteria](https://en.wikipedia.org/wiki/Bacteria)

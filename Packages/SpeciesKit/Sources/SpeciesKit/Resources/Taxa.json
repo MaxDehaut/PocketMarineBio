@@ -9,6 +9,51 @@
     "facts": []
   },
   {
+    "id": "plantae",
+    "rank": "kingdom",
+    "name": "Plantae",
+    "summary": "Plants. Most are multicellular and use sunlight to make sugars from carbon dioxide and water.",
+    "reviewStatus": "draft",
+    "paragraphs": [],
+    "facts": []
+  },
+  {
+    "id": "fungi",
+    "rank": "kingdom",
+    "name": "Fungi",
+    "summary": "Yeasts, moulds and mushrooms. They absorb food from their surroundings and have chitin in their cell walls.",
+    "reviewStatus": "draft",
+    "paragraphs": [],
+    "facts": []
+  },
+  {
+    "id": "protista",
+    "rank": "kingdom",
+    "name": "Protista",
+    "summary": "Organisms with a cell nucleus that are not animals, land plants or fungi. Most are single-celled.",
+    "reviewStatus": "draft",
+    "paragraphs": [],
+    "facts": []
+  },
+  {
+    "id": "archaea",
+    "rank": "kingdom",
+    "name": "Archaea",
+    "summary": "Single-celled organisms without a nucleus. They resemble bacteria, but have distinct cell membranes.",
+    "reviewStatus": "draft",
+    "paragraphs": [],
+    "facts": []
+  },
+  {
+    "id": "bacteria",
+    "rank": "kingdom",
+    "name": "Bacteria",
+    "summary": "Mostly single-celled organisms without a nucleus, found in most habitats on Earth.",
+    "reviewStatus": "draft",
+    "paragraphs": [],
+    "facts": []
+  },
+  {
     "id": "mollusca",
     "rank": "phylum",
     "name": "Mollusca",

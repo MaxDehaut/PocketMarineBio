@@ -111,3 +111,9 @@ Entries date from 2026-12-28 and are open to change. Max asked for the region ma
 
 **Why:** Max renamed the app. Only the name people see changed: the welcome screen, the name under the icon and the README.
 **Trade-off:** the repository, Xcode project, target and bundle identifier keep the old name, so the two differ. Changing the bundle identifier is easiest before the first release, because the App Store treats a new one as a different app.
+
+## 20. Six kingdoms
+
+**Why:** Max asked for the five other kingdoms next to Animalia. That matches the six-kingdom system: Animalia, Plantae, Fungi, Protista, Archaea and Bacteria.
+**Trade-off:** the system is simple and familiar, but dated. Protista is not a natural group, and seaweeds are split between kingdoms differently by different sources. See the [taxa review sheet](reviews/taxa.md).
+**Behaviour:** the tree still hides groups without a species (decision 17), so the new kingdoms appear with their first species.
