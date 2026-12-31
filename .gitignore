@@ -5,3 +5,5 @@ DerivedData/
 xcuserdata/
 # Generated from project.yml by XcodeGen
 *.xcodeproj/
+# The signing team of each developer
+Config/Local.xcconfig

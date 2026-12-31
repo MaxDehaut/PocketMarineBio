@@ -8,12 +8,13 @@ struct PlaceView: View {
     let place: Place?
     let catalogue: SpeciesCatalogue
     let onSelect: (Place) -> Void
+    @Environment(\.horizontalSizeClass) private var sizeClass
 
     private var children: [Place] { catalogue.places(in: place) }
 
     var body: some View {
         List {
-            Section { map.listRowInsets(EdgeInsets()) }
+            Section { sizedMap.listRowInsets(EdgeInsets()) }
             // Places stay reachable when map tiles cannot load, such as offline.
             if !children.isEmpty {
                 Section(childrenTitle) {
@@ -70,6 +71,15 @@ struct PlaceView: View {
         ForEach(species) { SpeciesRow(species: $0, endemicPlace: catalogue.endemicPlace(of: $0)) }
     }
 
+    /// Square on an iPhone. On an iPad, that would push the lists off the screen.
+    @ViewBuilder private var sizedMap: some View {
+        if sizeClass == .regular {
+            map.frame(height: 420)
+        } else {
+            map.aspectRatio(1, contentMode: .fit)
+        }
+    }
+
     /// Pins the places to choose from. A place with none below it shows its own pin.
     private var map: some View {
         Map(initialPosition: place.map { .region($0.mapRegion) } ?? .automatic) {
@@ -91,7 +101,6 @@ struct PlaceView: View {
             }
         }
         .mapStyle(.standard(pointsOfInterest: .excludingAll))
-        .aspectRatio(1, contentMode: .fit)
     }
 }
 

@@ -51,7 +51,7 @@ A local Swift package with no UI code.
 - `Places/`: one screen, used at each level: a map, a list of the places inside, and the species found there.
 - `Species/`: the list of species, and the swipeable pages for one species.
 - `Taxonomy/`: the interactive tree of all groups, the path from kingdom to one species, and the page for one group, with links to its species.
-- `Shared/`: the building blocks of the reading pages. `ContentBlocks` renders any Markdown page, so new content needs no new view. Change the layout here, once.
+- `Shared/`: the building blocks of the reading pages. `ContentBlocks` renders any Markdown page, so new content needs no new view. Change the layout here, once. `readableWidth` keeps lines short on an iPad.
 
 ## Error handling
 

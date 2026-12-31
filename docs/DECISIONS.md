@@ -4,6 +4,8 @@ Entries date from 2026-12-28 and are open to change. Max asked for the region ma
 
 ## 1. Native SwiftUI, iOS 17 or later
 
+**Extended by decision 22**, which adds the iPad.
+
 **Why:** the app is iPhone only, and SwiftUI covers lists and paging without dependencies.
 **Trade-off:** no Android version without a rewrite, and older iPhones are excluded.
 
@@ -129,3 +131,9 @@ Entries date from 2026-12-28 and are open to change. Max asked for the region ma
 **Endemic is stated, not worked out:** `endemicTo` is a separate field that needs a source. The app covers few places, so a species recorded in only one of them is often not endemic.
 **Wider area:** a specific place also lists species recorded only for its region, in a separate section, so that it does not claim more than the source.
 **Trade-off:** every species takes up to two more taps to reach by place, which pays off only once there are more places.
+
+## 22. One app for iPhone and iPad
+
+**Why:** Max wants to run it on both. The same screens are used: on an iPad, text and buttons have a maximum width and maps a fixed height, and the app rotates.
+**Trade-off:** simple to maintain, but it does not use the extra space, for example with a sidebar.
+**Signing team kept out of the repository:** each developer sets it in `Config/Local.xcconfig`, so the project works for anyone. It is one more setup step.

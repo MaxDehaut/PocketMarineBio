@@ -44,6 +44,7 @@ struct WelcomeView: View {
             outlinedButton("Choose a species", action: onChooseSpecies)
             outlinedButton("Choose a region", action: onChooseRegion)
         }
+        .frame(maxWidth: 480, alignment: .leading) // Keeps the buttons from stretching across an iPad.
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(.horizontal, 28)
         .padding(.top, 40)
