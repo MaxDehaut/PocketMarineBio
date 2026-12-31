@@ -22,9 +22,8 @@ One file, next to `Taxa.json`, with one entry per species:
 | `places` | Ids of regions and specific places from `Places.json` |
 | `endemicTo` | Optional. The id of the only place where the species is found |
 | `pages` | The title and file of each page, in display order |
-| `images` | The file and credit of each image. The credit is not shown in the app |
 
-File paths are relative to the species folder. Every file in the folder except `classification.md` must be linked here, and every folder must have an entry.
+File paths are relative to the species folder. Every page in the folder except `classification.md` must be linked here, and every folder must have an entry. Images are named only in the Markdown: record who made them in the review sheet.
 
 ### Markdown
 
@@ -35,7 +34,7 @@ Pages support this subset. The page title comes from `species.json`, so do not r
 | `- **Label:** value` | A fact. Every item in the list must follow this pattern |
 | `- item` | An ordinary list |
 | `## Heading` | A heading within the page |
-| `![Description](images/file.png)` | An image, on a line of its own. VoiceOver reads the description. For a species, list the image in `species.json` too |
+| `![Description](images/file.png)` | An image, on a line of its own. VoiceOver reads the description. |
 | `*italics*`, `**bold**`, `[text](url)` | Styles within the text. Put scientific names in italics |
 
 Separate paragraphs with an empty line. Images should be at least 1,000 pixels on the long side, with a known licence.

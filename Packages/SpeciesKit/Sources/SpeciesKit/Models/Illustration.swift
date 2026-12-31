@@ -6,7 +6,7 @@ public struct Illustration: Codable, Hashable, Sendable {
     public let file: String
     /// Read aloud by VoiceOver.
     public let description: String
-    /// Nil for a picture on a page about a group: its origin is recorded in the review sheet.
+    /// Set for the main picture of a group. Nil for a picture on a page: its origin is recorded in the review sheet.
     public let credit: String?
 
     /// Nil if the file is missing.

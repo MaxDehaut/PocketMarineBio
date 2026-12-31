@@ -37,12 +37,6 @@
         "title": "Conservation",
         "file": "conservation.md"
       }
-    ],
-    "images": [
-      {
-        "file": "images/octopus.png",
-        "credit": "Illustration by Max Dehaut"
-      }
     ]
   },
   {
@@ -59,12 +53,6 @@
       {
         "title": "Overview",
         "file": "overview.md"
-      }
-    ],
-    "images": [
-      {
-        "file": "images/Blue-Ringed-Octopus.png",
-        "credit": "Photograph by Max Dehaut"
       }
     ]
   },
@@ -99,12 +87,6 @@
       {
         "title": "Habitat",
         "file": "habitat.md"
-      }
-    ],
-    "images": [
-      {
-        "file": "images/chromodoris-annae.jpg",
-        "credit": "Photograph by Max Dehaut"
       }
     ]
   }

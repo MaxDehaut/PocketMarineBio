@@ -10,7 +10,7 @@ Places.json + Taxa.json + species.json + Taxonomy/ ──▶ SpeciesKit (model, 
 Resources/
 ├── Places.json              every continent, region and specific place, and its parent
 ├── Taxa.json                every group: details, and its parent
-├── species.json             every species: details, page order, and links to its files
+├── species.json             every species: details, and links to its pages in order
 └── Taxonomy/                one folder per group, from kingdom to genus
     └── animalia/
         └── mollusca/

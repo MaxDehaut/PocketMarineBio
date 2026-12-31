@@ -27,7 +27,7 @@ public struct Taxon: Decodable, Identifiable, Hashable, Sendable {
     }
 
     func loadingPages(from root: URL, path: String) throws -> Taxon {
-        let folder = PageFolder(root: root, path: path, images: nil)
+        let folder = PageFolder(root: root, path: path)
         var taxon = self
         taxon.pages = try folder.pages(pageLinks ?? [])
         return taxon
