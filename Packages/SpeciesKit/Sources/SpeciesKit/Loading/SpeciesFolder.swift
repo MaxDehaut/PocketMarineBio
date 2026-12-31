@@ -4,11 +4,6 @@ import Foundation
 struct SpeciesManifest: Decodable {
     static let fileName = "species.json"
 
-    struct ClassificationLink: Decodable {
-        let genus: String
-        let file: String
-    }
-
     struct PageLink: Decodable {
         let title: String
         let file: String
@@ -27,22 +22,31 @@ struct SpeciesManifest: Decodable {
     let reviewStatus: ReviewStatus
     let places: [String]
     let endemicTo: String?
-    let classification: ClassificationLink
     let pages: [PageLink]
     let images: [ImageLink]
 
+    /// The first word of the scientific name.
+    var genusName: String {
+        String(scientificName.prefix { $0 != " " })
+    }
+
     /// Every file the manifest links to, relative to the species folder.
     var linkedFiles: [String] {
-        [classification.file] + pages.map(\.file) + images.map(\.file)
+        pages.map(\.file) + images.map(\.file)
     }
 }
 
 /// The folder of a species, inside that of its genus. It holds the Markdown pages and images.
 struct SpeciesFolder {
+    /// Optional facts about the species itself, such as the meaning of its name. Found by name, so not listed in species.json.
+    static let classificationFile = "classification.md"
+
     /// The Resources folder.
     let root: URL
     /// Path from the Resources folder.
     let path: String
+    /// Id of the genus in Taxa.json.
+    let genus: String
     let manifest: SpeciesManifest
 
     var id: String { manifest.id }
@@ -52,13 +56,14 @@ struct SpeciesFolder {
     static func all(in root: URL, taxa: [Taxon]) throws -> [SpeciesFolder] {
         try SpeciesCatalogue.decode([SpeciesManifest].self, from: root.appending(path: SpeciesManifest.fileName))
             .map { manifest in
-                let genus = manifest.classification.genus
-                guard taxa.contains(where: { $0.id == genus }) else {
+                guard let genus = taxa.first(where: { $0.rank == .genus && $0.name == manifest.genusName })?.id else {
                     throw SpeciesCatalogue.LoadError.invalidFile(
-                        name: SpeciesManifest.fileName, reason: "\(manifest.id) has an unknown genus, \(genus)"
+                        name: SpeciesManifest.fileName, reason: "\(manifest.id) has an unknown genus, \(manifest.genusName)"
                     )
                 }
-                return SpeciesFolder(root: root, path: "\(taxa.folderPath(of: genus))/\(manifest.id)", manifest: manifest)
+                return SpeciesFolder(
+                    root: root, path: "\(taxa.folderPath(of: genus))/\(manifest.id)", genus: genus, manifest: manifest
+                )
             }
     }
 
@@ -66,9 +71,10 @@ struct SpeciesFolder {
         let pages = try manifest.pages.map { link in
             Page(id: link.file, title: link.title, blocks: try blocks(in: link.file, images: manifest.images))
         }
+        let hasClassificationFile = FileManager.default.fileExists(atPath: url.appending(path: Self.classificationFile).path)
         let classification = Classification(
-            genus: manifest.classification.genus,
-            blocks: try blocks(in: manifest.classification.file, images: manifest.images)
+            genus: genus,
+            blocks: hasClassificationFile ? try blocks(in: Self.classificationFile, images: manifest.images) : []
         )
         return Species(
             id: id,

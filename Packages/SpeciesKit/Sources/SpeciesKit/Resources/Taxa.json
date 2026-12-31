@@ -70,10 +70,22 @@
       "An octopus looks nothing like a snail, yet both share the same basic body plan: unsegmented, with a mantle, a radula and a muscular foot."
     ],
     "facts": [
-      { "label": "Mantle", "value": "A fold of body wall around a cavity used for breathing. In octopuses it is muscular and also powers jet propulsion." },
-      { "label": "Foot", "value": "A muscular foot for crawling in snails. In cephalopods it has become the arms and the siphon." },
-      { "label": "Radula", "value": "A rasping, tongue-like ribbon of chitin used for feeding. Octopuses have one as well as a beak." },
-      { "label": "Shell", "value": "External in most molluscs. In cephalopods it ranges from the full outer shell of the nautilus, through the internal shell of cuttlefish, to a tiny remnant or nothing in octopuses." }
+      {
+        "label": "Mantle",
+        "value": "A fold of body wall around a cavity used for breathing. In octopuses it is muscular and also powers jet propulsion."
+      },
+      {
+        "label": "Foot",
+        "value": "A muscular foot for crawling in snails. In cephalopods it has become the arms and the siphon."
+      },
+      {
+        "label": "Radula",
+        "value": "A rasping, tongue-like ribbon of chitin used for feeding. Octopuses have one as well as a beak."
+      },
+      {
+        "label": "Shell",
+        "value": "External in most molluscs. In cephalopods it ranges from the full outer shell of the nautilus, through the internal shell of cuttlefish, to a tiny remnant or nothing in octopuses."
+      }
     ]
   },
   {
@@ -92,16 +104,46 @@
       "About 800 living species are known. Most have left the slow, seabed life of other molluscs to become active predators."
     ],
     "facts": [
-      { "label": "Body plan", "value": "The same on both sides, with a distinct head joined directly to the arms." },
-      { "label": "Arms and tentacles", "value": "Limbs around the mouth, derived from the molluscan foot." },
-      { "label": "Siphon", "value": "Also called the hyponome or funnel. It expels water for jet propulsion." },
-      { "label": "Brain", "value": "Large, and protected by a case of cartilage." },
-      { "label": "Eyes", "value": "Camera-like in octopuses, squid and cuttlefish, with a retina that is not inverted as ours is. The nautilus has a simpler pinhole eye." },
-      { "label": "Circulation", "value": "Closed, with blood kept in vessels and fine capillaries, unlike other molluscs. Octopuses, squid and cuttlefish have three hearts." },
-      { "label": "Skin and ink", "value": "Most can change colour with nerve-controlled pigment cells, and release ink in defence." },
-      { "label": "Octopuses", "value": "Eight arms and no tentacles." },
-      { "label": "Squid and cuttlefish", "value": "Eight arms and two feeding tentacles." },
-      { "label": "Nautiluses", "value": "About 90 tentacles without suckers, and a coiled outer shell." }
+      {
+        "label": "Body plan",
+        "value": "The same on both sides, with a distinct head joined directly to the arms."
+      },
+      {
+        "label": "Arms and tentacles",
+        "value": "Limbs around the mouth, derived from the molluscan foot."
+      },
+      {
+        "label": "Siphon",
+        "value": "Also called the hyponome or funnel. It expels water for jet propulsion."
+      },
+      {
+        "label": "Brain",
+        "value": "Large, and protected by a case of cartilage."
+      },
+      {
+        "label": "Eyes",
+        "value": "Camera-like in octopuses, squid and cuttlefish, with a retina that is not inverted as ours is. The nautilus has a simpler pinhole eye."
+      },
+      {
+        "label": "Circulation",
+        "value": "Closed, with blood kept in vessels and fine capillaries, unlike other molluscs. Octopuses, squid and cuttlefish have three hearts."
+      },
+      {
+        "label": "Skin and ink",
+        "value": "Most can change colour with nerve-controlled pigment cells, and release ink in defence."
+      },
+      {
+        "label": "Octopuses",
+        "value": "Eight arms and no tentacles."
+      },
+      {
+        "label": "Squid and cuttlefish",
+        "value": "Eight arms and two feeding tentacles."
+      },
+      {
+        "label": "Nautiluses",
+        "value": "About 90 tentacles without suckers, and a coiled outer shell."
+      }
     ]
   },
   {
@@ -140,9 +182,18 @@
       "Octopuses show how far the mollusc body plan can stretch: from slow, shelled ancestors to agile predators that learn, solve problems and hide in plain sight."
     ],
     "facts": [
-      { "label": "Body", "value": "Almost entirely soft, so it can squeeze through small gaps." },
-      { "label": "Arms", "value": "Eight, arranged around the mouth and lined with suckers." },
-      { "label": "Plural", "value": "Octopuses in standard English. Octopodes follows the Greek, and Octopoda is the scientific name of the order." }
+      {
+        "label": "Body",
+        "value": "Almost entirely soft, so it can squeeze through small gaps."
+      },
+      {
+        "label": "Arms",
+        "value": "Eight, arranged around the mouth and lined with suckers."
+      },
+      {
+        "label": "Plural",
+        "value": "Octopuses in standard English. Octopodes follows the Greek, and Octopoda is the scientific name of the order."
+      }
     ]
   },
   {
@@ -164,8 +215,40 @@
     "reviewStatus": "draft",
     "paragraphs": [],
     "facts": [
-      { "label": "Name", "value": "From the Ancient Greek okto, eight, and pous, foot." },
-      { "label": "Described by", "value": "Georges Cuvier, 1797" }
+      {
+        "label": "Name",
+        "value": "From the Ancient Greek okto, eight, and pous, foot."
+      },
+      {
+        "label": "Described by",
+        "value": "Georges Cuvier, 1797"
+      }
+    ]
+  },
+  {
+    "id": "hapalochlaena",
+    "rank": "genus",
+    "name": "Hapalochlaena",
+    "parent": "octopodidae",
+    "summary": "Small, venomous octopuses native to the Indo-Pacific, known for their iridescent blue warning rings.",
+    "reviewStatus": "draft",
+    "illustration": {
+      "file": "Taxonomy/animalia/mollusca/cephalopoda/coleoidea/octopodiformes/octopoda/octopodidae/hapalochlaena/hapalochlaena-lunulata/images/Blue-Ringed-Octopus.png",
+      "description": "A pale octopus on a reef, covered in dark spots ringed with bright blue",
+      "credit": "Photograph by Max Dehaut"
+    },
+    "paragraphs": [
+      "The genus Hapalochlaena includes tiny, cryptic octopuses native to shallow reefs and intertidal rock pools across the tropical Indo-Pacific."
+    ],
+    "facts": [
+      {
+        "label": "Venom",
+        "value": "Carries tetrodotoxin (TTX) in its salivary glands; bacteria may produce it."
+      },
+      {
+        "label": "Defence",
+        "value": "Displays 50–60 iridescent electric-blue rings when agitated (aposematism)."
+      }
     ]
   }
 ]

@@ -5,19 +5,44 @@
     "scientificName": "Octopus vulgaris",
     "summary": "A solitary, short-lived cephalopod that changes colour and texture to blend into its surroundings.",
     "reviewStatus": "draft",
-    "places": ["mediterranean"],
-    "classification": { "genus": "octopus", "file": "classification.md" },
+    "places": [
+      "mediterranean"
+    ],
     "pages": [
-      { "title": "Overview", "file": "overview.md" },
-      { "title": "Identification", "file": "identification.md" },
-      { "title": "Biology", "file": "biology.md" },
-      { "title": "Behaviour", "file": "behaviour.md" },
-      { "title": "Habitat", "file": "habitat.md" },
-      { "title": "Diver encounters", "file": "encounters.md" },
-      { "title": "Conservation", "file": "conservation.md" }
+      {
+        "title": "Overview",
+        "file": "overview.md"
+      },
+      {
+        "title": "Identification",
+        "file": "identification.md"
+      },
+      {
+        "title": "Biology",
+        "file": "biology.md"
+      },
+      {
+        "title": "Behaviour",
+        "file": "behaviour.md"
+      },
+      {
+        "title": "Habitat",
+        "file": "habitat.md"
+      },
+      {
+        "title": "Diver encounters",
+        "file": "encounters.md"
+      },
+      {
+        "title": "Conservation",
+        "file": "conservation.md"
+      }
     ],
     "images": [
-      { "file": "images/octopus.png", "credit": "Illustration by Max Dehaut" }
+      {
+        "file": "images/octopus.png",
+        "credit": "Illustration by Max Dehaut"
+      }
     ]
   },
   {
@@ -26,17 +51,87 @@
     "scientificName": "Octopus cyanea",
     "summary": "A large reef octopus that hunts by day and changes its appearance constantly.",
     "reviewStatus": "draft",
-    "places": ["north-sulawesi", "lembeh-strait"],
-    "classification": { "genus": "octopus", "file": "classification.md" },
+    "places": [
+      "north-sulawesi",
+      "lembeh-strait"
+    ],
     "pages": [
-      { "title": "Overview", "file": "overview.md" },
-      { "title": "Identification", "file": "identification.md" },
-      { "title": "Biology", "file": "biology.md" },
-      { "title": "Behaviour", "file": "behaviour.md" },
-      { "title": "Habitat", "file": "habitat.md" },
-      { "title": "Diver encounters", "file": "encounters.md" },
-      { "title": "Conservation", "file": "conservation.md" }
+      {
+        "title": "Overview",
+        "file": "overview.md"
+      },
+      {
+        "title": "Identification",
+        "file": "identification.md"
+      },
+      {
+        "title": "Biology",
+        "file": "biology.md"
+      },
+      {
+        "title": "Behaviour",
+        "file": "behaviour.md"
+      },
+      {
+        "title": "Habitat",
+        "file": "habitat.md"
+      },
+      {
+        "title": "Diver encounters",
+        "file": "encounters.md"
+      },
+      {
+        "title": "Conservation",
+        "file": "conservation.md"
+      }
     ],
     "images": []
+  },
+  {
+    "id": "hapalochlaena-lunulata",
+    "commonName": "Greater blue-ringed octopus",
+    "scientificName": "Hapalochlaena lunulata",
+    "summary": "A tiny, highly venomous Indo-Pacific octopus that flashes iridescent blue rings as a warning display.",
+    "reviewStatus": "draft",
+    "places": [
+      "north-sulawesi",
+      "lembeh-strait"
+    ],
+    "pages": [
+      {
+        "title": "Overview",
+        "file": "overview.md"
+      },
+      {
+        "title": "Identification",
+        "file": "identification.md"
+      },
+      {
+        "title": "Biology",
+        "file": "biology.md"
+      },
+      {
+        "title": "Behaviour",
+        "file": "behaviour.md"
+      },
+      {
+        "title": "Habitat",
+        "file": "habitat.md"
+      },
+      {
+        "title": "Diver encounters",
+        "file": "encounters.md"
+      },
+      {
+        "title": "Conservation",
+        "file": "conservation.md"
+      }
+    ],
+    "images": [
+      {
+        "file": "images/Blue-Ringed-Octopus.png",
+        "credit": "Photograph by Max Dehaut"
+      }
+    ]
   }
 ]

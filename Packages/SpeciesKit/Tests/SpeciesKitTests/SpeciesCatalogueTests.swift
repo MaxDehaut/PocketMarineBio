@@ -37,6 +37,9 @@ import Testing
         #expect(lineage.last?.name == species.scientificName.split(separator: " ").first.map(String.init))
 
         #expect(species.pages.first?.id == "overview.md", "the overview page is required and comes first")
+        let references = species.pages.first?.blocks.drop { $0 != .heading("References") } ?? []
+        let register = "marinespecies.org/aphia.php?p=taxlist&tName=" + species.scientificName.replacingOccurrences(of: " ", with: "%20")
+        #expect(references.contains { if case .list(let items) = $0 { items.contains { $0.contains(register) } } else { false } }, "the overview needs a References section that links to the species in WoRMS")
         #expect(Set(species.pages.map(\.id)).count == species.pages.count, "pages must be unique")
         for page in species.pages {
             #expect(!page.title.isEmpty && !page.blocks.isEmpty, "\(page.id) needs a title and text")
@@ -61,7 +64,8 @@ import Testing
             .map { "Taxonomy/\($0)" }
 
         #expect(Set(linked).subtracting(files).sorted() == [], "linked but missing")
-        #expect(Set(files).subtracting(linked).sorted() == [], "not linked, or in the wrong folder")
+        let optional = folders.map { "\($0.path)/\(SpeciesFolder.classificationFile)" }
+        #expect(Set(files).subtracting(linked).subtracting(optional).sorted() == [], "not linked, or in the wrong folder")
     }
 
     @Test func taxaAreValid() throws {
@@ -100,7 +104,6 @@ import Testing
         defer { try? FileManager.default.removeItem(at: root) }
         let manifest = """
         [{ "id": "a-b", "commonName": "A", "scientificName": "A b", "summary": "", "reviewStatus": "draft", "places": [],
-           "classification": { "genus": "a", "file": "overview.md" },
            "pages": [{ "title": "Overview", "file": "overview.md" }], "images": [] }]
         """
         try Data(manifest.utf8).write(to: root.appending(path: SpeciesManifest.fileName))

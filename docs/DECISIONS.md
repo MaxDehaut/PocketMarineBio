@@ -137,3 +137,8 @@ Entries date from 2026-12-28 and are open to change. Max asked for the region ma
 **Why:** Max wants to run it on both. The same screens are used: on an iPad, text and buttons have a maximum width and maps a fixed height, and the app rotates.
 **Trade-off:** simple to maintain, but it does not use the extra space, for example with a sidebar.
 **Signing team kept out of the repository:** each developer sets it in `Config/Local.xcconfig`, so the project works for anyone. It is one more setup step.
+
+## 23. Genus taken from the scientific name
+
+**Why:** Max asked to remove `classification` from `species.json`. It repeated what is known elsewhere: the genus is the first word of the scientific name, and the file always had the same name.
+**Trade-off:** a species must use the genus name exactly as in `Taxa.json`. `classification.md` is now optional, so the tests no longer notice if it is missing.
