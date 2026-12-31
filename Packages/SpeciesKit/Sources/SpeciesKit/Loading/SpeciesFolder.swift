@@ -13,16 +13,10 @@ struct SpeciesManifest: Decodable {
     let places: [String]
     let endemicTo: String?
     let pages: [PageLink]
-    let images: [ImageLink]
 
     /// The first word of the scientific name.
     var genusName: String {
         String(scientificName.prefix { $0 != " " })
-    }
-
-    /// Every file the manifest links to, relative to the species folder.
-    var linkedFiles: [String] {
-        pages.map(\.file) + images.map(\.file)
     }
 }
 
@@ -58,7 +52,7 @@ struct SpeciesFolder {
     }
 
     func load() throws -> Species {
-        let folder = PageFolder(root: root, path: path, images: manifest.images)
+        let folder = PageFolder(root: root, path: path)
         let pages = try folder.pages(manifest.pages)
         let hasClassificationFile = FileManager.default.fileExists(atPath: url.appending(path: Self.classificationFile).path)
         let classification = Classification(

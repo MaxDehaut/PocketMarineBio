@@ -46,18 +46,20 @@ import Testing
         }
         for illustration in species.illustrations {
             #expect(illustration.url != nil, "\(illustration.file) is missing")
-            #expect(!illustration.description.isEmpty && illustration.credit?.isEmpty == false, "\(illustration.file) needs a description and credit")
+            #expect(!illustration.description.isEmpty, "\(illustration.file) needs a description")
         }
     }
 
     /// Catches a file that is missing, never linked, or in a folder that does not match the taxonomy.
     @Test func everyFileIsLinkedAndInPlace() throws {
         let resources = try #require(Bundle.module.resourceURL)
-        let taxa = try SpeciesCatalogue.load().taxa
+        let catalogue = try SpeciesCatalogue.load()
+        let taxa = catalogue.taxa
         let folders = try SpeciesFolder.all(in: resources, taxa: taxa)
         #expect(Set(folders.map(\.id)).count == folders.count, "species must be listed once")
 
-        let linked = folders.flatMap { folder in folder.manifest.linkedFiles.map { "\(folder.path)/\($0)" } }
+        let linked = folders.flatMap { folder in folder.manifest.pages.map { "\(folder.path)/\($0.file)" } }
+            + catalogue.species.flatMap(\.illustrations).map(\.file)
             + taxa.compactMap(\.illustration?.file)
             + taxa.flatMap { taxon in taxon.pages.map { "\(taxa.folderPath(of: taxon.id))/\($0.id)" } }
             + taxa.flatMap(\.pages).flatMap(\.blocks.illustrations).map(\.file)
@@ -109,16 +111,15 @@ import Testing
         #expect(error?.localizedDescription.contains(file.lastPathComponent) == true)
     }
 
-    @Test func reportsAnImageMissingFromTheManifest() throws {
+    @Test func reportsAMissingPage() throws {
         let root = FileManager.default.temporaryDirectory.appending(path: UUID().uuidString)
         try FileManager.default.createDirectory(at: root.appending(path: "Taxonomy/a/a-b"), withIntermediateDirectories: true)
         defer { try? FileManager.default.removeItem(at: root) }
         let manifest = """
         [{ "id": "a-b", "commonName": "A", "scientificName": "A b", "summary": "", "reviewStatus": "draft", "places": [],
-           "pages": [{ "title": "Overview", "file": "overview.md" }], "images": [] }]
+           "pages": [{ "title": "Overview", "file": "overview.md" }] }]
         """
         try Data(manifest.utf8).write(to: root.appending(path: SpeciesManifest.fileName))
-        try Data("![A](images/a.png)".utf8).write(to: root.appending(path: "Taxonomy/a/a-b/overview.md"))
 
         let genus = Taxon(
             id: "a", rank: .genus, name: "A", parent: nil, summary: "", reviewStatus: .draft,
@@ -126,7 +127,7 @@ import Testing
         )
         let folder = try #require(try SpeciesFolder.all(in: root, taxa: [genus]).first)
         let error = #expect(throws: SpeciesCatalogue.LoadError.self) { try folder.load() }
-        #expect(error?.localizedDescription.contains("images/a.png") == true)
+        #expect(error?.localizedDescription.contains("Taxonomy/a/a-b/overview.md") == true)
         #expect(throws: SpeciesCatalogue.LoadError.self, "an unknown genus is reported") {
             try SpeciesFolder.all(in: root, taxa: [])
         }
