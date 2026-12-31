@@ -167,3 +167,13 @@ Entries date from 2026-12-28 and are open to change. Max asked for the region ma
 
 **Why:** Max tried having them in the taxonomy tree, under their group, and preferred to open them from the info button. The tree then shows only groups and species.
 **Trade-off:** the pages take one more tap and are less visible, as noted in decision 26.
+
+## 29. Pictures of group pages named only in the Markdown
+
+**Why:** Max asked to remove the image list from `Taxa.json`. It repeated what the Markdown already says. A group's own `illustration` stays there, because no Markdown file names it.
+**Trade-off:** the credit of these pictures is no longer in the data, only in the review sheet. It was not shown in the app. Tests still fail if a picture is missing, unused or has no description. Species keep their list in `species.json`, so the two now differ.
+
+## 30. Octopus pages moved to the family
+
+**Why:** Max moved Intelligence and Male or female? from the genus *Octopus* to the family Octopodidae. They now also open from the greater blue-ringed octopus.
+**Trade-off:** more species share the pages, but most findings come from a few *Octopus* species, so the text has to name them and be more cautious.

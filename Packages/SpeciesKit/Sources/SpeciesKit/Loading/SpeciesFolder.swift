@@ -58,7 +58,7 @@ struct SpeciesFolder {
     }
 
     func load() throws -> Species {
-        let folder = PageFolder(root: root, path: path, images: manifest.images, manifestName: SpeciesManifest.fileName)
+        let folder = PageFolder(root: root, path: path, images: manifest.images)
         let pages = try folder.pages(manifest.pages)
         let hasClassificationFile = FileManager.default.fileExists(atPath: url.appending(path: Self.classificationFile).path)
         let classification = Classification(
@@ -75,9 +75,7 @@ struct SpeciesFolder {
             endemicTo: manifest.endemicTo,
             classification: classification,
             pages: pages,
-            illustrations: (pages.flatMap(\.blocks) + classification.blocks).compactMap {
-                if case let .illustration(illustration) = $0 { illustration } else { nil }
-            }
+            illustrations: (pages.flatMap(\.blocks) + classification.blocks).illustrations
         )
     }
 }

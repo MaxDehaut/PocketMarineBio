@@ -18,3 +18,9 @@ public enum ReviewStatus: String, Codable, Sendable {
     case draft
     case reviewed
 }
+
+extension [ContentBlock] {
+    var illustrations: [Illustration] {
+        compactMap { if case let .illustration(illustration) = $0 { illustration } else { nil } }
+    }
+}

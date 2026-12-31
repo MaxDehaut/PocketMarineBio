@@ -1,6 +1,6 @@
-# Review sheet: genus Octopus pages
+# Review sheet: Octopodidae pages
 
-Written by Claude on 2026-12-31 from the cited sources. The content stays `draft` until a person signs it off.
+Written by Claude on 2026-12-31 from the cited sources, for the genus *Octopus*. Max moved both pages to the family Octopodidae on the same day, and Claude reworded them to fit. The content stays `draft` until a person signs it off.
 
 **Sources:** for the experiments, only the abstracts were read. WP = Wikipedia: Octopus, unless another page is named.
 
@@ -23,6 +23,10 @@ Written by Claude on 2026-12-31 from the cited sources. The content stays `draft
 | Intelligence | Eight giant Pacific octopuses told two people apart | Anderson et al. 2010 |
 | Intelligence | Complex learning evolved separately from vertebrates | Turchetti-Maia et al. 2026 |
 | Male or female? | Third right arm, spoon-shaped tip without suckers | WP; Weertman and Scheel 2024 |
+| Male or female? | Third right arm in some species of the family, third left in others; size of the tip varies | FAO 2002, identification key ("ventrolateral" is the third arm) |
+| Male or female? | Shape of the tip varies between species | WP: Hectocotylus |
+| Male or female? | *Hapalochlaena lunulata* carries her eggs under her arms; bite can kill | [Its own sheet](hapalochlaena-lunulata.md) |
+| Intelligence | *Amphioctopus* is in Octopodidae, *Enteroctopus* in Enteroctopodidae | WoRMS |
 | Male or female? | Groove along the arm | Weertman and Scheel 2024 |
 | Male or female? | Female has suckers to the tip | Weertman and Scheel 2024, for *O. rubescens* |
 | Male or female? | Arm held closer to the body | Weertman and Scheel 2024 |
@@ -33,7 +37,9 @@ Written by Claude on 2026-12-31 from the cited sources. The content stays `draft
 ## Points for the reviewer
 
 - **Few species:** most findings come from the common octopus, and some from the California two-spot and ruby octopuses. The pages name the species each time.
-- **Other genera:** carrying coconut shells (*Amphioctopus*) and recognising people (*Enteroctopus*) are on the Intelligence page at Max's choice. The text says that they concern other genera.
+- **Another family:** recognising people was tested in *Enteroctopus*, which is outside Octopodidae. It stays on the Intelligence page at Max's choice, and the text says so.
+- **Whole family:** no source read shows that the clues in Male or female? hold for every species. The arm position was measured in *O. rubescens*, and the enlarged suckers and size in *O. vulgaris*.
+- **Status:** the family is marked `reviewed` in `Taxa.json`, but these pages were added to it afterwards.
 - **Rewritten on 2026-12-31:** Max restructured the Intelligence page and added six drawings. Claude then corrected it against the sources. The section on meeting an octopus on a dive is no longer there.
 - **Counting arms from the front** is the usual convention. No source read states it.
 - **Dive advice** follows from the rest and from the common octopus page. No source states it as advice. How often a diver can see the arm tip is not known.
@@ -45,6 +51,9 @@ Written by Claude on 2026-12-31 from the cited sources. The content stays `draft
 
 ## Sources
 
+- [FAO (2002)](https://www.fao.org/4/y4160e/y4160e13.pdf)
+- [Wikipedia: Hectocotylus](https://en.wikipedia.org/wiki/Hectocotylus)
+- [WoRMS](https://www.marinespecies.org/)
 - [Fiorito et al. (1990)](https://doi.org/10.1016/0163-1047(90)90441-8)
 - [Fiorito and Scotto (1992)](https://doi.org/10.1126/science.256.5056.545)
 - [Boal et al. (2000)](https://doi.org/10.1037/0735-7036.114.3.246)

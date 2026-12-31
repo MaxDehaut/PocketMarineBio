@@ -16,7 +16,7 @@ Individuals differ: some approach a new object quickly and others hold back, whi
 
 ![An octopus walks on stiffened arms while carrying coconut shell halves. Labels say that it assembles them into a shelter, and keeps them for later use](images/intelligence-tools.png)
 
-The best-known example comes from a close relative in another genus. The veined octopus (*Amphioctopus marginatus*) collects coconut shell halves, carries them under its body and assembles them into a shelter. It is one of the few invertebrates reported to use tools.
+The best-known example is the veined octopus (*Amphioctopus marginatus*). It collects coconut shell halves, carries them under its body and assembles them into a shelter. It is one of the few invertebrates reported to use tools.
 
 ## Short- and long-term memory
 
@@ -42,7 +42,7 @@ In a 1992 experiment, common octopuses that watched another choose between two o
 
 ![An octopus in an aquarium reaches an arm towards a diver. Labels say that it tells familiar carers and individual people apart, and explores by touch](images/intelligence-interaction.png)
 
-This was tested in another genus, with eight giant Pacific octopuses (*Enteroctopus dofleini*). One person always fed them, and another touched them with a bristly stick. After two weeks, the octopuses reacted differently to each person.
+This was tested with eight giant Pacific octopuses (*Enteroctopus dofleini*), which belong to another family. One person always fed them, and another touched them with a bristly stick. After two weeks, the octopuses reacted differently to each person.
 
 ## Why it matters
 

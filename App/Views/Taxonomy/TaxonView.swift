@@ -23,8 +23,8 @@ struct TaxonView: View {
             if taxon.reviewStatus == .draft {
                 Label("Draft content, not yet reviewed", systemImage: "pencil").foregroundStyle(.secondary)
             }
-            if let illustration = taxon.illustration {
-                Text(illustration.credit).font(.footnote).foregroundStyle(.secondary)
+            if let credit = taxon.illustration?.credit {
+                Text(credit).font(.footnote).foregroundStyle(.secondary)
             }
         }
         .navigationTitle(taxon.rank.title)

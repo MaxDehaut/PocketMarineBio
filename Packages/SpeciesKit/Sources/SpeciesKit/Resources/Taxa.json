@@ -204,7 +204,17 @@
     "summary": "The family with most known octopuses, about 175 species. They live mainly on the seabed.",
     "reviewStatus": "reviewed",
     "paragraphs": [],
-    "facts": []
+    "facts": [],
+    "pages": [
+      {
+        "title": "Intelligence",
+        "file": "intelligence.md"
+      },
+      {
+        "title": "Male or female?",
+        "file": "male-or-female.md"
+      }
+    ]
   },
   {
     "id": "octopus",
@@ -222,42 +232,6 @@
       {
         "label": "Described by",
         "value": "Georges Cuvier, 1797"
-      }
-    ],
-    "pages": [
-      {
-        "title": "Intelligence",
-        "file": "intelligence.md"
-      },
-      {
-        "title": "Male or female?",
-        "file": "male-or-female.md"
-      }
-    ],
-    "images": [
-      {
-        "file": "images/intelligence-problemsolving.png",
-        "credit": "Illustration by Max Dehaut"
-      },
-      {
-        "file": "images/intelligence-tools.png",
-        "credit": "Illustration by Max Dehaut"
-      },
-      {
-        "file": "images/intelligence-memory.png",
-        "credit": "Illustration by Max Dehaut"
-      },
-      {
-        "file": "images/intelligence-navigation.png",
-        "credit": "Illustration by Max Dehaut"
-      },
-      {
-        "file": "images/intelligence-observation.png",
-        "credit": "Illustration by Max Dehaut"
-      },
-      {
-        "file": "images/intelligence-interaction.png",
-        "credit": "Illustration by Max Dehaut"
       }
     ]
   },
