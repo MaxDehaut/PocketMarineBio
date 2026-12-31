@@ -1,6 +1,6 @@
 # Review sheet: Octopodidae pages
 
-Written by Claude on 2026-12-31 from the cited sources, for the genus *Octopus*. Max moved both pages to the family Octopodidae on the same day, and Claude reworded them to fit. The content stays `draft` until a person signs it off.
+Written by Claude on 2026-12-31 from the cited sources, for the genus *Octopus*. Max moved both pages to the family Octopodidae on the same day, and Claude reworded them to fit. Its status is under "Points for the reviewer".
 
 **Sources:** for the experiments, only the abstracts were read. WP = Wikipedia: Octopus, unless another page is named.
 
