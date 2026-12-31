@@ -7,10 +7,6 @@ import Testing
     /// Empty if the content cannot be loaded, which `loadsBundledSpecies` reports.
     static let speciesIDs = (try? SpeciesCatalogue.load().species.map(\.id)) ?? []
 
-    private func speciesRoot() throws -> URL {
-        try #require(Bundle.module.url(forResource: "Species", withExtension: nil))
-    }
-
     @Test func loadsBundledSpecies() throws {
         #expect(try SpeciesCatalogue.load().species.contains { $0.id == "octopus-vulgaris" })
     }
@@ -42,23 +38,21 @@ import Testing
         }
     }
 
-    /// Catches a file that was added but never linked, or linked but never added.
-    @Test(arguments: speciesIDs)
-    func manifestLinksEveryFile(id: String) throws {
-        let folder = try #require(try SpeciesFolder.all(in: speciesRoot()).first { $0.id == id })
-        let paths = try FileManager.default.subpathsOfDirectory(atPath: folder.url.path)
-        let files = paths.filter { !$0.hasSuffix(".DS_Store") && $0.contains(".") }
+    /// Catches a file that is missing, never linked, or in a folder that does not match the taxonomy.
+    @Test func everyFileIsLinkedAndInPlace() throws {
+        let resources = try #require(Bundle.module.resourceURL)
+        let taxa = try SpeciesCatalogue.load().taxa
+        let folders = try SpeciesFolder.all(in: resources, taxa: taxa)
+        #expect(Set(folders.map(\.id)).count == folders.count, "species must be listed once")
 
-        #expect(folder.manifest.linkedFiles.sorted() == files.sorted())
-    }
+        let linked = folders.flatMap { folder in folder.manifest.linkedFiles.map { "\(folder.path)/\($0)" } }
+            + taxa.compactMap(\.illustration?.file)
+        let files = try FileManager.default.subpathsOfDirectory(atPath: resources.appending(path: "Taxonomy").path)
+            .filter { !$0.hasSuffix(".DS_Store") && $0.contains(".") }
+            .map { "Taxonomy/\($0)" }
 
-    /// Catches a folder that was added but never listed, or a species listed twice.
-    @Test func manifestListsEveryFolder() throws {
-        let root = try speciesRoot()
-        let folders = try FileManager.default.contentsOfDirectory(atPath: root.path)
-            .filter { !$0.hasPrefix(".") && $0 != SpeciesManifest.fileName }
-
-        #expect(try SpeciesFolder.all(in: root).map(\.id).sorted() == folders.sorted())
+        #expect(Set(linked).subtracting(files).sorted() == [], "linked but missing")
+        #expect(Set(files).subtracting(linked).sorted() == [], "not linked, or in the wrong folder")
     }
 
     @Test func regionsAreValid() throws {
@@ -76,6 +70,7 @@ import Testing
         for taxon in taxa {
             if let illustration = taxon.illustration {
                 #expect(illustration.url != nil, "\(illustration.file) is missing from Resources")
+                #expect(illustration.file.hasPrefix(taxa.folderPath(of: taxon.id) + "/"), "\(illustration.file) must be in the folder of \(taxon.id), or below it")
                 #expect(!illustration.description.isEmpty && !illustration.credit.isEmpty)
             }
             guard let parentID = taxon.parent else {
@@ -111,7 +106,7 @@ import Testing
 
     @Test func reportsAnImageMissingFromTheManifest() throws {
         let root = FileManager.default.temporaryDirectory.appending(path: UUID().uuidString)
-        try FileManager.default.createDirectory(at: root.appending(path: "a-b"), withIntermediateDirectories: true)
+        try FileManager.default.createDirectory(at: root.appending(path: "Taxonomy/a/a-b"), withIntermediateDirectories: true)
         defer { try? FileManager.default.removeItem(at: root) }
         let manifest = """
         [{ "id": "a-b", "commonName": "A", "scientificName": "A b", "summary": "", "reviewStatus": "draft", "regions": [],
@@ -119,10 +114,17 @@ import Testing
            "pages": [{ "title": "Overview", "file": "overview.md" }], "images": [] }]
         """
         try Data(manifest.utf8).write(to: root.appending(path: SpeciesManifest.fileName))
-        try Data("![A](images/a.png)".utf8).write(to: root.appending(path: "a-b/overview.md"))
+        try Data("![A](images/a.png)".utf8).write(to: root.appending(path: "Taxonomy/a/a-b/overview.md"))
 
-        let folder = try #require(try SpeciesFolder.all(in: root).first)
+        let genus = Taxon(
+            id: "a", rank: .genus, name: "A", parent: nil, summary: "", reviewStatus: .draft,
+            illustration: nil, paragraphs: [], facts: []
+        )
+        let folder = try #require(try SpeciesFolder.all(in: root, taxa: [genus]).first)
         let error = #expect(throws: SpeciesCatalogue.LoadError.self) { try folder.load() }
         #expect(error?.localizedDescription.contains("images/a.png") == true)
+        #expect(throws: SpeciesCatalogue.LoadError.self, "an unknown genus is reported") {
+            try SpeciesFolder.all(in: root, taxa: [])
+        }
     }
 }

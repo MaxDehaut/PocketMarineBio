@@ -1,7 +1,7 @@
 # Architecture
 
 ```
-Regions.json + Taxa.json + Species/ ──▶ SpeciesKit (model, loader, tests) ──▶ App (SwiftUI views)
+Regions.json + Taxa.json + species.json + Taxonomy/ ──▶ SpeciesKit (model, loader, tests) ──▶ App (SwiftUI views)
 ```
 
 ## Content
@@ -9,16 +9,23 @@ Regions.json + Taxa.json + Species/ ──▶ SpeciesKit (model, loader, tests) 
 ```
 Resources/
 ├── Regions.json
-├── Taxa.json
-├── Images/                  pictures of groups, used by Taxa.json
-└── Species/
-    ├── species.json         every species: details, page order, and links to its files
-    └── octopus-vulgaris/
-        ├── overview.md      one Markdown file per page
-        ├── …
-        ├── classification.md
-        └── images/
+├── Taxa.json                every group: details, and its parent
+├── species.json             every species: details, page order, and links to its files
+└── Taxonomy/                one folder per group, from kingdom to genus
+    └── animalia/
+        └── mollusca/
+            ├── images/      pictures of the group, used by Taxa.json
+            └── cephalopoda/
+                ├── images/
+                └── …/octopus/
+                    └── octopus-vulgaris/
+                        ├── overview.md      one Markdown file per page
+                        ├── …
+                        ├── classification.md
+                        └── images/
 ```
+
+Folders are named after the ids in `Taxa.json` and `species.json`. The loader works out where a species is from the `parent` links, so the folders must match them. See decision 18.
 
 ## SpeciesKit
 
@@ -33,7 +40,7 @@ A local Swift package with no UI code.
   - `SpeciesCatalogue.swift`: loads everything, filters species by region, and works out the lineage of a species.
   - `SpeciesFolder.swift`: reads `species.json` and the species folders it lists.
   - `MarkdownParser.swift`: splits a page into blocks.
-- Tests apply the content rules to every species folder, so new species are covered automatically. They also fail if a file is linked but missing, or present but not linked, and if a species folder is not listed.
+- Tests apply the content rules to every species folder, so new species are covered automatically. They also fail if a file is linked but missing, present but not linked, or in a folder that does not match the taxonomy.
 
 ## App
 

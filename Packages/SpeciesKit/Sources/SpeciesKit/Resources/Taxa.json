@@ -16,7 +16,7 @@
     "summary": "Soft-bodied, unsegmented invertebrates with a mantle.",
     "reviewStatus": "draft",
     "illustration": {
-      "file": "Images/molluscs.png",
+      "file": "Taxonomy/animalia/mollusca/images/molluscs.png",
       "description": "A snail, a scallop shell, a closed clam and an open clam",
       "credit": "Illustration by Max Dehaut"
     },
@@ -39,7 +39,7 @@
     "summary": "'Head-footed' marine molluscs with arms or tentacles and a siphon.",
     "reviewStatus": "draft",
     "illustration": {
-      "file": "Images/cephalopods.png",
+      "file": "Taxonomy/animalia/mollusca/cephalopoda/images/cephalopods.png",
       "description": "A nautilus, a squid and an octopus",
       "credit": "Illustration by Max Dehaut"
     },
@@ -87,7 +87,7 @@
     "summary": "Octopuses: soft-bodied, with eight suckered arms and no feeding tentacles.",
     "reviewStatus": "draft",
     "illustration": {
-      "file": "Species/octopus-vulgaris/images/octopus.png",
+      "file": "Taxonomy/animalia/mollusca/cephalopoda/coleoidea/octopodiformes/octopoda/octopodidae/octopus/octopus-vulgaris/images/octopus.png",
       "description": "An octopus with eight curling arms lined with suckers",
       "credit": "Illustration by Max Dehaut"
     },

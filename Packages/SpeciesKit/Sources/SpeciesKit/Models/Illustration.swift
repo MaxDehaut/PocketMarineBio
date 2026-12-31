@@ -2,7 +2,7 @@ import Foundation
 
 /// A bundled picture, with the text needed to describe and credit it.
 public struct Illustration: Codable, Hashable, Sendable {
-    /// Path from the Resources folder, such as "Images/molluscs.png".
+    /// Path from the Resources folder, such as "Taxonomy/animalia/mollusca/images/molluscs.png".
     public let file: String
     /// Read aloud by VoiceOver.
     public let description: String
