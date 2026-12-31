@@ -21,18 +21,18 @@ struct WelcomeView: View {
 
     private var content: some View {
         VStack(alignment: .leading, spacing: 12) {
-            Text("Pocket\nMarine Bio")
+            Text("iScuba\nSpecies")
                 .font(.system(size: titleSize, weight: .heavy, design: .rounded))
                 .lineLimit(2)
                 .minimumScaleFactor(0.4)
-                .accessibilityLabel("Pocket Marine Bio")
+                .accessibilityLabel("iScuba Species")
                 .accessibilityAddTraits(.isHeader)
-            Text("Get to know the species you meet on your dives.")
+            Text("Get to know your favorite scuba species.")
                 .font(.title3.weight(.medium))
                 .frame(maxWidth: 280, alignment: .leading)
             Spacer(minLength: 48)
-            Button(action: onChooseRegion) {
-                Text("Choose a region")
+            Button(action: onExploreTaxonomy) {
+                Text("Explore the taxonomy")
                     .font(.headline)
                     .foregroundStyle(Color(red: 0.01, green: 0.16, blue: 0.27))
                     .frame(maxWidth: .infinity)
@@ -42,7 +42,7 @@ struct WelcomeView: View {
             }
             .buttonStyle(.plain)
             outlinedButton("Choose a species", action: onChooseSpecies)
-            outlinedButton("Explore the taxonomy", action: onExploreTaxonomy)
+            outlinedButton("Choose a region", action: onChooseRegion)
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(.horizontal, 28)
