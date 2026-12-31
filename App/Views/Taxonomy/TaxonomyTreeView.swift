@@ -1,7 +1,7 @@
 import SpeciesKit
 import SwiftUI
 
-/// The tree of life as far as the app covers it. Tap a group to open or close it, or a species to read about it.
+/// The tree of life as far as the app covers it. Tap a group to open or close it, or a page or species to read it.
 struct TaxonomyTreeView: View {
     let roots: [TaxonomyNode]
     @State private var openIDs: Set<String>
@@ -40,6 +40,7 @@ struct TaxonomyTreeView: View {
     private struct Row: Identifiable {
         enum Kind {
             case group(TaxonomyNode)
+            case page(TaxonPage)
             case species(Species)
         }
 
@@ -49,6 +50,7 @@ struct TaxonomyTreeView: View {
         var id: String {
             switch kind {
             case let .group(node): "group-\(node.id)"
+            case let .page(item): "page-\(item.taxon.id)-\(item.page.id)"
             case let .species(species): "species-\(species.id)"
             }
         }
@@ -60,6 +62,7 @@ struct TaxonomyTreeView: View {
         let row = Row(kind: .group(node), depth: depth)
         guard openIDs.contains(node.id) else { return [row] }
         return [row]
+            + node.taxon.pages.map { Row(kind: .page(TaxonPage(taxon: node.taxon, page: $0)), depth: depth + 1) }
             + node.children.flatMap { rows(for: $0, depth: depth + 1) }
             + node.species.map { Row(kind: .species($0), depth: depth + 1) }
     }
@@ -67,6 +70,7 @@ struct TaxonomyTreeView: View {
     @ViewBuilder private func content(of row: Row) -> some View {
         switch row.kind {
         case let .group(node): groupRow(node)
+        case let .page(item): pageRow(item)
         case let .species(species): speciesRow(species)
         }
     }
@@ -88,11 +92,6 @@ struct TaxonomyTreeView: View {
                         Text("\(count) species").font(.caption).foregroundStyle(.secondary)
                     }
                     Spacer(minLength: 0)
-                    if let illustration = node.taxon.illustration, !dynamicTypeSize.isAccessibilitySize {
-                        IllustrationView(illustration: illustration, maxHeight: 44)
-                            .frame(maxWidth: 90, alignment: .trailing)
-                            .accessibilityHidden(true)
-                    }
                 }
                 .contentShape(Rectangle())
             }
@@ -108,6 +107,23 @@ struct TaxonomyTreeView: View {
             }
             .accessibilityLabel("About \(node.taxon.name)")
         }
+    }
+
+    private func pageRow(_ item: TaxonPage) -> some View {
+        NavigationLink(value: item) {
+            HStack(spacing: 10) {
+                Image(systemName: "doc.text").foregroundStyle(.tint).accessibilityHidden(true)
+                Text(item.page.title)
+                Spacer(minLength: 8)
+                Image(systemName: "chevron.right").foregroundStyle(.tint).accessibilityHidden(true)
+            }
+            .padding(.horizontal, 12)
+            .frame(minHeight: 44)
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .accessibilityElement(children: .combine)
+        .accessibilityHint("About \(item.taxon.name)")
     }
 
     private func speciesRow(_ species: Species) -> some View {

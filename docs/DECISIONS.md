@@ -157,3 +157,13 @@ Entries date from 2026-12-28 and are open to change. Max asked for the region ma
 
 **Why:** Max asked for pages about the genus *Octopus*, such as its intelligence and how to tell a male from a female. Any group can have them, so that a topic is written once, at the level it applies to.
 **Trade-off:** they open from the group's screen and from the end of each species' overview, so they are less visible than a species' own pages. The overview shows the pages of every group above the species, so it would become crowded if many groups had pages.
+
+## 27. No pictures in the taxonomy tree
+
+**Why:** Max asked to remove them. Only some groups have a picture, so the rows were uneven. The pictures stay on each group's own screen and on the classification page of each species.
+**Trade-off:** the tree is calmer and easier to scan, but gives no visual hint of what a group looks like.
+
+## 28. Pages of a group listed in the taxonomy tree
+
+**Why:** Max could not find the Intelligence page, and chose to have it in the tree. The pages of a group now appear under it when it is open, above its species. This softens the trade-off of decision 26.
+**Trade-off:** the tree is longer, and would become crowded if many groups had pages. The existing links, on the group's screen and at the end of each species' overview, stay.
