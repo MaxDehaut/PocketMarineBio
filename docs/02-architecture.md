@@ -18,6 +18,7 @@ Resources/
             └── cephalopoda/
                 ├── images/
                 └── …/octopus/
+                    ├── intelligence.md      a page about the genus, listed in Taxa.json
                     └── octopus-vulgaris/
                         ├── overview.md      one Markdown file per page
                         ├── …
@@ -41,6 +42,7 @@ A local Swift package with no UI code.
 - `Loading/`: the only code that knows the file layout.
   - `SpeciesCatalogue.swift`: loads everything, and works out the lineage of a species.
   - `SpeciesFolder.swift`: reads `species.json` and the species folders it lists.
+  - `PageFolder.swift`: reads the Markdown pages of a species or a group.
   - `MarkdownParser.swift`: splits a page into blocks.
 - Tests apply the content rules to every species folder, so new species are covered automatically. They also fail if a file is linked but missing, present but not linked, or in a folder that does not match the taxonomy.
 
@@ -50,7 +52,7 @@ A local Swift package with no UI code.
 - `Welcome/`: the welcome screen and its animated background, which holds still when Reduce Motion is on.
 - `Places/`: one screen, used at each level: a map, a list of the places inside, and the species found there.
 - `Species/`: the list of species, and the swipeable pages for one species.
-- `Taxonomy/`: the interactive tree of all groups, the path from kingdom to one species, and the page for one group, with links to its species.
+- `Taxonomy/`: the interactive tree of all groups, the path from kingdom to one species, and the screen for one group, with links to its own pages and its species.
 - `Shared/`: the building blocks of the reading pages. `ContentBlocks` renders any Markdown page, so new content needs no new view. Change the layout here, once. `readableWidth` keeps lines short on an iPad.
 
 ## Error handling

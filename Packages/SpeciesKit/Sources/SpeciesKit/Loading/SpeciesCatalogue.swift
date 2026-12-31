@@ -25,7 +25,8 @@ public struct SpeciesCatalogue: Sendable {
               let placesFile = Bundle.module.url(forResource: "Places", withExtension: "json"),
               let taxaFile = Bundle.module.url(forResource: "Taxa", withExtension: "json")
         else { throw LoadError.noContent }
-        let taxa = try decode([Taxon].self, from: taxaFile)
+        let listed = try decode([Taxon].self, from: taxaFile)
+        let taxa = try listed.map { try $0.loadingPages(from: resources, path: listed.folderPath(of: $0.id)) }
         return SpeciesCatalogue(
             places: try decode([Place].self, from: placesFile),
             species: try SpeciesFolder.all(in: resources, taxa: taxa).map { try $0.load() },

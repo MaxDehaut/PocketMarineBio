@@ -42,6 +42,7 @@ struct RootView: View {
             .navigationDestination(for: Taxon.self) { taxon in
                 TaxonView(taxon: taxon, species: catalogue.species(in: taxon))
             }
+            .navigationDestination(for: TaxonPage.self) { TaxonPageView(item: $0) }
         }
     }
 }

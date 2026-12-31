@@ -152,3 +152,8 @@ Entries date from 2026-12-28 and are open to change. Max asked for the region ma
 
 **Why:** Max chose one long overview with a heading per topic, instead of seven pages.
 **Trade-off:** everything is in one place, but it is harder to compare with the common octopus, which has a page per topic. First aid is further down a long page, so the risk is also stated at the top.
+
+## 26. Groups can have their own pages
+
+**Why:** Max asked for pages about the genus *Octopus*, such as its intelligence and how to tell a male from a female. Any group can have them, so that a topic is written once, at the level it applies to.
+**Trade-off:** they open from the group's screen and from the end of each species' overview, so they are less visible than a species' own pages. The overview shows the pages of every group above the species, so it would become crowded if many groups had pages.

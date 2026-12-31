@@ -4,16 +4,6 @@ import Foundation
 struct SpeciesManifest: Decodable {
     static let fileName = "species.json"
 
-    struct PageLink: Decodable {
-        let title: String
-        let file: String
-    }
-
-    struct ImageLink: Decodable {
-        let file: String
-        let credit: String
-    }
-
     /// The name of the species folder.
     let id: String
     let commonName: String
@@ -68,13 +58,12 @@ struct SpeciesFolder {
     }
 
     func load() throws -> Species {
-        let pages = try manifest.pages.map { link in
-            Page(id: link.file, title: link.title, blocks: try blocks(in: link.file, images: manifest.images))
-        }
+        let folder = PageFolder(root: root, path: path, images: manifest.images, manifestName: SpeciesManifest.fileName)
+        let pages = try folder.pages(manifest.pages)
         let hasClassificationFile = FileManager.default.fileExists(atPath: url.appending(path: Self.classificationFile).path)
         let classification = Classification(
             genus: genus,
-            blocks: hasClassificationFile ? try blocks(in: Self.classificationFile, images: manifest.images) : []
+            blocks: hasClassificationFile ? try folder.blocks(in: Self.classificationFile) : []
         )
         return Species(
             id: id,
@@ -90,34 +79,5 @@ struct SpeciesFolder {
                 if case let .illustration(illustration) = $0 { illustration } else { nil }
             }
         )
-    }
-
-    /// Reads a Markdown file, matching each image to its credit in the manifest.
-    private func blocks(in file: String, images: [SpeciesManifest.ImageLink]) throws -> [ContentBlock] {
-        func failure(_ reason: String) -> SpeciesCatalogue.LoadError {
-            .invalidFile(name: "\(self.path)/\(file)", reason: reason)
-        }
-
-        let text: String
-        do {
-            text = try String(contentsOf: url.appending(path: file), encoding: .utf8)
-        } catch {
-            throw failure(error.localizedDescription)
-        }
-        return try MarkdownParser.parse(text).map { block in
-            switch block {
-            case let .heading(text): return .heading(text)
-            case let .paragraph(text): return .paragraph(text)
-            case let .facts(facts): return .facts(facts)
-            case let .list(items): return .list(items)
-            case let .image(description, path):
-                guard let image = images.first(where: { $0.file == path }) else {
-                    throw failure("\(path) is not listed under images in \(SpeciesManifest.fileName)")
-                }
-                return .illustration(Illustration(
-                    file: "\(self.path)/\(path)", description: description, credit: image.credit
-                ))
-            }
-        }
     }
 }
