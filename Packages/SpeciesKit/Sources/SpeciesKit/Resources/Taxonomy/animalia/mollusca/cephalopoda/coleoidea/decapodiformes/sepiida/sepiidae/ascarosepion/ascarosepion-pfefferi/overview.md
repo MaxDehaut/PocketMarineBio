@@ -1,3 +1,5 @@
+![A flamboyant cuttlefish](images/flamboyant-cuttlefish.png)
+
 - **Group:** Cephalopod mollusc
 - **Maximum length:** About 8 cm, without arms and tentacles
 - **Recorded depth:** 3 to 86 m
