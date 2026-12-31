@@ -194,17 +194,7 @@
         "label": "Plural",
         "value": "Octopuses in standard English. Octopodes follows the Greek, and Octopoda is the scientific name of the order."
       }
-    ]
-  },
-  {
-    "id": "octopodidae",
-    "rank": "family",
-    "name": "Octopodidae",
-    "parent": "octopoda",
-    "summary": "The family with most known octopuses, about 175 species. They live mainly on the seabed.",
-    "reviewStatus": "reviewed",
-    "paragraphs": [],
-    "facts": [],
+    ],
     "pages": [
       {
         "title": "Intelligence",
@@ -215,6 +205,16 @@
         "file": "male-or-female.md"
       }
     ]
+  },
+  {
+    "id": "octopodidae",
+    "rank": "family",
+    "name": "Octopodidae",
+    "parent": "octopoda",
+    "summary": "The family with most known octopuses, about 175 species. They live mainly on the seabed.",
+    "reviewStatus": "reviewed",
+    "paragraphs": [],
+    "facts": []
   },
   {
     "id": "octopus",

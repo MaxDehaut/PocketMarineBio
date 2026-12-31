@@ -51,9 +51,9 @@ Separate paragraphs with an empty line. Images should be at least 1,000 pixels o
 
 ### Pages about a group
 
-A group can have its own pages, such as "Intelligence" for the family Octopodidae. They open from the group's screen (the info button in the taxonomy tree), and from the overview of every species in the group. The links appear by themselves.
+A group can have its own pages, such as "Intelligence" for the order Octopoda. They open from the group's screen (the info button in the taxonomy tree), and from the overview of every species in the group. The links appear by themselves.
 
-1. Put the Markdown file in the group's folder, such as `octopodidae/intelligence.md`. End it with a `## References` section.
+1. Put the Markdown file in the group's folder, such as `octopoda/intelligence.md`. End it with a `## References` section.
 2. List it under `pages` in the group's entry in `Taxonomy.json`, with a `title` and `file`, in display order.
 3. Put any picture it uses in an `images` folder next to it. The Markdown is the only place that names it, so record who made it in the review sheet.
 4. Name the species each finding comes from, if it was not tested across the group.
@@ -110,4 +110,4 @@ A species can have an extra page: add the file and link it in `species.json`.
 
 ## Reviews
 
-Each species, and the shared taxa, has a sheet in `docs/reviews/` that links every claim to its source and lists points to settle. See the [common octopus](reviews/octopus-vulgaris.md), [greater blue-ringed octopus](reviews/hapalochlaena-lunulata.md), [Anna's chromodoris](reviews/chromodoris-annae.md), [flamboyant cuttlefish](reviews/ascarosepion-pfefferi.md), [Octopodidae](reviews/octopodidae.md) and [taxa](reviews/taxa.md) sheets.
+Each species, and the shared taxa, has a sheet in `docs/reviews/` that links every claim to its source and lists points to settle. See the [common octopus](reviews/octopus-vulgaris.md), [greater blue-ringed octopus](reviews/hapalochlaena-lunulata.md), [Anna's chromodoris](reviews/chromodoris-annae.md), [flamboyant cuttlefish](reviews/ascarosepion-pfefferi.md), [Octopoda pages](reviews/octopoda.md) and [taxa](reviews/taxa.md) sheets.

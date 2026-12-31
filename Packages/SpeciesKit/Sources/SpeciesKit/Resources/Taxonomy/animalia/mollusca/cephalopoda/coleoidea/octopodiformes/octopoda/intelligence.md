@@ -42,7 +42,7 @@ In a 1992 experiment, common octopuses that watched another choose between two o
 
 ![An octopus in an aquarium reaches an arm towards a diver. Labels say that it tells familiar carers and individual people apart, and explores by touch](images/intelligence-interaction.png)
 
-This was tested with eight giant Pacific octopuses (*Enteroctopus dofleini*), which belong to another family. One person always fed them, and another touched them with a bristly stick. After two weeks, the octopuses reacted differently to each person.
+This was tested with eight giant Pacific octopuses (*Enteroctopus dofleini*). One person always fed them, and another touched them with a bristly stick. After two weeks, the octopuses reacted differently to each person.
 
 ## Why it matters
 

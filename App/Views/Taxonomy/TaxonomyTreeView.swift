@@ -28,11 +28,6 @@ struct TaxonomyTreeView: View {
         }
         .navigationTitle("Taxonomy")
         .navigationBarTitleDisplayMode(.inline)
-        .toolbar {
-            Button(allOpen ? "Close all" : "Open all") {
-                change { openIDs = allOpen ? [] : allIDs }
-            }
-        }
     }
 
     // MARK: Rows
@@ -139,9 +134,6 @@ struct TaxonomyTreeView: View {
     }
 
     // MARK: Opening and closing
-
-    private var allIDs: Set<String> { Set(roots.flatMap(\.allIDs)) }
-    private var allOpen: Bool { openIDs == allIDs }
 
     private func toggle(_ node: TaxonomyNode) {
         change {

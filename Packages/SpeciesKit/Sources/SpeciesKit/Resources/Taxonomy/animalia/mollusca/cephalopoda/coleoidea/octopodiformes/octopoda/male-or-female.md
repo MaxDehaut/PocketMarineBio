@@ -2,7 +2,9 @@
 - **Male:** Often a spoon-shaped tip, with no suckers at the end
 - **Female:** Suckers all the way to the tip
 
-Male and female octopuses look very similar. The reliable difference is one arm, which the male uses for mating.
+In most octopuses that divers meet on the seabed, males and females look very similar. The most reliable difference is one arm, which the male uses for mating.
+
+This page is about these octopuses, of the family Octopodidae. Others can be very different, as the end of the page explains.
 
 ## Find the third arm
 
@@ -23,6 +25,13 @@ Size did not help in the common octopus: a study of 390 common octopuses in Liby
 
 The tip is small and often hidden, so you will not always be able to tell. A missing sign proves nothing: an arm may be curled, damaged or regrowing. Watch from a distance or check your photos afterwards. Never handle an octopus or pull at its arms to find out, and leave a female with eggs alone. The bite of a blue-ringed octopus can kill.
 
+## Octopuses of the open sea
+
+In some octopuses that live in open water, size alone tells the sexes apart.
+
+- **Argonauts**: females reach about 10 cm and make a thin, shell-like egg case. Males rarely pass 2 cm. The male's mating arm breaks off and stays inside the female.
+- **Common blanket octopus** (*Tremoctopus violaceus*): females may reach 2 m, but males only about 2.4 cm.
+
 ## References
 
 - [FAO (2002)](https://www.fao.org/4/y4160e/y4160e13.pdf): which arm is the mating arm
@@ -30,3 +39,6 @@ The tip is small and often hidden, so you will not always be able to tell. A mis
 - [Quinteiro et al. (2011)](https://mapress.com/mr/content/v31/2011f/n1p020.pdf): enlarged suckers
 - [Wail et al. (2026)](https://doi.org/10.5455/ovj.2026.v16.i1.40): size of males and females
 - [Wikipedia: Octopus](https://en.wikipedia.org/wiki/Octopus)
+- [Wikipedia: Hectocotylus](https://en.wikipedia.org/wiki/Hectocotylus)
+- [Wikipedia: Argonaut](https://en.wikipedia.org/wiki/Argonaut_(animal))
+- [Wikipedia: Blanket octopus](https://en.wikipedia.org/wiki/Blanket_octopus)

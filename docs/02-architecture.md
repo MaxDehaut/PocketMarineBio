@@ -17,9 +17,9 @@ Resources/
             ├── images/      pictures of the group, used by Taxonomy.json
             └── cephalopoda/
                 ├── images/
-                └── …/octopodidae/
-                    ├── intelligence.md      a page about the family, listed in Taxonomy.json
-                    └── octopus/octopus-vulgaris/
+                └── …/octopoda/
+                    ├── intelligence.md      a page about the order, listed in Taxonomy.json
+                    └── octopodidae/octopus/octopus-vulgaris/
                         ├── overview.md      one Markdown file per page
                         ├── …
                         ├── classification.md
