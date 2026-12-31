@@ -106,3 +106,8 @@ Entries date from 2026-12-28 and are open to change. Max asked for the region ma
 **Trade-off:** the hierarchy exists twice, in `Taxa.json` and in the folders. Reclassifying a group means moving its folder and updating picture paths as well as its `parent`. Tests fail if the two differ. Paths are also long.
 **Alternative:** a details file in every folder, with the hierarchy read from the folders. Nothing would be stored twice, but it would undo decision 14 and there would be no single list to read.
 **Shared picture:** the Octopoda group still borrows its picture from the common octopus folder (decision 12).
+
+## 19. Shown as iScuba Species, still PocketMarineBio in the code
+
+**Why:** Max renamed the app. Only the name people see changed: the welcome screen, the name under the icon and the README.
+**Trade-off:** the repository, Xcode project, target and bundle identifier keep the old name, so the two differ. Changing the bundle identifier is easiest before the first release, because the App Store treats a new one as a different app.

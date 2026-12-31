@@ -27,7 +27,7 @@ struct WelcomeView: View {
                 .minimumScaleFactor(0.4)
                 .accessibilityLabel("iScuba Species")
                 .accessibilityAddTraits(.isHeader)
-            Text("Get to know your favorite scuba species.")
+            Text("Get to know your favourite scuba species.")
                 .font(.title3.weight(.medium))
                 .frame(maxWidth: 280, alignment: .leading)
             Spacer(minLength: 48)

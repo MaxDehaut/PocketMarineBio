@@ -1,4 +1,4 @@
-# Pocket Marine Bio
+# iScuba Species
 
 An iPhone app for scuba divers interested in marine biology. Choose a dive region on a map to see the species found there, pick from all species, or explore the taxonomy, then swipe through short pages on its biology, behaviour, habitat and more. All regions and species work offline; only the map background needs a connection.
 
