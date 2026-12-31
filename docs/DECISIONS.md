@@ -187,3 +187,8 @@ Entries date from 2026-12-28 and are open to change. Max asked for the region ma
 
 **Why:** Max moved Intelligence and Male or female? again, from the family Octopodidae to the order Octopoda. This replaces decision 30. Intelligence covers more than one family, so it fits better here.
 **Trade-off:** the order also includes open-water and deep-sea octopuses, for which the main advice in Male or female? does not hold. The page now says which octopuses it is about.
+
+## 33. No "Open all" button in the taxonomy tree
+
+**Why:** Max asked to remove it, along with its "Close all" state. The tree is explored one group at a time.
+**Trade-off:** the screen is simpler, but seeing every species at once takes more taps. The species list still shows them all.
