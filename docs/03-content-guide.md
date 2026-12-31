@@ -4,8 +4,8 @@
 
 1. In `Packages/SpeciesKit/Sources/SpeciesKit/Resources/Taxonomy/`, create a folder inside the folder of its genus. If the genus is missing, see "Add a taxon". Name the folder after the scientific name, in lowercase with hyphens, such as `octopus-vulgaris`.
 2. Copy the structure of [`octopus-vulgaris/`](../Packages/SpeciesKit/Sources/SpeciesKit/Resources/Taxonomy/animalia/mollusca/cephalopoda/coleoidea/octopodiformes/octopoda/octopodidae/octopus/octopus-vulgaris): one Markdown file per page, and an `images` folder.
-3. Add an entry to [`species.json`](../Packages/SpeciesKit/Sources/SpeciesKit/Resources/species.json), which lists every species. List in `regions` the id of every region where a source places the species.
-4. Set `classification.genus` to the id of its genus in `Taxa.json`.
+3. Add an entry to [`species.json`](../Packages/SpeciesKit/Sources/SpeciesKit/Resources/species.json), which lists every species. List in `places` where sources record the species. See "Tag a species with places".
+4. Check that its genus is in `Taxa.json`. The first word of `scientificName` places the species there, so it must match the `name` of the genus.
 5. Run `./start.sh --test`.
 
 No Swift changes are needed. The species also appears in the taxonomy tree, in its place, and on the page of every group it belongs to.
@@ -19,12 +19,12 @@ One file, next to `Taxa.json`, with one entry per species:
 | `id` | The name of the species folder |
 | `commonName`, `scientificName`, `summary` | Shown in the species list |
 | `reviewStatus` | `draft` or `reviewed`. Not shown in the app |
-| `regions` | Region ids from `Regions.json` |
-| `classification` | The genus id, and the Markdown file with facts about the species itself, such as the meaning of its name |
+| `places` | Ids of regions and specific places from `Places.json` |
+| `endemicTo` | Optional. The id of the only place where the species is found |
 | `pages` | The title and file of each page, in display order |
 | `images` | The file and credit of each image. The credit is not shown in the app |
 
-File paths are relative to the species folder. Every file in the folder must be linked here, and every folder must have an entry.
+File paths are relative to the species folder. Every file in the folder except `classification.md` must be linked here, and every folder must have an entry.
 
 ### Markdown
 
@@ -48,13 +48,27 @@ Separate paragraphs with an empty line. Images should be at least 1,000 pixels o
 - Leave `paragraphs` and `facts` empty if the summary says enough. The app then shows no separate page.
 - Folders follow the same path: one per group from the kingdom down, named after its `id`. If you change a `parent` or an `id`, move or rename the folder too, and update the picture paths in `Taxa.json`.
 - To add a picture, put the file in an `images` folder inside the group's folder and fill in `illustration` with its path from `Resources`, a description for VoiceOver and a credit. Use at least 1,000 pixels on the long side, and only artwork whose licence is known.
-- Facts about the species itself, such as the meaning of its name, go in its `classification.md`.
+- Facts about the species itself, such as the meaning of its name, go in its `classification.md`. The file is optional, and is not listed in `species.json`.
 
-## Add a region
+## Add a place
 
-Add an entry to `Packages/SpeciesKit/Sources/SpeciesKit/Resources/Regions.json`, with a unique id, a name, and the latitude and longitude of its pin. A region with no species shows "No species yet".
+`Packages/SpeciesKit/Sources/SpeciesKit/Resources/Places.json` holds every place once, on three levels:
 
-Tag a species only where a source supports it. Close relatives are often confused between regions: the common octopus is not tagged in North Sulawesi, where the day octopus is the species divers report.
+| `level` | Example | `parent` |
+|---|---|---|
+| `continent` | Asia | None |
+| `region` | North Sulawesi | A continent |
+| `site` | Lembeh Strait | A region |
+
+- `latitude` and `longitude` set the pin, and the centre of the place's own map. `span` is how many degrees that map shows. Every place must fall within the map of its parent.
+- A sea that touches several continents goes under one: the Mediterranean is under Europe.
+
+## Tag a species with places
+
+- List the regions where a source records the species, and any specific place a source names. Do not list continents. A species in a specific place also appears in its region and continent.
+- Set `endemicTo` only if a source says the species is found nowhere else. Being recorded in one place is not enough. It can name a specific place, a region or a continent, and every place in `places` must be inside it.
+- Add each tag, and any endemic claim, to the review sheet with its source.
+- Close relatives are often confused between regions: the common octopus is not tagged in North Sulawesi, where the day octopus is the species divers report.
 
 ## Topics
 
@@ -62,13 +76,21 @@ Use these pages, in this order, so that species stay comparable. Only `overview.
 
 | File | Title | Covers |
 |---|---|---|
-| `overview.md` | Overview | What it is, with key figures |
+| `overview.md` | Overview | What it is, with key figures. Ends with "References" |
 | `identification.md` | Identification | How to recognise it, and similar species |
 | `biology.md` | Biology | Anatomy, physiology, reproduction |
 | `behaviour.md` | Behaviour | Feeding, defence, social life |
 | `habitat.md` | Habitat | Where it lives, range and depth |
 | `encounters.md` | Diver encounters | Where to look, and how to observe it without disturbing it |
 | `conservation.md` | Conservation | Status and threats |
+
+End every `overview.md` with a `## References` section: a list of links, starting with the species in the World Register of Marine Species (WoRMS). Write the space in the name as `%20`:
+
+```markdown
+## References
+
+- [World Register of Marine Species](https://www.marinespecies.org/aphia.php?p=taxlist&tName=Octopus%20vulgaris): *Octopus vulgaris*
+```
 
 A species can have an extra page: add the file and link it in `species.json`.
 
@@ -80,4 +102,4 @@ A species can have an extra page: add the file and link it in `species.json`.
 
 ## Reviews
 
-Each species, and the shared taxa, has a sheet in `docs/reviews/` that links every claim to its source and lists points to settle. See the [common octopus](reviews/octopus-vulgaris.md), [day octopus](reviews/octopus-cyanea.md) and [taxa](reviews/taxa.md) sheets.
+Each species, and the shared taxa, has a sheet in `docs/reviews/` that links every claim to its source and lists points to settle. See the [common octopus](reviews/octopus-vulgaris.md), [day octopus](reviews/octopus-cyanea.md), [greater blue-ringed octopus](reviews/hapalochlaena-lunulata.md) and [taxa](reviews/taxa.md) sheets.

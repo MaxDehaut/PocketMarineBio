@@ -8,8 +8,10 @@ public struct Species: Identifiable, Hashable, Sendable {
     public let scientificName: String
     public let summary: String
     public let reviewStatus: ReviewStatus
-    /// Ids of the regions where the species is found. Each must exist in Regions.json.
-    public let regions: [String]
+    /// Ids of the regions and specific places where the species is recorded. Each must exist in Places.json.
+    public let places: [String]
+    /// Id of the only place where the species is found. Nil if it is not endemic, or not known to be.
+    public let endemicTo: String?
     public let classification: Classification
     /// In display order.
     public let pages: [Page]

@@ -1,10 +1,10 @@
 import SpeciesKit
 import SwiftUI
 
-/// Owns the navigation. The welcome screen is the start, with routes by region, by species and by taxonomy.
+/// Owns the navigation. The welcome screen is the start, with routes by place, by species and by taxonomy.
 struct RootView: View {
     private enum Route: Hashable {
-        case regions
+        case places
         case allSpecies
         case taxonomy
     }
@@ -15,25 +15,29 @@ struct RootView: View {
     var body: some View {
         NavigationStack(path: $path) {
             WelcomeView(
-                onChooseRegion: { path.append(Route.regions) },
+                onChooseRegion: { path.append(Route.places) },
                 onChooseSpecies: { path.append(Route.allSpecies) },
                 onExploreTaxonomy: { path.append(Route.taxonomy) }
             )
             .navigationDestination(for: Route.self) { route in
                 switch route {
-                case .regions:
-                    RegionMapView(regions: catalogue.regions) { path.append($0) }
+                case .places:
+                    PlaceView(place: nil, catalogue: catalogue) { path.append($0) }
                 case .allSpecies:
-                    SpeciesListView(title: "Choose a species", species: catalogue.species)
+                    SpeciesListView(catalogue: catalogue)
                 case .taxonomy:
                     TaxonomyTreeView(roots: catalogue.taxonomy)
                 }
             }
-            .navigationDestination(for: Region.self) { region in
-                SpeciesListView(title: region.name, species: catalogue.species(in: region))
+            .navigationDestination(for: Place.self) { place in
+                PlaceView(place: place, catalogue: catalogue) { path.append($0) }
             }
             .navigationDestination(for: Species.self) { species in
-                SpeciesPagerView(species: species, lineage: catalogue.lineage(of: species))
+                SpeciesPagerView(
+                    species: species,
+                    lineage: catalogue.lineage(of: species),
+                    endemicPlace: catalogue.endemicPlace(of: species)
+                )
             }
             .navigationDestination(for: Taxon.self) { taxon in
                 TaxonView(taxon: taxon, species: catalogue.species(in: taxon))

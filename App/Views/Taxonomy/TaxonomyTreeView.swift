@@ -24,6 +24,7 @@ struct TaxonomyTreeView: View {
                 }
             }
             .padding()
+            .readableWidth()
         }
         .navigationTitle("Taxonomy")
         .navigationBarTitleDisplayMode(.inline)

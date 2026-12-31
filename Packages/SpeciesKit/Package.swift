@@ -9,7 +9,7 @@ let package = Package(
     targets: [
         .target(name: "SpeciesKit", resources: [
             .copy("Resources/Taxonomy"),
-            .copy("Resources/Regions.json"),
+            .copy("Resources/Places.json"),
             .copy("Resources/Taxa.json"),
             .copy("Resources/species.json"),
         ]),

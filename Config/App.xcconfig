@@ -1,0 +1,3 @@
+// Running on a device needs a signing team. Each developer sets theirs in Local.xcconfig, which is not committed:
+// DEVELOPMENT_TEAM = <team id>
+#include? "Local.xcconfig"

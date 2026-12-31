@@ -4,6 +4,8 @@ Entries date from 2026-12-28 and are open to change. Max asked for the region ma
 
 ## 1. Native SwiftUI, iOS 17 or later
 
+**Extended by decision 22**, which adds the iPad.
+
 **Why:** the app is iPhone only, and SwiftUI covers lists and paging without dependencies.
 **Trade-off:** no Android version without a rewrite, and older iPhones are excluded.
 
@@ -33,11 +35,15 @@ Entries date from 2026-12-28 and are open to change. Max asked for the region ma
 
 ## 6. Region map with MapKit, plus a list
 
+**Extended by decision 21**, which adds a map for each continent, region and place.
+
 **Why:** MapKit needs no artwork or dependency. The list keeps regions reachable offline.
 **Trade-off:** the map background needs a connection, and MapKit does not zoom out to the whole world at iPhone width. A globe style did not appear in the simulator, so it could not be checked.
 **Alternative:** bundle our own world map. It would show the whole world and work offline, but needs map data and more code.
 
 ## 7. Region tags stored with each species
+
+**Extended by decision 21.** The tags are now called `places`.
 
 **Why:** a species and its regions are written and reviewed together, and tests reject unknown regions.
 **Trade-off:** seeing every species in a region means searching the files, or using the app.
@@ -111,3 +117,28 @@ Entries date from 2026-12-28 and are open to change. Max asked for the region ma
 
 **Why:** Max renamed the app. Only the name people see changed: the welcome screen, the name under the icon and the README.
 **Trade-off:** the repository, Xcode project, target and bundle identifier keep the old name, so the two differ. Changing the bundle identifier is easiest before the first release, because the App Store treats a new one as a different app.
+
+## 20. Six kingdoms
+
+**Why:** Max asked for the five other kingdoms next to Animalia. That matches the six-kingdom system: Animalia, Plantae, Fungi, Protista, Archaea and Bacteria.
+**Trade-off:** the system is simple and familiar, but dated. Protista is not a natural group, and seaweeds are split between kingdoms differently by different sources. See the [taxa review sheet](reviews/taxa.md).
+**Behaviour:** the tree still hides groups without a species (decision 17), so the new kingdoms appear with their first species.
+
+## 21. Places in three levels, with endemic species marked
+
+**Why:** Max asked to choose a continent, then a region, then a specific place, and to pin endemic species. `Places.json` replaces the flat list of regions, with parent links like those in `Taxa.json`.
+**One continent per region:** Max chose a strict tree. It is simple to browse and check, but a sea on several continents is listed under one, such as the Mediterranean under Europe.
+**Endemic is stated, not worked out:** `endemicTo` is a separate field that needs a source. The app covers few places, so a species recorded in only one of them is often not endemic.
+**Wider area:** a specific place also lists species recorded only for its region, in a separate section, so that it does not claim more than the source.
+**Trade-off:** every species takes up to two more taps to reach by place, which pays off only once there are more places.
+
+## 22. One app for iPhone and iPad
+
+**Why:** Max wants to run it on both. The same screens are used: on an iPad, text and buttons have a maximum width and maps a fixed height, and the app rotates.
+**Trade-off:** simple to maintain, but it does not use the extra space, for example with a sidebar.
+**Signing team kept out of the repository:** each developer sets it in `Config/Local.xcconfig`, so the project works for anyone. It is one more setup step.
+
+## 23. Genus taken from the scientific name
+
+**Why:** Max asked to remove `classification` from `species.json`. It repeated what is known elsewhere: the genus is the first word of the scientific name, and the file always had the same name.
+**Trade-off:** a species must use the genus name exactly as in `Taxa.json`. `classification.md` is now optional, so the tests no longer notice if it is missing.

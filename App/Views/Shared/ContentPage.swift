@@ -16,6 +16,7 @@ struct ContentPage<Content: View>: View {
             .frame(maxWidth: .infinity, alignment: .leading)
             .padding()
             .padding(.bottom, 48) // Keeps text clear of the page dots.
+            .readableWidth()
         }
     }
 }
