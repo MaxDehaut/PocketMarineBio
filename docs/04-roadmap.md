@@ -2,7 +2,7 @@
 
 ## Next
 
-1. Review the common octopus, using its [review sheet](reviews/octopus-vulgaris.md), the [greater blue-ringed octopus](reviews/hapalochlaena-lunulata.md), [Anna's chromodoris](reviews/chromodoris-annae.md) and the [shared taxa](reviews/taxa.md).
+1. Review the common octopus, using its [review sheet](reviews/octopus-vulgaris.md), the [greater blue-ringed octopus](reviews/hapalochlaena-lunulata.md), [Anna's chromodoris](reviews/chromodoris-annae.md), the [flamboyant cuttlefish](reviews/ascarosepion-pfefferi.md) and the [shared taxa](reviews/taxa.md).
 2. Try the app on an iPhone, including without a connection.
 
 ## Later

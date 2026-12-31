@@ -1,6 +1,6 @@
 # Review sheet: shared taxa
 
-Except for the five kingdoms and the nudibranch groups added later, the content comes from an infographic, "Biological Nomenclature & Classification", supplied by Max. Claude checked it on 2026-12-28 against WoRMS and Wikipedia. All entries stay `draft` until a person signs them off.
+Except for the five kingdoms and the nudibranch and cuttlefish groups added later, the content comes from an infographic, "Biological Nomenclature & Classification", supplied by Max. Claude checked it on 2026-12-28 against WoRMS and Wikipedia. All entries stay `draft` until a person signs them off.
 
 ## Changed from the infographic
 
@@ -53,6 +53,10 @@ Gastropoda, Heterobranchia, Nudipleura and Nudibranchia do not come from the inf
 - **Dorids:** some authors place them in an order of their own, Doridida. The app follows WoRMS, which keeps them in Nudibranchia.
 - **Gastropod species count:** Wikipedia estimates 65,000 to 80,000 living species. The app uses the UCMP figure for described species.
 - **To confirm:** "side-gilled slugs" as the common name of Pleurobranchomorpha, that rhinophores come in pairs, and that aeolid cerata grow in rows, were not in the sources read.
+
+## Cuttlefish groups added on 2026-12-31
+
+Decapodiformes, Sepiida, Sepiidae and Ascarosepion are checked in the [flamboyant cuttlefish](ascarosepion-pfefferi.md) sheet. All four are `draft`.
 
 ## Artwork
 
