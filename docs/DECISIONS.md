@@ -163,7 +163,7 @@ Entries date from 2026-12-28 and are open to change. Max asked for the region ma
 **Why:** Max asked to remove them. Only some groups have a picture, so the rows were uneven. The pictures stay on each group's own screen and on the classification page of each species.
 **Trade-off:** the tree is calmer and easier to scan, but gives no visual hint of what a group looks like.
 
-## 28. Pages of a group listed in the taxonomy tree
+## 28. Pages of a group stay behind its info button
 
-**Why:** Max could not find the Intelligence page, and chose to have it in the tree. The pages of a group now appear under it when it is open, above its species. This softens the trade-off of decision 26.
-**Trade-off:** the tree is longer, and would become crowded if many groups had pages. The existing links, on the group's screen and at the end of each species' overview, stay.
+**Why:** Max tried having them in the taxonomy tree, under their group, and preferred to open them from the info button. The tree then shows only groups and species.
+**Trade-off:** the pages take one more tap and are less visible, as noted in decision 26.

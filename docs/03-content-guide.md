@@ -52,7 +52,7 @@ Separate paragraphs with an empty line. Images should be at least 1,000 pixels o
 
 ### Pages about a group
 
-A group can have its own pages, such as "Intelligence" for the genus *Octopus*. They open from the taxonomy tree, from the group's screen, and from the overview of every species in the group. The links appear by themselves.
+A group can have its own pages, such as "Intelligence" for the genus *Octopus*. They open from the group's screen (the info button in the taxonomy tree), and from the overview of every species in the group. The links appear by themselves.
 
 1. Put the Markdown file in the group's folder, such as `octopus/intelligence.md`. End it with a `## References` section.
 2. List it under `pages` in the group's entry in `Taxa.json`, with a `title` and `file`, in display order.
